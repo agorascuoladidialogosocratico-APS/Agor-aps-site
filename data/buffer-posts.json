@@ -255,6 +255,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-11-29T10:48:54.269Z"
       }
+    },
+    "archivio-poesia-del-felice": {
+      "facebook": {
+        "id": "6b0d58b485ba94fcf6a6f968",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-11-30T11:06:37.738Z"
+      },
+      "instagram": {
+        "id": "6b0d58be8d84676138d422ee",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-11-30T11:06:48.240Z"
+      }
     }
   }
 }
