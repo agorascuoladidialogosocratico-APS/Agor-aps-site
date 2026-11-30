@@ -56,9 +56,14 @@ export function buildPeopleProfilePages(data,render,e){
       (x.cvUpdated?' <span>· '+e(x.cvUpdated)+'</span>':'')+'</p>':'';
     const education=x.education?'<section class="info-section person-story-section"><p class="person-kicker">Studi e prospettiva</p><h2>Formazione e ricerca</h2><p>'+e(x.education)+'</p></section>':'';
     const contribution=x.contribution?'<section class="info-section person-story-section"><p class="person-kicker">La comunità</p><h2>Il contributo ad Agorà</h2><p>'+e(x.contribution)+'</p></section>':'';
-    const activities=(links(x.projects,e)||links(x.links,e))?
+    const projects=x.slug==='gioele-pio-fragale'?[...(x.projects||[]),...[
+      {label:'AGOGHÉ MEGARA · proposta pedagogica e sportiva',url:'/progetti/agoghe-megara/'},
+      {label:'Metodo e laboratori di dialogo socratico',url:'/dialogo-socratico/'},
+      {label:'Accademia del Dialogo · formazione filosofica',url:'/formazione/'}
+    ].filter(y=>!(x.projects||[]).some(z=>z.url===y.url))]:(x.projects||[]);
+    const activities=(links(projects,e)||links(x.links,e))?
       '<section class="info-section person-story-section"><p class="person-kicker">Esperienze documentate</p><h2>Progetti, scritti e approfondimenti</h2>'+
-      links(x.projects,e)+links(x.links,e)+'</section>':'';
+      links(projects,e)+links(x.links,e)+'</section>':'';
     const bioText=x.bio?String(x.bio).split(/\n\s*\n/).filter(Boolean).map(y=>'<p>'+e(y).replace(/\n/g,' ')+'</p>').join(''):
       '<p>Profilo in aggiornamento con le informazioni biografiche autorizzate.</p>';
     const body='<section class="info-section person-detail-layout">'+picture(x,e,true)+
@@ -70,8 +75,11 @@ export function buildPeopleProfilePages(data,render,e){
       '</div></section>'+education+contribution+activities+
       '<section class="info-section person-back"><a class="info-btn" href="/chi-siamo/#persone">← Tutte le persone</a> '+
       '<a class="person-contact" href="/contatti/">Contatta Agorà</a>'+cvInline+'</section>';
-    let html=render(path,x.name,x.name+', '+x.role+' di Agorà APS. Scheda istituzionale e attività documentate.','Le persone di Agorà',body);
+    const desc=x.slug==='gioele-pio-fragale'?'Gioele Pio Fragale: presidente di Agorà APS, consulenza filosofica, formazione, dialogo socratico e progettazione educativa. Profilo, attività e curriculum.':x.name+', '+x.role+' di Agorà APS. Scheda istituzionale e attività documentate.';
+    let html=render(path,x.name,desc,'Le persone di Agorà',body);
     const structured={'@context':'https://schema.org','@type':'Person','@id':site+path+'#persona',name:x.name,jobTitle:x.role,url:site+path,memberOf:{'@id':site+'/#agora'}};
+    structured.mainEntityOfPage={'@id':site+path+'#pagina'};
+    if(x.slug==='gioele-pio-fragale')structured.knowsAbout=['Dialogo socratico','Consulenza filosofica','Formazione degli adulti','Progettazione educativa','Cittadinanza attiva'];
     if(photoEnabled(x))structured.image=site+x.photo;
     if(x.summary)structured.description=x.summary;
     if(cvEnabled(x))structured.subjectOf={'@type':'DigitalDocument',url:site+x.cvFile,encodingFormat:'application/pdf',name:'Curriculum vitae di '+x.name};
