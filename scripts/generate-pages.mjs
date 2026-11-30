@@ -217,9 +217,21 @@ const buildPages=function buildPages(D){
  return pages;
 };
 const pages=buildPages(D);
-for(const [path,html] of Object.entries(pages)){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,html);}
 const site='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
-const urls=['/','/formazione/','/formazione/il-libro-presente/','/progetti/agora-libera/','/progetti/agoghe-megara/',...Object.keys(pages).map(path=>'/'+path.replace(/index\\.html$/,'').replace(/index\.html$/,''))];
-const xml='<?xml version="1.0" encoding="UTF-8"?>\\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n'+urls.map(path=>'  <url><loc>'+site+path+'</loc><lastmod>2026-11-12</lastmod></url>').join('\\n')+'\\n</urlset>\\n';
-writeFileSync('sitemap.xml',xml.replace(/\\n/g,'\n'));
+const previousDates=new Map();
+try {
+  const prior=readFileSync('sitemap.xml','utf8');
+  for(const entry of prior.matchAll(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)){
+    const date=entry[0].match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
+    if(date)previousDates.set(entry[1],date);
+  }
+}catch(error){if(error.code!=='ENOENT')throw error;}
+const today=new Date().toISOString().slice(0,10);
+for(const [path,html] of Object.entries(pages)){
+  let previous;try{previous=readFileSync(path,'utf8')}catch(error){if(error.code!=='ENOENT')throw error;}
+  if(previous!==html){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,html);previousDates.set(site+'/'+path.replace(/index\.html$/,''),today);}
+}
+const urls=[...new Set(['/','/formazione/','/formazione/il-libro-presente/','/progetti/agora-libera/','/progetti/agoghe-megara/',...Object.keys(pages).map(path=>'/'+path.replace(/index\.html$/,''))])];
+const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(path=>'  <url><loc>'+site+path+'</loc>'+(previousDates.has(site+path)?'<lastmod>'+previousDates.get(site+path)+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n';
+writeFileSync('sitemap.xml',xml);
 console.log('Agorà: generate '+Object.keys(pages).length+' pagine autonome e sitemap.');
