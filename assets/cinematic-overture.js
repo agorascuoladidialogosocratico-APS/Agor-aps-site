@@ -9,6 +9,8 @@
    const fallback=painting.dataset.fallbackSrc;
    if(fallback && painting.getAttribute('src')!==fallback){
     painting.removeAttribute('data-fallback-src');
+    painting.removeAttribute('srcset');
+    painting.removeAttribute('sizes');
     painting.src=fallback;
    }
   },{once:true});
