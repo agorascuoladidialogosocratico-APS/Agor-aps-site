@@ -1,0 +1,58 @@
+name: SEO responsive homepage image
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seo-responsive-images.yml'
+      - 'assets/cinema-raphael-detail.webp'
+permissions:
+  contents: write
+concurrency:
+  group: seo-responsive-images
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Generate and validate responsive images
+        run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          import re
+          source = Path('assets/cinema-raphael-detail.webp')
+          with Image.open(source) as im:
+              original = ImageOps.exif_transpose(im).convert('RGB')
+              assert original.width >= 1200
+              for width, quality in [(480, 72), (800, 75), (1200, 78)]:
+                  target = source.with_name(f'cinema-raphael-detail-{width}.webp')
+                  scaled = original.resize((width, round(original.height * width / original.width)), Image.Resampling.LANCZOS)
+                  scaled.save(target, 'WEBP', quality=quality, method=6)
+                  with Image.open(target) as check:
+                      assert check.width == width
+                      check.verify()
+                  assert target.stat().st_size < source.stat().st_size
+                  print(target, target.stat().st_size)
+          page = Path('index.html')
+          html = page.read_text(encoding='utf-8')
+          pattern = r'(<img class="cinema-raphael" src="/assets/cinema-raphael-detail.webp")(?: srcset="[^"]*" sizes="[^"]*")?'
+          extra = ' srcset="/assets/cinema-raphael-detail-480.webp 480w, /assets/cinema-raphael-detail-800.webp 800w, /assets/cinema-raphael-detail-1200.webp 1200w, /assets/cinema-raphael-detail.webp 1800w" sizes="(max-width:759px) 88vw, (max-width:1625px) 48vw, 780px"'
+          html, count = re.subn(pattern, lambda m: m.group(1) + extra, html)
+          assert count == 1
+          page.write_text(html, encoding='utf-8')
+          PY
+      - name: Commit only validated variants and markup
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cinema-raphael-detail-480.webp assets/cinema-raphael-detail-800.webp assets/cinema-raphael-detail-1200.webp index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "perf: generate responsive WebP variants for the cinematic hero"
+          git pull --rebase origin main
+          git push origin HEAD:main
