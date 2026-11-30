@@ -12,10 +12,12 @@ for(const old of ['/assets/book.css?','/assets/accessibility.css?','/assets/expe
   assert.ok(!html.includes('href="'+old),'Old CSS still renders on homepage: '+old);
 }
 const images=[...html.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
-const lcp=images.find(m=>m.includes('alt="Giovani e accompagnatori riuniti attorno a un tavolo durante un'));
+const lcp=images.find(m=>m.includes('class="cinema-raphael"'));
 assert.ok(lcp,'Expected above-the-fold photo absent');
 assert.ok(lcp.includes('loading="eager"')&&lcp.includes('fetchpriority="high"'),'LCP photo must be prioritized');
-assert.ok(lcp.includes('width="1300"')&&lcp.includes('height="731"'),'LCP must reserve its dimensions');
+assert.ok(lcp.includes('width="1800"')&&lcp.includes('height="1800"'),'LCP must reserve its dimensions');
+for(const width of [480,800,1200]){const path='assets/cinema-raphael-detail-'+width+'.webp';assert.ok(existsSync(path),'Responsive fresco missing: '+path);assert.ok(lcp.includes('/'+path+' '+width+'w'),'Responsive fresco missing in srcset');}
+assert.equal(images.filter(m=>m.includes('fetchpriority="high"')).length,1,'Only the first visual should have high priority');
 const dialogue=images.find(m=>m.includes('alt="Persone riunite attorno a un tavolo in dialogo"'));
 assert.ok(dialogue?.includes('srcset=')&&dialogue.includes('sizes='),'Large gallery photo must be responsive');
 assert.ok(html.includes('/assets/agora_icon-144.webp'),'Small header logo missing');
@@ -27,4 +29,4 @@ for(const [name,data] of Object.entries(manifest.files)){
  assert.ok(existsSync(name),'Referenced photo is missing: '+name);
  assert.equal(createHash('sha256').update(readFileSync(name)).digest('hex'),data.output_sha256,'Unexpected photo modification: '+name);
 }
-console.log('PageSpeed regression checks passed: six CSS sources in one bundle; 12 photos checked, responsive logo, prioritized LCP, unchanged source layout.');
+console.log('PageSpeed regression checks passed: nine CSS sources in one bundle; 12 photos checked, responsive logo, prioritized LCP, unchanged source layout.');
