@@ -12,20 +12,24 @@
   let motionPaused=false;
   try{motionPaused=localStorage.getItem('agora-motion-paused')==='true';}catch{}
   let scheduled=false;
+  let resetApplied=false;
   const layers=[...document.querySelectorAll('[data-cinema-depth]')];
   const targets=[...document.querySelectorAll('.cinema-motion-target')];
   const visibleLayers=new Set();
   const canAnimate=()=>!reduced.matches&&!motionPaused&&!saveData&&!document.hidden&&!narrow.matches;
   const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
   const reset=()=>{
+    if(resetApplied)return;
+    resetApplied=true;
     body.classList.remove('motion-ready');
-    for(const layer of layers)layer.style.removeProperty('--cx-depth');
+    for(const layer of layers){layer.style.removeProperty('--cx-depth');layer.style.removeProperty('--cx-photo-y');}
     for(const el of targets)el.classList.add('is-in-view');
   };
   const refresh=()=>{
     const y=window.scrollY||0;
     body.classList.toggle('nav-scrolled',y>30);
     if(!canAnimate()){reset();return;}
+    resetApplied=false;
     body.classList.add('motion-ready');
     for(const layer of visibleLayers){
       const rect=layer.parentElement?.getBoundingClientRect();
@@ -44,7 +48,7 @@
     const layerObserver=new IntersectionObserver(entries=>{
       for(const entry of entries){
         if(entry.isIntersecting)visibleLayers.add(entry.target);
-        else {visibleLayers.delete(entry.target);entry.target.style.removeProperty('--cx-depth');}
+        else {visibleLayers.delete(entry.target);entry.target.style.removeProperty('--cx-depth');entry.target.style.removeProperty('--cx-photo-y');}
       }
       schedule();
     },{rootMargin:'25% 0px'});
