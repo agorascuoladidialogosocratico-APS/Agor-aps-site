@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:10:10+01:00",
+  "generated_at": "2026-12-01T09:59:19+01:00",
   "status": "checked",
   "scope": "Segnalazioni RSS automatiche da verificare; non dimostrano bandi aperti",
   "sources_checked": 7,
@@ -13,7 +13,7 @@
       "date": "2026-09-28",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -24,7 +24,7 @@
       "date": "2026-09-26",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -35,7 +35,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -46,7 +46,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-26T08:51:42+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -57,7 +57,18 @@
       "date": "2025-11-13",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
+      "new": false
+    },
+    {
+      "id": "46302e8ea6a011a9",
+      "title": "Patti: emodinamica e chirurgia vascolare insieme nella lotta contro le amputazioni d’arto. Nasce la rete Tirrenico- Nebroidea del piede diabetico - EventiPress",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb0F1U1FUc2p3clRJVFpZdUgwNlZVSG41OTNYbXRmd2FfRHNCUHBHUUR6bnJaVGp5dW1jMWVobjhPb0FROEVaN2RVSnpUdnpoZ1ozU1hlZ2ZpNExvUklpcTE4bG9CcU1MWlhacFo4M2o3c3lCTW5LTWZJclJvVHJSRHAzX3pyMDN6OU5JRW41U21oQktuWnFmMktrSmJQa3VUT3kyaVF6LUcxVGxuVmFhbW9SNE8xeGt3REQ5dTBwS2tFQzdpUUFaOHFaczVGMWRWTWxpSU1aZGxIV3JXUk5ock15b2JrWHhyd3dqRkR6QzhpWjk3bDgtUXg3Q3VTZ1JJR1oyY21DNndxQ2hNbWc?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2025-10-20",
+      "verified": false,
+      "first_seen": "2026-11-16T10:14:22+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -68,7 +79,7 @@
       "date": "2025-08-16",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -79,7 +90,7 @@
       "date": "2025-08-08",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -90,18 +101,7 @@
       "date": "2025-07-31",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
-      "new": false
-    },
-    {
-      "id": "992574381fe725dc",
-      "title": "Enna: chirurgia vascolare, all’Umberto I arriva il dottor Nicola Accurso - EnnaLive",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREsxeWhjNHVDekNZVEdkUFNlWDZLLVZRNDBONjRpQUxPZjNEaU9Sa3VBNmYxc0dWOFRRLWo5cVhhOE5qMmhueXVpYUp1cTNPWm5DTDVlN1dGcnFDeTVCU3NZN25jQkZrYjRIeUZpMzN3cWJpd1NPd004NkQ0Q3VtTGU4UlhoeTY1TnpsLWhHUjhJTjQ2a2pYdHVn?oc=5",
-      "source": "Ricerca RSS 2",
-      "date": "2025-07-31",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -112,7 +112,7 @@
       "date": "2024-10-02",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -123,7 +123,7 @@
       "date": "2024-10-02",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -134,7 +134,7 @@
       "date": "2024-06-04",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -145,7 +145,7 @@
       "date": "2022-11-13",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -156,7 +156,7 @@
       "date": "2021-02-18",
       "verified": false,
       "first_seen": "2026-11-19T08:47:15+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -167,7 +167,7 @@
       "date": "2020-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -178,7 +178,7 @@
       "date": "2020-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -189,7 +189,7 @@
       "date": "2019-12-10",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
       "new": false
     },
     {
@@ -200,6 +200,28 @@
       "date": "2017-12-22",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
+      "new": false
+    },
+    {
+      "id": "c2dfde0edeec448c",
+      "title": "Chirurgia vascolare al S.Antonio Abate, convenzione tra l'Asp di Trapani e il Civico di Palermo - BlogSicilia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpIX19qRHRCSWZreDNuUDdMZVByTnZOV0tTbE1uWmtHM1VDVzRGY2NBWVB4WFBCRXk2LTJYVkhpTEJ4OHltODlXYmNaNUN6aEpsSE1SY2lpTXRoMUpHa0t1LTlmZ0dwWEJoTDBVWmEtY0YtNktjMm14eHNiMTdJR1lDaEFhZEFEaHllcGVnVHRLNzllczBCQl95dldjVjFsVU8wbktRelp3b0RuNHZhZGsyR1R0RmJOeVhOVURCZGh4Q3UwNEtpdExLRm8wVzR1QUE?oc=5",
+      "source": "Ricerca RSS 3",
+      "date": "2017-10-13",
+      "verified": false,
+      "first_seen": "2026-11-19T08:47:15+01:00",
+      "last_seen": "2026-12-01T09:59:19+01:00",
+      "new": false
+    },
+    {
+      "id": "992574381fe725dc",
+      "title": "Enna: chirurgia vascolare, all’Umberto I arriva il dottor Nicola Accurso - EnnaLive",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREsxeWhjNHVDekNZVEdkUFNlWDZLLVZRNDBONjRpQUxPZjNEaU9Sa3VBNmYxc0dWOFRRLWo5cVhhOE5qMmhueXVpYUp1cTNPWm5DTDVlN1dGcnFDeTVCU3NZN25jQkZrYjRIeUZpMzN3cWJpd1NPd004NkQ0Q3VtTGU4UlhoeTY1TnpsLWhHUjhJTjQ2a2pYdHVn?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2025-07-31",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
       "last_seen": "2026-11-30T09:10:10+01:00",
       "new": false
     },
@@ -215,17 +237,6 @@
       "new": false
     },
     {
-      "id": "c2dfde0edeec448c",
-      "title": "Chirurgia vascolare al S.Antonio Abate, convenzione tra l'Asp di Trapani e il Civico di Palermo - BlogSicilia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpIX19qRHRCSWZreDNuUDdMZVByTnZOV0tTbE1uWmtHM1VDVzRGY2NBWVB4WFBCRXk2LTJYVkhpTEJ4OHltODlXYmNaNUN6aEpsSE1SY2lpTXRoMUpHa0t1LTlmZ0dwWEJoTDBVWmEtY0YtNktjMm14eHNiMTdJR1lDaEFhZEFEaHllcGVnVHRLNzllczBCQl95dldjVjFsVU8wbktRelp3b0RuNHZhZGsyR1R0RmJOeVhOVURCZGh4Q3UwNEtpdExLRm8wVzR1QUE?oc=5",
-      "source": "Ricerca RSS 3",
-      "date": "2017-10-13",
-      "verified": false,
-      "first_seen": "2026-11-19T08:47:15+01:00",
-      "last_seen": "2026-11-30T09:10:10+01:00",
-      "new": false
-    },
-    {
       "id": "cc2b81dcc8c87a83",
       "title": "La Barbera alla direzione della Chirurgia vascolare del Civico di Palermo - ANSA",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZXNNSEUteDNaVEU1V25yak5ST1R0cmtiOG15TjRnVjFtbEhKU183TVk0N2poSDd3UG1VbkV2OXROMXdBODJnZzk1WThYZFlYWDdDSVcyb0I4Z2FXdEdmTklhVjNNLVE1U203OTdFejRBTmpMRm1HdmNYXzdTb19lamxiQkJRa3hTX1VnRURKOTVnMTZzWVloV3dtQXZvWkdGdmJaeUI0blA0NWhpRGtKNkt3Ym90dGlYMlJwMFA2V2lTYkxSVkI3YjNzTk9keEUteXlNRlpIT0Q5TE56WDRyeEtoM3FvUkkxbGhmNklLWFo5bUZjZWJWRGJUNDAxUlZtZG9IMG1Lcml2Sm_SAZACQVVfeXFMT0NCWVl3Mm5DWkZSVEdzZVpOOVc2RTNWcnZrMTlOeExOUzh1eXJiQ0x6OUxEb29ianl0dkVBR3V4QnBHbDNSMDliUDhQOHN1X1g5QllBcXQxaVY3d3FsQmpaWm1QaklSemc2SW9DQUhSMjRjQ05BZ3lDRExqSUJlWHFmdUZqYkNDR1ZPMm1peDN5aDA2c2M2ZFJIaXowclFkYUp0T0hNZW9yX2puVFBSR2hFVzRzR3JGdmcxZUNScW9pcjIwUGpKMzRkNVZPdHI1aXBTanhNSXFVVXZTVm00Q29NTzN2NzdVaDlBYnFzdm42RmNGN0ZyTndwSk9PSGR5cDhEZ3g1QjJxc1A3aDJXV24?oc=5",
@@ -233,17 +244,6 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-11-29T08:44:14+01:00",
-      "new": false
-    },
-    {
-      "id": "46302e8ea6a011a9",
-      "title": "Patti: emodinamica e chirurgia vascolare insieme nella lotta contro le amputazioni d’arto. Nasce la rete Tirrenico- Nebroidea del piede diabetico - EventiPress",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb0F1U1FUc2p3clRJVFpZdUgwNlZVSG41OTNYbXRmd2FfRHNCUHBHUUR6bnJaVGp5dW1jMWVobjhPb0FROEVaN2RVSnpUdnpoZ1ozU1hlZ2ZpNExvUklpcTE4bG9CcU1MWlhacFo4M2o3c3lCTW5LTWZJclJvVHJSRHAzX3pyMDN6OU5JRW41U21oQktuWnFmMktrSmJQa3VUT3kyaVF6LUcxVGxuVmFhbW9SNE8xeGt3REQ5dTBwS2tFQzdpUUFaOHFaczVGMWRWTWxpSU1aZGxIV3JXUk5ock15b2JrWHhyd3dqRkR6QzhpWjk3bDgtUXg3Q3VTZ1JJR1oyY21DNndxQ2hNbWc?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2025-10-20",
-      "verified": false,
-      "first_seen": "2026-11-16T10:14:22+01:00",
       "last_seen": "2026-11-29T08:44:14+01:00",
       "new": false
     },
