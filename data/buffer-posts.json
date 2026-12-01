@@ -271,6 +271,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-11-30T11:06:48.240Z"
       }
+    },
+    "archivio-costante-istante-silvano": {
+      "facebook": {
+        "id": "6b0eb7820267431cef6f8788",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-01T12:03:23.149Z"
+      },
+      "instagram": {
+        "id": "6b0eb78bd3a2bc2b537b4036",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-01T12:03:33.579Z"
+      }
     }
   }
 }
