@@ -15,3 +15,5 @@ P0: migliorare profilo indicizzabile e percorso contatto; verificare live. P1: a
 
 ## Chiusura tecnica PR #55 — 2026-12-02
 P0/P1: codice unito a main, build statica e validazione Cloudflare/JS superate. Priorità immediata: verificare deploy produzione delle cinque pagine /servizi/ e sitemap 61 URL, poiché il controllo pubblico post-merge restituisce ancora 56 URL, due 404 e tre bot_blocked. Verificare contenuti, canonical, link, resa mobile e aggiornare keyword-map a live solo dopo conferma pubblica; poi inviare IndexNow e ispezionare Search Console. Se 404 persistono, diagnosticare deploy Cloudflare senza modifiche alla cieca. Mantenere portfolio noindex e homepage invariata.
+## Verifica produzione — 2026-12-02
+Deploy delle cinque pagine servizi e sitemap 61 URL confermati. Pagine tecnicamente indicizzabili; GSC 0/5, tutte sconosciute. IndexNow inviato. Priorità residua: richiesta di indicizzazione manuale in GSC, poi verifica periodica stato e query professionali, controllo visivo mobile e misurazione prestazioni; non reinviare IndexNow senza nuove modifiche.
