@@ -5,4 +5,6 @@ Serie pilota: 10 episodi in episodes.json. Ogni episodio ha voce originale, rife
 ## Flusso
 bozza_editoriale → fonti_verificate → script_validato → asset_renderizzato → qa_video → articolo_online → programmato → pubblicato_verificato → misurato. Stato separato per sito e social; registrare ID Buffer/piattaforma, URL, data e fonte di ogni metrica. Prima del render, verificare disponibilità di motore, TTS autorizzato, licenze e costi; senza accesso produrre storyboard e segnalare il blocco, non dichiarare video finito. Non cambiare campagne Buffer in corso. 
 ## Cadenza proposta
-Due episodi a settimana per cinque settimane, subordinate a qualità e calendario già attivo. Gli articoli della serie rientrano nella frequenza complessiva 2–3 a settimana, massimo uno al giorno. Misurare a 7 e 28 giorni effettivi; non fissare date di pubblicazione prima di verificare asset e coda. 
+Due episodi a settimana per cinque settimane, subordinate a qualità e calendario già attivo. Gli articoli della serie rientrano nella frequenza complessiva 2–3 a settimana, massimo uno al giorno. Misurare a 7 e 28 giorni effettivi; non fissare date di pubblicazione prima di verificare asset e coda.
+## Direzione artistica V2
+Consultare style-system-v2.md e animation-skills-benchmark.md prima di ogni render. Il benchmark confronta undici skill effettive; il motore locale V2 non esegue Remotion o GSAP. Conservare la voce umana e separare QA tecnico da ascolto e revisione del testo.
