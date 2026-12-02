@@ -66,13 +66,14 @@ export function buildPeopleProfilePages(data,render,e){
       links(projects,e)+links(x.links,e)+'</section>':'';
     const bioText=x.bio?String(x.bio).split(/\n\s*\n/).filter(Boolean).map(y=>'<p>'+e(y).replace(/\n/g,' ')+'</p>').join(''):
       '<p>Profilo in aggiornamento con le informazioni biografiche autorizzate.</p>';
+    const professional=x.slug==='gioele-pio-fragale'?"<section class=\"info-section person-story-section\"><p class=\"person-kicker\">Collaborazioni professionali</p><h2>Consulenza filosofica, orientamento e progettazione</h2><p>Per richieste di confronto filosofico individuale, coaching orientativo, formazione o supporto metodologico alla progettazione, consulta il <a href=\"/portfolio/gioele-pio-fragale/#collaborazioni-professionali\">portfolio e gli ambiti di collaborazione</a>. Il primo contatto consente di verificare disponibilità, obiettivi e modalità. Eventuali incarichi professionali sono distinti dalle attività istituzionali dell’associazione; non si tratta di prestazioni sanitarie o psicologiche.</p><a class=\"info-btn\" href=\"/contatti/\">Richiedi informazioni ↗</a></section>":'';
     const body='<section class="info-section person-detail-layout">'+picture(x,e,true)+
       '<div class="person-detail-copy"><p class="person-kicker">'+e(x.group)+'</p>'+
       (x.specialty?'<p class="person-detail-specialty">'+e(x.specialty)+'</p>':'')+
       '<h2>Il percorso</h2><p class="person-role">'+e(x.role)+'</p>'+
       (x.summary?'<p class="person-detail-lead">'+e(x.summary)+'</p>':'')+
       '<div class="person-bio">'+bioText+'</div>'+
-      '</div></section>'+education+contribution+activities+
+      '</div></section>'+education+contribution+activities+professional+
       '<section class="info-section person-back"><a class="info-btn" href="/chi-siamo/#persone">← Tutte le persone</a> '+
       '<a class="person-contact" href="/contatti/">Contatta Agorà</a>'+cvInline+'</section>';
     const desc=x.slug==='gioele-pio-fragale'?'Gioele Pio Fragale: presidente di Agorà APS, consulenza filosofica, formazione, dialogo socratico e progettazione educativa. Profilo, attività e curriculum.':x.name+', '+x.role+' di Agorà APS. Scheda istituzionale e attività documentate.';
