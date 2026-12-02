@@ -37,3 +37,7 @@ migrations/
 CHAT-BIDIREZIONALE.md
 
 EMAIL-BIDIREZIONALE.md
+
+# Internal SEO operating state, not public website content
+seo/
+.agents/
