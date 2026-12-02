@@ -14,17 +14,19 @@
   "series": {
     "path": "seo/plato/episodes.json",
     "drafts": 10,
-    "source_validated": 0,
+    "source_validated": 1,
     "rendered": 0,
     "published": 0,
     "metrics_rows": 0,
-    "next_episode": "PL-01"
+    "next_episode": "PL-01",
+    "article_drafts": 1,
+    "production_blocker": "Motore di rendering, voce autorizzata, sincronizzazione e controllo qualità non verificati; nessun MP4."
   },
   "next_actions": [
     {
       "priority": 1,
       "task": "Verificare fonti primarie e secondarie e riferimento Stephanus del primo episodio",
-      "status": "open"
+      "status": "completed"
     },
     {
       "priority": 2,
@@ -33,8 +35,8 @@
     },
     {
       "priority": 3,
-      "task": "Validare e pubblicare articolo del primo episodio con workflow CMS, verificare URL pubblico",
-      "status": "open"
+      "task": "Trasferire dossier PL-01 al CMS dopo verifica della coda e limite giornaliero; confermare build e URL pubblico",
+      "status": "draft_ready"
     },
     {
       "priority": 4,
@@ -56,5 +58,6 @@
     "non dichiarare output non verificati"
   ],
   "history": "seo/log.md",
-  "automation": "Agorà SEO Autopilot"
+  "automation": "Agorà SEO Autopilot",
+  "automation_updated": "2026-12-02 — memoria operativa e serie Platone"
 }
