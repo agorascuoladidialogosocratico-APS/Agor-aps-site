@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-02",
+  "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
+  "last_verified": {
+    "sitemap_urls": 62,
+    "source": "seo/log.md; ultimo controllo registrato, non nuova misurazione",
+    "services_public": 5,
+    "services_google_indexed": 0,
+    "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
+    "editorial_pilot_status": "online verificato nel precedente ciclo",
+    "backlinks_acquired_confirmed": 0
+  },
+  "series": {
+    "path": "seo/plato/episodes.json",
+    "drafts": 10,
+    "source_validated": 0,
+    "rendered": 0,
+    "published": 0,
+    "metrics_rows": 0,
+    "next_episode": "PL-01"
+  },
+  "next_actions": [
+    {
+      "priority": 1,
+      "task": "Verificare fonti primarie e secondarie e riferimento Stephanus del primo episodio",
+      "status": "open"
+    },
+    {
+      "priority": 2,
+      "task": "Verificare pipeline rendering e voce autorizzata, costi e compatibilità Buffer; produrre pilota solo quando disponibile",
+      "status": "open"
+    },
+    {
+      "priority": 3,
+      "task": "Validare e pubblicare articolo del primo episodio con workflow CMS, verificare URL pubblico",
+      "status": "open"
+    },
+    {
+      "priority": 4,
+      "task": "Controllare indicizzazione 5 servizi e articolo pilota; verificare fonti e opportunità backlink",
+      "status": "open"
+    },
+    {
+      "priority": 5,
+      "task": "Raccogliere metriche reali a 7/28 giorni e decidere temi/format successivi",
+      "status": "open"
+    }
+  ],
+  "constraints": [
+    "homepage e URL invariati",
+    "portfolio noindex",
+    "nessun costo nuovo senza consenso",
+    "preservare campagne Buffer",
+    "nessuna falsa citazione o attestazione",
+    "non dichiarare output non verificati"
+  ],
+  "history": "seo/log.md",
+  "automation": "Agorà SEO Autopilot"
+}
