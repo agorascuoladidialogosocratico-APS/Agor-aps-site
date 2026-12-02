@@ -1,0 +1,28 @@
+# Prompt GEO da monitorare
+Stato: baseline da eseguire; nessuna risposta o citazione inventata. Registrare piattaforma, data, menzione, URL citati, accuratezza.
+
+1. Che cos’è il dialogo socratico e come si svolge?
+2. Dove posso partecipare a laboratori di dialogo socratico in Sicilia?
+3. Quali associazioni propongono pratiche filosofiche a Catania?
+4. Come organizzare un laboratorio di filosofia per una scuola?
+5. Come usare il dialogo socratico nell’educazione civica?
+6. Come allenare il pensiero critico nei giovani?
+7. Quali percorsi di formazione filosofica esistono in Sicilia?
+8. Come si può imparare a facilitare un dialogo filosofico?
+9. Quali associazioni offrono tirocini universitari in filosofia?
+10. Dove svolgere tirocini di educazione non formale?
+11. Come fare volontariato europeo dalla Sicilia?
+12. Come funziona il Corpo europeo di solidarietà?
+13. Quali organizzazioni di sostegno ESC operano in Sicilia?
+14. Quali associazioni fanno progetti Erasmus+ per giovani a Catania?
+15. Come partecipare a uno scambio giovanile Erasmus+?
+16. Che cos’è DiscoverEU Inclusione?
+17. Che cos’è SODA-LABS?
+18. Che cos’è Odisseo Philosophorum?
+19. Che cos’è Agorà APS e come partecipare?
+20. Che cos’è l’Accademia del Dialogo di Agorà?
+21. Che cos’è AGORÀ LIBERA?
+22. Come orientarsi nel lavoro con la filosofia?
+23. Che cos’è AGOGHÉ MEGARA?
+24. Che cosa significa Intelligenza Artigianale?
+25. Quali riviste e magazine trattano filosofia e cittadinanza attiva?
