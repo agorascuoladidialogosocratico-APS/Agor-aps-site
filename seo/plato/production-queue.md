@@ -2,7 +2,7 @@
 
 | ID | Opera | Domanda | Stato |
 |---|---|---|---|
-| PL-01 | Alcibiade I | Chi sei, oltre il tuo ruolo? | Fonti controllate; dossier articolo/voce pronto; render, QA e pubblicazione aperti |
+| PL-01 | Alcibiade I | Fonti verificate; copione interpretativo consegnato, audio atteso | Fonti controllate; dossier articolo/voce pronto; render, QA e pubblicazione aperti |
 | PL-02 | Lachete | Il coraggio è non avere paura? | Bozza: verificare fonti, renderizzare e validare |
 | PL-03 | Carmide | La calma è sempre saggezza? | Bozza: verificare fonti, renderizzare e validare |
 | PL-04 | Eutifrone | È giusto perché qualcuno lo approva? | Bozza: verificare fonti, renderizzare e validare |
