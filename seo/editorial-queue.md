@@ -15,3 +15,6 @@
 | Progettazione educativa | Modello di obiettivi e indicatori, senza risultati inventati | /servizi/progettazione-europea/ | Da validare |
 | Educazione filosofica in Sicilia | Guida territoriale basata su attività reali | /dialogo-socratico/ | Da validare |
 | Etica della facilitazione | Regole di ascolto e dissenso | /servizi/formazione-facilitazione/ | Da validare |
+
+## Serie trasversale: Platone per la consulenza filosofica
+Dieci episodi pilota dettagliati in seo/plato/episodes.json e seo/plato/production-queue.md. Tutti in bozza; verificare passi primari, produrre asset e confermare pubblicazione prima di avanzare stato. Due episodi/settimana come ipotesi, dentro il limite complessivo degli articoli; non sovrapporre campagne social.
