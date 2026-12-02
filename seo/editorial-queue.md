@@ -3,7 +3,7 @@
 
 | Tema | Risorsa originale da produrre | Destinazione interna | Stato |
 |---|---|---|---|
-| Dialogo socratico in classe, 45 minuti | Sequenza, dilemma, domande e scheda di restituzione | /servizi/formazione-facilitazione/ | JSON e SVG creati 02/12; verifica pubblicazione pendente |
+| Dialogo socratico in classe, 45 minuti | Sequenza, dilemma, domande e scheda di restituzione | /servizi/formazione-facilitazione/ | Pubblicato e verificato 02/12; IndexNow inviato, Google sconosciuto |
 | Consulenza filosofica: come prepararsi | Scheda di domande e limiti del servizio | /servizi/consulenza-filosofica/ | Da validare |
 | Orientamento professionale | Matrice di criteri per scelte di studio e lavoro | /servizi/coaching-orientativo/ | Da validare |
 | Filosofia nelle organizzazioni | Esercizio su decisioni collettive | /servizi/formazione-facilitazione/ | Da validare |
