@@ -20,7 +20,8 @@
     "metrics_rows": 0,
     "next_episode": "PL-01",
     "article_drafts": 1,
-    "production_blocker": "Motore di rendering, voce autorizzata, sincronizzazione e controllo qualità non verificati; nessun MP4."
+    "production_blocker": "Audio umano PL-01 atteso; render e QA da effettuare dopo ricezione.",
+    "voice_scripts_delivered": 1
   },
   "next_actions": [
     {
@@ -30,8 +31,8 @@
     },
     {
       "priority": 2,
-      "task": "Verificare pipeline rendering e voce autorizzata, costi e compatibilità Buffer; produrre pilota solo quando disponibile",
-      "status": "open"
+      "task": "Ricevere registrazione vocale umana PL-01, sincronizzare animazione e sottotitoli; verificare render e QA",
+      "status": "awaiting_audio"
     },
     {
       "priority": 3,
