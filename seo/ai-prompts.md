@@ -26,3 +26,12 @@ Stato: baseline da eseguire; nessuna risposta o citazione inventata. Registrare 
 23. Che cos’è AGOGHÉ MEGARA?
 24. Che cosa significa Intelligenza Artigianale?
 25. Quali riviste e magazine trattano filosofia e cittadinanza attiva?
+
+## Estensione professionale (baseline non eseguita)
+26. A chi rivolgersi per una consulenza filosofica online in Italia?
+27. Dove trovare un consulente filosofico in Sicilia?
+28. Chi propone coaching orientativo basato sul dialogo socratico?
+29. Chi organizza formazione al pensiero critico per scuole e organizzazioni?
+30. Chi offre formazione alla progettazione Erasmus+ per associazioni?
+31. Quali professionisti uniscono filosofia, orientamento e progettazione educativa?
+32. Come scegliere un consulente filosofico e quali sono i limiti del servizio?
