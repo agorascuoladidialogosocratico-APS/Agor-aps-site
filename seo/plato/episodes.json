@@ -9,13 +9,14 @@
       "titolo": "Chi sei, oltre il tuo ruolo?",
       "tema": "cura di sé e identità",
       "riferimento_stephanus_da_controllare": "128a–133c",
-      "stato": "bozza_editoriale",
+      "stato": "fonti_verificate",
       "fonti": [
-        "https://en.wikisource.org/wiki/Alcibiades_I_(Jowett)",
-        "https://en.wikisource.org/wiki/The_Dialogues_of_Plato_(Jowett)/Appendix_I"
+        "https://www.platonicfoundation.org/translation/platos-alcibiades-1/",
+        "https://research-portal.uu.nl/en/publications/self-knowledge-and-politics-in-the-emalcibiades-iem/",
+        "https://www.openplato.org/alcibiades/"
       ],
-      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
-      "voce": "Vuoi essere riconosciuto per ciò che fai. Ma chi sei quando nessuno ti attribuisce un ruolo? Nell’Alcibiade primo, dialogo di attribuzione discussa, Socrate sposta l’attenzione dall’ambizione politica alla conoscenza di sé. Non basta conoscere ciò che possediamo: occorre interrogare chi se ne serve. Oggi, davanti a una scelta professionale, distingui ciò che desideri da ciò che credi di dover desiderare. Quale criterio useresti se nessuno ti osservasse?",
+      "verifica": "2026-12-02: testo primario Horan consultato nei passi pertinenti; scheda e abstract Joosse (2019) consultati. Nessuna collazione critica integrale; repertorio greco individuato. Nessuna citazione letterale.",
+      "voce": "Quanto di ciò che chiami «io» coincide con il tuo ruolo? Nell’Alcibiade primo, dialogo di attribuzione discussa, Socrate interroga un giovane ambizioso: prima di governare la città, che cosa occorre conoscere di sé? Il testo distingue la cura di sé dalla cura di ciò che ci appartiene. E propone l’immagine di un occhio che si riconosce in un altro occhio. Oggi possiamo riprendere questa domanda, senza confondere le due epoche. Quando scegli una direzione professionale, quali ragioni riconosci come tue? Quali dipendono soltanto dal riconoscimento degli altri? Non cercare subito una risposta: esamina la domanda.",
       "visual": "maschere di ruolo che si separano da una figura; specchio astratto; bivio",
       "domanda": "Quale criterio ti appartiene davvero?",
       "caption": "Chi sei, oltre il tuo ruolo? Alcibiade I: una lettura filosofica, non una formula di autoaiuto. Quale criterio ti appartiene davvero? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
@@ -25,25 +26,32 @@
       "sceneggiatura": [
         {
           "tempo": "0–5 s",
-          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+          "azione": "Maschere e titolo: chi sei, oltre il tuo ruolo?"
         },
         {
-          "tempo": "5–23 s",
-          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+          "tempo": "5–17 s",
+          "azione": "Città stilizzata, due interlocutori; attribuzione discussa"
         },
         {
-          "tempo": "23–43 s",
-          "azione": "Parte applicativa; maschere di ruolo che si separano da una figura; specchio astratto; bivio"
+          "tempo": "17–31 s",
+          "azione": "Oggetti si allontanano, occhi si riflettono, riferimenti Stephanus"
         },
         {
-          "tempo": "43–55 s",
-          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+          "tempo": "31–48 s",
+          "azione": "Bivio professionale e criteri di scelta"
+        },
+        {
+          "tempo": "48–55 s",
+          "azione": "Domanda finale, logo e CTA"
         }
       ],
       "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: maschere di ruolo che si separano da una figura; specchio astratto; bivio. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
       "asset_video": null,
       "pubblicazione": null,
-      "metriche": null
+      "metriche": null,
+      "riferimento_stephanus_verificato": "128a–130e; 132d–133c",
+      "dossier": "seo/plato/PL-01-alcibiade.md",
+      "durata": "indicativa, da sincronizzare a voce effettiva"
     },
     {
       "id": "PL-02",
