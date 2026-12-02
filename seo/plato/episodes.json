@@ -53,8 +53,10 @@
       "dossier": "seo/plato/PL-01-alcibiade.md",
       "durata": "55–75 s indicativi, da sincronizzare alla registrazione",
       "copione_registrazione": "seo/plato/PL-01-voce.md",
-      "stato_voce": "copione_consegnato_audio_atteso",
-      "voce_prevista": "Gioele Pio Fragale, registrazione fornita direttamente; nessuna clonazione"
+      "stato_voce": "registrazione_ricevuta",
+      "voce_prevista": "Gioele Pio Fragale, registrazione fornita direttamente; nessuna clonazione",
+      "stato_video": "prototipo_locale_renderizzato_qa_pending",
+      "note_render": "Prototipo consegnato in chat; 54 s, 1080×1920, 30 fps H.264/AAC, sei scene originali, voce umana. Sottotitoli dal copione allineati approssimativamente alle pause; revisione necessaria. Non presente nel repository e non pubblicato."
     },
     {
       "id": "PL-02",
