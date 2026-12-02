@@ -1,0 +1,427 @@
+{
+  "serie": "Platone per la consulenza filosofica",
+  "versione": 1,
+  "stato": "10 bozze; nessun video o articolo di serie pubblicato",
+  "episodi": [
+    {
+      "id": "PL-01",
+      "dialogo": "Alcibiade I",
+      "titolo": "Chi sei, oltre il tuo ruolo?",
+      "tema": "cura di sé e identità",
+      "riferimento_stephanus_da_controllare": "128a–133c",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://en.wikisource.org/wiki/Alcibiades_I_(Jowett)",
+        "https://en.wikisource.org/wiki/The_Dialogues_of_Plato_(Jowett)/Appendix_I"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Vuoi essere riconosciuto per ciò che fai. Ma chi sei quando nessuno ti attribuisce un ruolo? Nell’Alcibiade primo, dialogo di attribuzione discussa, Socrate sposta l’attenzione dall’ambizione politica alla conoscenza di sé. Non basta conoscere ciò che possediamo: occorre interrogare chi se ne serve. Oggi, davanti a una scelta professionale, distingui ciò che desideri da ciò che credi di dover desiderare. Quale criterio useresti se nessuno ti osservasse?",
+      "visual": "maschere di ruolo che si separano da una figura; specchio astratto; bivio",
+      "domanda": "Quale criterio ti appartiene davvero?",
+      "caption": "Chi sei, oltre il tuo ruolo? Alcibiade I: una lettura filosofica, non una formula di autoaiuto. Quale criterio ti appartiene davvero? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/consulenza-filosofica/",
+      "articolo_previsto": "/magazine/platone-alcibiade-cura-di-se/",
+      "brief_articolo": "Spiegare il problema nel Alcibiade I, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su cura di sé e identità; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/consulenza-filosofica/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; maschere di ruolo che si separano da una figura; specchio astratto; bivio"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: maschere di ruolo che si separano da una figura; specchio astratto; bivio. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-02",
+      "dialogo": "Lachete",
+      "titolo": "Il coraggio è non avere paura?",
+      "tema": "coraggio e decisione",
+      "riferimento_stephanus_da_controllare": "190e–199e",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Se resti fermo davanti a un pericolo, sei necessariamente coraggioso? Nel Lachete Socrate mette alla prova le definizioni del coraggio. La resistenza può essere anche ostinazione; il dialogo non si chiude con una definizione definitiva. Trasportiamo la domanda nella vita quotidiana: quando insistere è una scelta ragionata e quando è soltanto incapacità di cambiare? Pensa a una decisione che stai rimandando. Quali ragioni renderebbero sensato agire, oppure fermarti?",
+      "visual": "sentiero ventoso; figura ferma poi due percorsi; bussola",
+      "domanda": "Quando insistere diventa ostinazione?",
+      "caption": "Il coraggio è non avere paura? Lachete: una lettura filosofica, non una formula di autoaiuto. Quando insistere diventa ostinazione? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/coaching-orientativo/",
+      "articolo_previsto": "/magazine/platone-lachete-coraggio/",
+      "brief_articolo": "Spiegare il problema nel Lachete, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su coraggio e decisione; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/coaching-orientativo/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; sentiero ventoso; figura ferma poi due percorsi; bussola"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: sentiero ventoso; figura ferma poi due percorsi; bussola. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-03",
+      "dialogo": "Carmide",
+      "titolo": "La calma è sempre saggezza?",
+      "tema": "moderazione e consapevolezza",
+      "riferimento_stephanus_da_controllare": "159b–165b; 175a–176d",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Una persona tranquilla è necessariamente saggia? Nel Carmide, Socrate discute diverse definizioni della sophrosyne, spesso tradotta come temperanza o moderazione. La quiete non basta a definirla, e neppure la conoscenza di sé risolve facilmente il problema. Quando chiami equilibrio una tua scelta, stai descrivendo un comportamento o giustificando una convinzione? Prova a cercare un controesempio: una situazione in cui agire rapidamente sarebbe più ragionevole che restare calmi.",
+      "visual": "acqua immobile; cerchi concentrici; azione rapida che spezza la simmetria",
+      "domanda": "Che cosa chiami equilibrio, e perché?",
+      "caption": "La calma è sempre saggezza? Carmide: una lettura filosofica, non una formula di autoaiuto. Che cosa chiami equilibrio, e perché? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/consulenza-filosofica/",
+      "articolo_previsto": "/magazine/platone-carmide-moderazione/",
+      "brief_articolo": "Spiegare il problema nel Carmide, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su moderazione e consapevolezza; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/consulenza-filosofica/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; acqua immobile; cerchi concentrici; azione rapida che spezza la simmetria"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: acqua immobile; cerchi concentrici; azione rapida che spezza la simmetria. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-04",
+      "dialogo": "Eutifrone",
+      "titolo": "È giusto perché qualcuno lo approva?",
+      "tema": "autorità e ragioni morali",
+      "riferimento_stephanus_da_controllare": "10a–11b",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Nel dialogo Eutifrone, Socrate interroga la pietà religiosa: ciò che è pio è amato dagli dèi perché è pio, oppure è pio perché essi lo amano? Il dilemma riguarda una questione precisa del testo, ma possiamo usarlo per una riflessione contemporanea. Quando una scelta è approvata dal tuo gruppo, quali ragioni indipendenti la rendono buona? Immagina che il gruppo cambi opinione. Cambierebbe anche il tuo giudizio?",
+      "visual": "due piatti di bilancia; folla di ombre; figura con una domanda",
+      "domanda": "L’approvazione è una ragione sufficiente?",
+      "caption": "È giusto perché qualcuno lo approva? Eutifrone: una lettura filosofica, non una formula di autoaiuto. L’approvazione è una ragione sufficiente? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/consulenza-filosofica/",
+      "articolo_previsto": "/magazine/platone-eutifrone-autorita/",
+      "brief_articolo": "Spiegare il problema nel Eutifrone, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su autorità e ragioni morali; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/consulenza-filosofica/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; due piatti di bilancia; folla di ombre; figura con una domanda"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: due piatti di bilancia; folla di ombre; figura con una domanda. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-05",
+      "dialogo": "Gorgia",
+      "titolo": "Convincere significa avere ragione?",
+      "tema": "persuasione e conoscenza",
+      "riferimento_stephanus_da_controllare": "454e–455a; 462b–466a",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Plato/gorgias.html",
+        "https://plato.stanford.edu/entries/plato-rhetoric/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Un discorso convincente è necessariamente vero? Nel Gorgia, Socrate distingue la persuasione che produce credenza da quella legata alla conoscenza, e critica la retorica ridotta a pratica di compiacimento. Oggi possiamo applicare questa distinzione alle riunioni, alle pubblicità e ai social. Prima di accettare un discorso, prova a separare il suo effetto su di te dalle ragioni che lo sostengono. Quale prova potrebbe farti cambiare idea?",
+      "visual": "onde di parole che avvolgono una figura; parole divise da una lente; foglio di prove",
+      "domanda": "Che cosa ti convince: la ragione o l’effetto?",
+      "caption": "Convincere significa avere ragione? Gorgia: una lettura filosofica, non una formula di autoaiuto. Che cosa ti convince: la ragione o l’effetto? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/formazione-facilitazione/",
+      "articolo_previsto": "/magazine/platone-gorgia-persuasione/",
+      "brief_articolo": "Spiegare il problema nel Gorgia, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su persuasione e conoscenza; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/formazione-facilitazione/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; onde di parole che avvolgono una figura; parole divise da una lente; foglio di prove"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: onde di parole che avvolgono una figura; parole divise da una lente; foglio di prove. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-06",
+      "dialogo": "Menone",
+      "titolo": "Come impari ciò che ancora non sai?",
+      "tema": "ricerca e apprendimento",
+      "riferimento_stephanus_da_controllare": "80d–86c",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Plato/meno.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Come puoi cercare qualcosa che non conosci? È il paradosso che Menone pone a Socrate. La risposta del dialogo passa per la reminiscenza e l’interrogazione geometrica dello schiavo: non una teoria moderna dell’apprendimento. Possiamo però ricavarne una domanda pratica. Davanti a un problema nuovo, quali ipotesi puoi formulare e quali errori puoi riconoscere? Invece di fingere di sapere, individua ciò che ti manca. Quale domanda ti permetterebbe di iniziare?",
+      "visual": "pagina vuota; geometria quadrata animata; percorso di ipotesi",
+      "domanda": "Quale domanda apre la tua ricerca?",
+      "caption": "Come impari ciò che ancora non sai? Menone: una lettura filosofica, non una formula di autoaiuto. Quale domanda apre la tua ricerca? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/formazione-facilitazione/",
+      "articolo_previsto": "/magazine/platone-menone-apprendimento/",
+      "brief_articolo": "Spiegare il problema nel Menone, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su ricerca e apprendimento; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/formazione-facilitazione/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; pagina vuota; geometria quadrata animata; percorso di ipotesi"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: pagina vuota; geometria quadrata animata; percorso di ipotesi. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-07",
+      "dialogo": "Fedro",
+      "titolo": "Parlare bene significa ascoltare?",
+      "tema": "discorso e interlocutore",
+      "riferimento_stephanus_da_controllare": "270b–272b; 277b–278b",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-rhetoric/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Nel Fedro, il discorso ben costruito non si riduce alla tecnica di ottenere consenso: richiede conoscenza dell’argomento e attenzione alla natura dell’anima di chi ascolta. Non è un manuale di comunicazione moderna. Ma ci invita a interrogarci: quando parli con qualcuno, stai cercando di comprendere o soltanto di ottenere una risposta? In un conflitto, prova a riformulare la posizione dell’altro senza caricature. Che cosa cambia nella tua domanda?",
+      "visual": "due figure sotto un albero; onde di parole; due linee che si incontrano",
+      "domanda": "Sai riformulare le ragioni dell’altro?",
+      "caption": "Parlare bene significa ascoltare? Fedro: una lettura filosofica, non una formula di autoaiuto. Sai riformulare le ragioni dell’altro? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/consulenza-filosofica/",
+      "articolo_previsto": "/magazine/platone-fedro-ascolto/",
+      "brief_articolo": "Spiegare il problema nel Fedro, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su discorso e interlocutore; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/consulenza-filosofica/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; due figure sotto un albero; onde di parole; due linee che si incontrano"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: due figure sotto un albero; onde di parole; due linee che si incontrano. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-08",
+      "dialogo": "Apologia di Socrate",
+      "titolo": "Quanto vale una vita esaminata?",
+      "tema": "integrità e responsabilità",
+      "riferimento_stephanus_da_controllare": "29d–30b; 38a",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Plato/apology.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Nell’Apologia, il Socrate rappresentato da Platone difende la propria attività di interrogazione anche davanti al tribunale. L’esame della vita ha un valore che non coincide con la reputazione o il successo. Non significa ignorare le conseguenze delle proprie azioni. La domanda per noi è più concreta: quali convinzioni meritano di essere riesaminate anche quando sono comode? Pensa a un’abitudine che nessuno mette in discussione. Quale ragione la giustifica?",
+      "visual": "agorà stilizzata; ombre del tribunale; taccuino aperto",
+      "domanda": "Quale convinzione non hai mai interrogato?",
+      "caption": "Quanto vale una vita esaminata? Apologia di Socrate: una lettura filosofica, non una formula di autoaiuto. Quale convinzione non hai mai interrogato? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/consulenza-filosofica/",
+      "articolo_previsto": "/magazine/platone-apologia-vita-esaminata/",
+      "brief_articolo": "Spiegare il problema nel Apologia di Socrate, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su integrità e responsabilità; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/consulenza-filosofica/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; agorà stilizzata; ombre del tribunale; taccuino aperto"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: agorà stilizzata; ombre del tribunale; taccuino aperto. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-09",
+      "dialogo": "Critone",
+      "titolo": "Rispondere a un torto con un torto?",
+      "tema": "giustizia e coerenza",
+      "riferimento_stephanus_da_controllare": "49a–49e; 50a–54d",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Nel Critone, l’amico di Socrate propone la fuga dal carcere. Socrate interroga la giustizia della scelta e sostiene che subire un’ingiustizia non autorizza automaticamente a commetterne un’altra. Il discorso delle Leggi apre un problema ulteriore, quello del rapporto con la città. Oggi non ne ricaviamo un obbligo di obbedienza cieca. Chiediamoci invece: quando ci sentiamo trattati ingiustamente, quali criteri vogliamo continuare a rispettare?",
+      "visual": "porta e chiave simboliche; bilancia; due percorsi divergenti",
+      "domanda": "Quale principio conserveresti anche nel conflitto?",
+      "caption": "Rispondere a un torto con un torto? Critone: una lettura filosofica, non una formula di autoaiuto. Quale principio conserveresti anche nel conflitto? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/dialogo-socratico/",
+      "articolo_previsto": "/magazine/platone-critone-giustizia/",
+      "brief_articolo": "Spiegare il problema nel Critone, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su giustizia e coerenza; distinguere testo e applicazione contemporanea, citare fonti, link a /dialogo-socratico/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; porta e chiave simboliche; bilancia; due percorsi divergenti"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: porta e chiave simboliche; bilancia; due percorsi divergenti. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    },
+    {
+      "id": "PL-10",
+      "dialogo": "Sofista",
+      "titolo": "Una frase plausibile è una frase vera?",
+      "tema": "verità e intelligenza artigianale",
+      "riferimento_stephanus_da_controllare": "261c–263d",
+      "stato": "bozza_editoriale",
+      "fonti": [
+        "https://classics.mit.edu/Browse/browse-Plato.html",
+        "https://plato.stanford.edu/entries/plato-sophstate/"
+      ],
+      "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
+      "voce": "Nel Sofista, lo Straniero di Elea affronta la possibilità del discorso falso. Una frase può parlare di qualcuno e attribuirgli qualcosa che non corrisponde a ciò che è. Questa ricerca non riguarda l’intelligenza artificiale, ma può offrire un punto di partenza per interrogarla. Quando una risposta sembra fluida e convincente, separa ciò che afferma dalle prove disponibili. Quale fonte indipendente permetterebbe di verificarla?",
+      "visual": "parole che compongono una frase; due figure simboliche; lente su fonti",
+      "domanda": "Come verificheresti ciò che sembra vero?",
+      "caption": "Una frase plausibile è una frase vera? Sofista: una lettura filosofica, non una formula di autoaiuto. Come verificheresti ciò che sembra vero? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
+      "cta": "/servizi/formazione-facilitazione/",
+      "articolo_previsto": "/magazine/platone-sofista-verita/",
+      "brief_articolo": "Spiegare il problema nel Sofista, il contesto argomentativo e l’eventuale aporia; proporre un esercizio originale su verità e intelligenza artigianale; distinguere testo e applicazione contemporanea, citare fonti, link a /servizi/formazione-facilitazione/.",
+      "sceneggiatura": [
+        {
+          "tempo": "0–5 s",
+          "azione": "Domanda iniziale in grande, ingresso del motivo grafico"
+        },
+        {
+          "tempo": "5–23 s",
+          "azione": "Prima parte della voce: contesto del dialogo e problema filosofico"
+        },
+        {
+          "tempo": "23–43 s",
+          "azione": "Parte applicativa; parole che compongono una frase; due figure simboliche; lente su fonti"
+        },
+        {
+          "tempo": "43–55 s",
+          "azione": "Domanda finale, riferimento al testo, logo e invito a consultare Agorà"
+        }
+      ],
+      "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: parole che compongono una frase; due figure simboliche; lente su fonti. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
+      "asset_video": null,
+      "pubblicazione": null,
+      "metriche": null
+    }
+  ]
+}
