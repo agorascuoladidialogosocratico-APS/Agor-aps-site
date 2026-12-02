@@ -20,8 +20,10 @@
     "metrics_rows": 0,
     "next_episode": "PL-01",
     "article_drafts": 1,
-    "production_blocker": "PL-01: prototipo MP4 locale creato con voce umana (54 s, 1080×1920, H.264/AAC, 30 fps); sottotitoli basati sul copione, sincronizzazione da verificare; approvazione QA e trasferimento asset da effettuare.",
-    "voice_scripts_delivered": 1
+    "production_blocker": "PL-01 V2 consegnato in chat: revisione audio percettiva, allineamento verbatim dei sottotitoli, QA mobile e approvazione pendenti. Nessuna pubblicazione.",
+    "voice_scripts_delivered": 1,
+    "style_system": "seo/plato/style-system-v2.md",
+    "animation_benchmark": "seo/plato/animation-skills-benchmark.md"
   },
   "next_actions": [
     {
@@ -31,7 +33,7 @@
     },
     {
       "priority": 2,
-      "task": "Revisionare prototipo PL-01, verificare sottotitoli rispetto alla registrazione effettiva, approvare e trasferire asset finale",
+      "task": "Revisionare prototipo PL-01 V2; verificare trascrizione e sottotitoli, approvare e trasferire solo asset finale",
       "status": "qa_pending"
     },
     {
