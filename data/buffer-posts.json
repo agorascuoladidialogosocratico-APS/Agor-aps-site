@@ -287,6 +287,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-01T12:03:33.579Z"
       }
+    },
+    "archivio-filosofi-per-errore": {
+      "facebook": {
+        "id": "6b1009ece982dcd4e47e44a2",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-02T12:07:14.170Z"
+      },
+      "instagram": {
+        "id": "6b1009f2c8fd4a300f392629",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-02T12:07:24.775Z"
+      }
     }
   }
 }
