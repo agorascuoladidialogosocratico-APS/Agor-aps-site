@@ -16,3 +16,6 @@ Metodo: Illyism/seo-skills, seo-autopilot (MIT), https://github.com/Illyism/seo-
 - ARCI Catania: https://www.arcicatania.it/esc/ e https://www.arcicatania.it/dialogue-for-change/ (mobilità e educazione civica)
 - INDIRE PATHS: https://paths.indire.it/ (riferimento educativo istituzionale)
 Snapshot sitemap concorrenti e confronto sistematico ancora da effettuare.
+
+## Estensione professionale — 2026-12-02
+Obiettivo aggiuntivo: richieste qualificate di consulenza filosofica, coaching orientativo, formazione/facilitazione e progettazione sociale/europea. Distinguere il professionista da Agorà APS; nessun prezzo, accreditamento, disponibilità o esito garantito senza conferma. Mantenere il portfolio /portfolio/gioele-pio-fragale/ noindex e non inserire la pagina personale in homepage. Analisi concorrenti: seo/competitors/professional-benchmark-2026-12-02.md. Vincolo Erasmus+ originalità delle candidature: https://erasmus-plus.ec.europa.eu/programme-guide/part-c/financial-conditions. Prima di attivare vendita o appuntamenti vincolanti verificare inquadramento professionale e associativo, legge 4/2013 e CTS art.17.
