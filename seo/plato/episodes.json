@@ -55,8 +55,9 @@
       "copione_registrazione": "seo/plato/PL-01-voce.md",
       "stato_voce": "registrazione_ricevuta",
       "voce_prevista": "Gioele Pio Fragale, registrazione fornita direttamente; nessuna clonazione",
-      "stato_video": "prototipo_locale_renderizzato_qa_pending",
-      "note_render": "Prototipo consegnato in chat; 54 s, 1080×1920, 30 fps H.264/AAC, sei scene originali, voce umana. Sottotitoli dal copione allineati approssimativamente alle pause; revisione necessaria. Non presente nel repository e non pubblicato."
+      "stato_video": "prototipo_v2_locale_qa_pending",
+      "note_render": "V2 in chat: 54 s, 1080×1920/30 fps (sorgente 900×1600/24 fps), H.264/AAC, illustrazioni 2D originali a rilievo, camera lenta. Master audio da originale con adeclip, EQ, denoise moderato, de-essing, compressione, loudness -16.32 LUFS e -1.45 dBTP. Decodifica completa e sei fotogrammi chiave verificati. Sottotitoli sintetici non verbatim, controllo audio percettivo e QA mobile pendenti. Non pubblicato.",
+      "style_system": "seo/plato/style-system-v2.md"
     },
     {
       "id": "PL-02",
