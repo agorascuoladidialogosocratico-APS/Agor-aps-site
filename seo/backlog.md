@@ -12,3 +12,6 @@
 
 ## Priorità professionali aggiunte — 2026-12-02
 P0: migliorare profilo indicizzabile e percorso contatto; verificare live. P1: area servizi indicizzabile con quattro ambiti distinti, CTA, metodo, evidenze, FAQ e limiti; salvaguardare portfolio noindex. P2: pagine verticali solo quando contenuto e domanda giustificano URL separati; evitare duplicazione con /formazione/ e /progetti/agora-libera/. P3: misurare query non branded, richieste pertinenti per ambito, referral e citazioni IA; comparare settimanalmente pagine concorrenti; verificare tariffe e modalità prima di pubblicarle. P4: contenuti di approfondimento originali e risorse gratuite; no acquisizione di dati sensibili o promesse di finanziamento.
+
+## Chiusura tecnica PR #55 — 2026-12-02
+P0/P1: codice unito a main, build statica e validazione Cloudflare/JS superate. Priorità immediata: verificare deploy produzione delle cinque pagine /servizi/ e sitemap 61 URL, poiché il controllo pubblico post-merge restituisce ancora 56 URL, due 404 e tre bot_blocked. Verificare contenuti, canonical, link, resa mobile e aggiornare keyword-map a live solo dopo conferma pubblica; poi inviare IndexNow e ispezionare Search Console. Se 404 persistono, diagnosticare deploy Cloudflare senza modifiche alla cieca. Mantenere portfolio noindex e homepage invariata.
