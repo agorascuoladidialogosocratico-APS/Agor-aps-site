@@ -1,0 +1,14 @@
+# Coda pilota — 10 episodi
+
+| ID | Opera | Domanda | Stato |
+|---|---|---|---|
+| PL-01 | Alcibiade I | Chi sei, oltre il tuo ruolo? | Bozza: verificare fonti, renderizzare e validare |
+| PL-02 | Lachete | Il coraggio è non avere paura? | Bozza: verificare fonti, renderizzare e validare |
+| PL-03 | Carmide | La calma è sempre saggezza? | Bozza: verificare fonti, renderizzare e validare |
+| PL-04 | Eutifrone | È giusto perché qualcuno lo approva? | Bozza: verificare fonti, renderizzare e validare |
+| PL-05 | Gorgia | Convincere significa avere ragione? | Bozza: verificare fonti, renderizzare e validare |
+| PL-06 | Menone | Come impari ciò che ancora non sai? | Bozza: verificare fonti, renderizzare e validare |
+| PL-07 | Fedro | Parlare bene significa ascoltare? | Bozza: verificare fonti, renderizzare e validare |
+| PL-08 | Apologia di Socrate | Quanto vale una vita esaminata? | Bozza: verificare fonti, renderizzare e validare |
+| PL-09 | Critone | Rispondere a un torto con un torto? | Bozza: verificare fonti, renderizzare e validare |
+| PL-10 | Sofista | Una frase plausibile è una frase vera? | Bozza: verificare fonti, renderizzare e validare |
