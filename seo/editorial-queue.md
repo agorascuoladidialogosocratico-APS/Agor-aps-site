@@ -1,0 +1,17 @@
+# Coda editoriale — proposte da validare
+02 dicembre 2026. Le query sono ipotesi, non volumi misurati. Prima di ogni articolo verificare SERP, duplicati e fonti; nessun contenuto deve essere pubblicato solo per rispettare una quota.
+
+| Tema | Risorsa originale da produrre | Destinazione interna | Stato |
+|---|---|---|---|
+| Dialogo socratico in classe, 45 minuti | Sequenza, dilemma, domande e scheda di restituzione | /servizi/formazione-facilitazione/ | JSON e SVG creati 02/12; verifica pubblicazione pendente |
+| Consulenza filosofica: come prepararsi | Scheda di domande e limiti del servizio | /servizi/consulenza-filosofica/ | Da validare |
+| Orientamento professionale | Matrice di criteri per scelte di studio e lavoro | /servizi/coaching-orientativo/ | Da validare |
+| Filosofia nelle organizzazioni | Esercizio su decisioni collettive | /servizi/formazione-facilitazione/ | Da validare |
+| Europrogettazione: analisi dei bisogni | Esempio didattico di albero problemi e obiettivi | /servizi/progettazione-europea/ | Da validare |
+| Cittadinanza attiva | Scheda per argomentare un disaccordo | /dialogo-socratico/ | Da validare |
+| IA e pensiero critico | Checklist di verifica di una risposta IA | /magazine/intelligenza-artigianale-ai-e-liberta-di-giudizio/ | Da validare |
+| Fonti e disinformazione | Scheda di confronto tra due notizie | /progetti/ | Da validare |
+| Volontariato europeo | Checklist di orientamento ai requisiti ufficiali | /volontariato-esc/ | Da validare su fonti aggiornate |
+| Progettazione educativa | Modello di obiettivi e indicatori, senza risultati inventati | /servizi/progettazione-europea/ | Da validare |
+| Educazione filosofica in Sicilia | Guida territoriale basata su attività reali | /dialogo-socratico/ | Da validare |
+| Etica della facilitazione | Regole di ascolto e dissenso | /servizi/formazione-facilitazione/ | Da validare |
