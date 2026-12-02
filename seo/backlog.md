@@ -9,3 +9,6 @@
 8. Misurare LCP/CLS/INP, preferibilmente con PageSpeed Insights gratuito; non inventare valori dopo ottimizzazione CSS e WebP.
 9. Eseguire i 25 prompt IA e registrare risposte, fonti, piattaforma e data; nessuna citazione IA verificata per ora.
 10. Ricerca keyword e snapshot comparabili; preparare contenuti originali o risorsa didattica gratuita, solo dopo confronto SERP e approvazione dei fatti.
+
+## Priorità professionali aggiunte — 2026-12-02
+P0: migliorare profilo indicizzabile e percorso contatto; verificare live. P1: area servizi indicizzabile con quattro ambiti distinti, CTA, metodo, evidenze, FAQ e limiti; salvaguardare portfolio noindex. P2: pagine verticali solo quando contenuto e domanda giustificano URL separati; evitare duplicazione con /formazione/ e /progetti/agora-libera/. P3: misurare query non branded, richieste pertinenti per ambito, referral e citazioni IA; comparare settimanalmente pagine concorrenti; verificare tariffe e modalità prima di pubblicarle. P4: contenuti di approfondimento originali e risorse gratuite; no acquisizione di dati sensibili o promesse di finanziamento.
