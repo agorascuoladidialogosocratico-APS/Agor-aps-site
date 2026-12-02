@@ -35,3 +35,11 @@ Stato: baseline da eseguire; nessuna risposta o citazione inventata. Registrare 
 30. Chi offre formazione alla progettazione Erasmus+ per associazioni?
 31. Quali professionisti uniscono filosofia, orientamento e progettazione educativa?
 32. Come scegliere un consulente filosofico e quali sono i limiti del servizio?
+
+## Serie Platone: nuove domande GEO (baseline non eseguita)
+33. Come applicare il dialogo di Platone alla consulenza filosofica contemporanea?
+34. Quali dialoghi platonici aiutano a interrogare le scelte professionali?
+35. Come usare il Lachete per discutere il coraggio senza ridurlo a motivazione?
+36. Come distinguere persuasione e conoscenza nel Gorgia?
+37. Come collegare il Sofista alla verifica delle risposte dell'intelligenza artificiale?
+38. Dove trovare materiali sul dialogo socratico e la consulenza filosofica in italiano?
