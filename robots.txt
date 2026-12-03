@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /registro-docente/
 Disallow: /editor/
 Disallow: /operatore/
 Disallow: /api/
