@@ -1,3 +1,4 @@
+import {handlePrivateRegister} from './teacher-register-private.js';
 import {handleMembersArea} from './members-area.js';
 import {handleTeacherArea} from './teacher-area.js';
 import {handleCandidateGuide} from './candidate-guide.js';
@@ -90,6 +91,7 @@ async function processMembershipInterest(request,env){
 export default {
  async fetch(request,env){
    const pathname=new URL(request.url).pathname;
+   if(pathname==='/registro-docente'||pathname.startsWith('/registro-docente/'))return handlePrivateRegister(request,env);
    if(pathname==='/soci'||pathname.startsWith('/soci/'))return handleMembersArea(request,env);
    if(pathname==='/guida-candidature'||pathname.startsWith('/guida-candidature/'))return handleCandidateGuide(request,env);
    if(pathname==='/area-docenti/cornaredo'||pathname.startsWith('/area-docenti/cornaredo/'))return handleTeacherArea(request,env);
