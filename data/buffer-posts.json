@@ -303,6 +303,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-02T12:07:24.775Z"
       }
+    },
+    "archivio-vedere-la-realta-davanti-agli-occhi": {
+      "facebook": {
+        "id": "6b115d1629e4b8cede46789e",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-03T12:14:18.862Z"
+      },
+      "instagram": {
+        "id": "6b115d1b2981d89f6ce5f64f",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-03T12:14:29.289Z"
+      }
     }
   }
 }
