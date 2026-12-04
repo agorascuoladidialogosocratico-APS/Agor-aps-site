@@ -319,6 +319,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-03T12:14:29.289Z"
       }
+    },
+    "archivio-soffrire-e-creare": {
+      "facebook": {
+        "id": "6b130b018375ebce2d725dea",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-04T18:48:38.360Z"
+      },
+      "instagram": {
+        "id": "6b130b06d295acd3382ce7fa",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-04T18:48:46.894Z"
+      }
     }
   }
 }
