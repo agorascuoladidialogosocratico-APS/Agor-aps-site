@@ -335,6 +335,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-04T18:48:46.894Z"
       }
+    },
+    "archivio-atomi-vuoto-e-crisiprogettuali": {
+      "facebook": {
+        "id": "6b145aa26f7991d6c5d07b1a",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-05T18:40:39.396Z"
+      },
+      "instagram": {
+        "id": "6b145aa71835e1e9e9d5b6ac",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-05T18:40:49.918Z"
+      }
     }
   }
 }
