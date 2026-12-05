@@ -19,3 +19,8 @@ P0/P1: codice unito a main, build statica e validazione Cloudflare/JS superate. 
 Deploy delle cinque pagine servizi e sitemap 61 URL confermati. Pagine tecnicamente indicizzabili; GSC 0/5, tutte sconosciute. IndexNow inviato. Priorità residua: richiesta di indicizzazione manuale in GSC, poi verifica periodica stato e query professionali, controllo visivo mobile e misurazione prestazioni; non reinviare IndexNow senza nuove modifiche.
 ## Autorevolezza ed editoriale — 2026-12-02
 Pilota pubblicato e verificato; sitemap 62 URL. Priorità: controllare Google e resa mobile, collegare la scheda da altre pagine pertinenti, verificare campo sito nel Portale europeo e proporre aggiornamento della scheda Spazi Esclusi. Continuare confronti concorrenti e risorse originali seguendo seo/editorial-protocol.md, non duplicare argomenti e non forzare pubblicazioni. Verificare link acquisiti da fonti indipendenti e monitorare richieste reali.
+
+## Engagement — 2026-12-05
+- P0: PR #56 in bozza; completare build, QA mobile, verifica link e deploy prima di chiudere. Sorgente e HTML allineati, nessun merge.
+- P1: verificare collegamento GA4 e consenso esistente; misurare CTA e conversioni aggregate senza nuove raccolte dati non autorizzate.
+- P2: risorse interattive originali e percorsi editoriali pertinenti, rispettare coda e vincoli; misurare 7/28 giorni.
