@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 62,
@@ -62,5 +62,23 @@
   ],
   "history": "seo/log.md",
   "automation": "Agorà SEO Autopilot",
-  "automation_updated": "2026-12-02 — memoria operativa e serie Platone"
+  "automation_updated": "2026-12-02 — memoria operativa e serie Platone",
+  "engagement_review": {
+    "date": "2026-12-05",
+    "report": "seo/reports/2026-12-05.md",
+    "pr": 56,
+    "status": "draft_not_merged",
+    "sitemap_source_urls": 62,
+    "sitemap_live_verified": false,
+    "ga4_openseo": "not_connected",
+    "gsc_last_final_window": "2026-11-26/2026-12-02",
+    "gsc_clicks": 9,
+    "gsc_impressions": 46,
+    "strategic_urls_inspected": 10,
+    "strategic_urls_indexed": 0,
+    "strategic_urls_discovered": 6,
+    "strategic_urls_unknown": 4,
+    "build_verified": false,
+    "deploy_verified": false
+  }
 }
