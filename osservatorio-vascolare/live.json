@@ -1,10 +1,21 @@
 {
-  "generated_at": "2026-12-04T16:11:12+01:00",
+  "generated_at": "2026-12-05T16:50:10+01:00",
   "status": "checked",
   "scope": "Segnalazioni RSS automatiche da verificare; non dimostrano bandi aperti",
   "sources_checked": 7,
   "sources_total": 7,
   "alerts": [
+    {
+      "id": "0c02822b32bd5e30",
+      "title": "Siracusa, l’appello dei pazienti dell’Umberto I: “Un reparto per la Chirurgia vascolare” - Siracusa News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3FVNTZFSFN0b0ZPSm1sX3ItcUJMY2NOLU51Ykh4WFN1d2dKbnBaOUxldjlydTdwUzU4R2hjNXUzdzUzaVRSeDk0MHZWU3hPYzJya1ZUekhnQXpFWGV4c0lhY2E1d0NhNm41RUdaSmZyOFJtVm5Ra2VRX0x1YXpFZTlPekZkOGpEWVB0VU0xRUpETlZEbVlMeGNlRjNfTEVtUlN1azVwR3ZjaVNaSjNCeQ?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2026-11-25",
+      "verified": false,
+      "first_seen": "2026-12-05T16:50:10+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
+      "new": true
+    },
     {
       "id": "e507cd57ca78a706",
       "title": "Chirurgia vascolare Vittoria: al via al Guzzardi con l'ASP - Quotidiano di Ragusa",
@@ -13,7 +24,7 @@
       "date": "2026-09-28",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -24,7 +35,7 @@
       "date": "2026-09-28",
       "verified": false,
       "first_seen": "2026-12-03T10:07:50+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -35,7 +46,7 @@
       "date": "2026-09-26",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -46,7 +57,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -57,7 +68,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-26T08:51:42+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -68,7 +79,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -79,7 +90,7 @@
       "date": "2025-11-13",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -90,7 +101,7 @@
       "date": "2025-10-20",
       "verified": false,
       "first_seen": "2026-11-16T10:14:22+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -101,7 +112,7 @@
       "date": "2025-10-20",
       "verified": false,
       "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -112,7 +123,7 @@
       "date": "2025-10-14",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -123,7 +134,7 @@
       "date": "2025-10-13",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -134,18 +145,18 @@
       "date": "2025-08-16",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
       "id": "64c2340c1518b1e3",
       "title": "Ospedale Civico, ecco gli avvisi pubblici per la direzione di Otorinolaringoiatria e Chirurgia vascolare - PalermoToday",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaWo3RDEtZUFGZTZOdzcxN1V1RjVMamY5SkgyREoyNExQdTkxYUdGbVJWbVpPTnFqa0w4TDI2WFgtV3F2T0Z5eUxyN01WdkZGNVNvSVB5b05mcDlGQjJ5aVR1SElZVWVwTzc4eC02bDZTanhxZ0dnQlI4Q0s5S0NjbGtQUTJvUGNjYWpvTmRZdXBndjQzdzRpbzlOZEt0RG95UGRKaUtndXV1OHdyUl9CS0ZTWF9QcFJRMWFUVnYzMUI?oc=5",
-      "source": "Ricerca RSS 2",
+      "source": "Ricerca RSS 1",
       "date": "2025-08-08",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -156,18 +167,7 @@
       "date": "2025-07-31",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
-      "new": false
-    },
-    {
-      "id": "992574381fe725dc",
-      "title": "Enna: chirurgia vascolare, all’Umberto I arriva il dottor Nicola Accurso - EnnaLive",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREsxeWhjNHVDekNZVEdkUFNlWDZLLVZRNDBONjRpQUxPZjNEaU9Sa3VBNmYxc0dWOFRRLWo5cVhhOE5qMmhueXVpYUp1cTNPWm5DTDVlN1dGcnFDeTVCU3NZN25jQkZrYjRIeUZpMzN3cWJpd1NPd004NkQ0Q3VtTGU4UlhoeTY1TnpsLWhHUjhJTjQ2a2pYdHVn?oc=5",
-      "source": "Ricerca RSS 2",
-      "date": "2025-07-31",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -178,7 +178,7 @@
       "date": "2024-10-02",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -189,7 +189,7 @@
       "date": "2024-10-02",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -200,18 +200,18 @@
       "date": "2024-09-21",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
       "id": "94dd51d49228979b",
       "title": "Ospedale Garibaldi di Catania, concorso per dirigente medico di chirurgia vascolare: il bando - Giornale di Sicilia",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQLXNRY0xzbDNRdUd6aVdqSzcwNUtJZU11Vi01S1Q2NTBEbVFhbFZaV0RlV0NSTzI4MHVLVWFVNUxlRkNvMTBPYzU0Z09FdWNOdTl6NmhoQ2FWekc3TE0wUGFhVm5qR2Z1UkFtSV9lVDVXUmdmay1JTjBSNkZFXzFUWnhmUDZsWXlwN0VZbUE2eUNuVE9JTGZ3MGNMRnVLRXZIaUhJNUhJUHkzOW9jaW9Xd0d1aVFsdmRfUXg5dUZFc2xXV1dUQ09vbk1BMUdSem1GYmZjWHVCUHUxNHhaN0txRnEwazZRZ2FjNEFYRjRQM2M2eDFfUl9jX1hVLXRISmloZ1VvOURjQU5ieFR4MGc?oc=5",
-      "source": "Ricerca RSS 6",
+      "source": "Ricerca RSS 1",
       "date": "2024-06-04",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -222,7 +222,7 @@
       "date": "2022-11-13",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -233,7 +233,7 @@
       "date": "2022-07-19",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -244,7 +244,7 @@
       "date": "2021-02-18",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -255,7 +255,7 @@
       "date": "2020-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -266,7 +266,7 @@
       "date": "2020-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -277,7 +277,7 @@
       "date": "2019-12-12",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -288,7 +288,7 @@
       "date": "2019-12-10",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -299,7 +299,7 @@
       "date": "2019-12-02",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -310,18 +310,18 @@
       "date": "2019-03-30",
       "verified": false,
       "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
       "id": "0ddfc0c46bd56f73",
       "title": "SEI SPECIALISTI PER IL NUOVO REPARTO DI CHIRURGIA VASCOLARE DEL S. ANTONIO ABATE - TrapaniOk",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYnRMLTAyWGdGbzhlTjBrWmdWOUlJV1VLcE1OcmZvMmtHSzMzX3FmQkZlYUI1ZDdBZERLRWRRbmxfZFQ2UnZjWDhDdWtlWXJmZkphWW1nT245amFHOHl6Q2pXT1ZCUTJoWlMyRHllQmRMTXJfLWFRSWNQemZNWDU2NmRST3F4amZKbGhoQ1FMVG5HWmZqMlVnTi1pSzNaUU9KR3VUTEQyWmFUMlNSdWsxOXF3bTE0T21BT3BtSnhMQUIweFk?oc=5",
-      "source": "Ricerca RSS 2",
+      "source": "Ricerca RSS 1",
       "date": "2017-12-22",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -332,7 +332,7 @@
       "date": "2017-10-13",
       "verified": false,
       "first_seen": "2026-11-19T08:47:15+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -343,7 +343,7 @@
       "date": "2017-10-13",
       "verified": false,
       "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-04T16:11:12+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
       "new": false
     },
     {
@@ -354,6 +354,17 @@
       "date": "2015-04-27",
       "verified": false,
       "first_seen": "2026-12-03T10:07:50+01:00",
+      "last_seen": "2026-12-05T16:50:10+01:00",
+      "new": false
+    },
+    {
+      "id": "992574381fe725dc",
+      "title": "Enna: chirurgia vascolare, all’Umberto I arriva il dottor Nicola Accurso - EnnaLive",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREsxeWhjNHVDekNZVEdkUFNlWDZLLVZRNDBONjRpQUxPZjNEaU9Sa3VBNmYxc0dWOFRRLWo5cVhhOE5qMmhueXVpYUp1cTNPWm5DTDVlN1dGcnFDeTVCU3NZN25jQkZrYjRIeUZpMzN3cWJpd1NPd004NkQ0Q3VtTGU4UlhoeTY1TnpsLWhHUjhJTjQ2a2pYdHVn?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2025-07-31",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
       "last_seen": "2026-12-04T16:11:12+01:00",
       "new": false
     },
@@ -435,7 +446,7 @@
       "new": false
     }
   ],
-  "new_items": 0,
+  "new_items": 1,
   "errors": [],
   "registry_snapshot": "2026-11-15",
   "official_gazzetta_rss": "https://www.gazzettaufficiale.it/rss/S4"
