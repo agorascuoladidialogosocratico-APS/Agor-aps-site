@@ -82,5 +82,21 @@
   settings.className='agora-consent-settings';
   host.append(panel,settings);
   document.body.appendChild(host);
+  window.addEventListener('storage', event => {
+    if (event.key !== KEY && event.key !== null) return;
+    let valid = false;
+    try {
+      const current = JSON.parse(localStorage.getItem(KEY) || 'null');
+      valid = current?.value === 'yes' && Number.isFinite(current.at) &&
+        current.at <= Date.now() && Date.now() - current.at < TTL;
+    } catch { /* fail closed */ }
+    if (!valid) {
+      choice = null;
+      window[disabled] = true;
+      clearAnalyticsCookies();
+      if (loaded) { location.reload(); return; }
+      panel.hidden = false;
+    }
+  });
   if(choice==='yes') start();
 })();
