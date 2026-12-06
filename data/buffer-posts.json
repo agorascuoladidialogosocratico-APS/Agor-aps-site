@@ -351,6 +351,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-05T18:40:49.918Z"
       }
+    },
+    "archivio-abolire-la-scrittura": {
+      "facebook": {
+        "id": "6b15aaf20b3f568c37cd07ca",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-06T18:35:35.237Z"
+      },
+      "instagram": {
+        "id": "6b15aaf71c3199c0f2bfafb8",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-06T18:35:45.565Z"
+      }
     }
   }
 }
