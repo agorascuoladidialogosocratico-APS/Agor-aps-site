@@ -28,3 +28,6 @@ PR #58 unita e CI positiva; 50 URL HTTP 200, cinque servizi e pilota raggiungibi
 
 ## Avanzamento editoriale 06/12
 PR #59 unita e verificata live, IndexNow tre URL accettati; GSC separato. PL-01: articolo CMS e scheda A4 preparati, verificare CI, PNG, RSS, sitemap e pubblicazione prima di IndexNow. Reel QA pendente. GA4 PR #57 richiede riallineamento alla nuova main, informativa e verifiche amministrative/browser. GEO: nessun check pagato, baseline non eseguita.
+
+## Chiusura PL-01 articolo
+Articolo pubblico e IndexNow inviato, GSC ancora sconosciuto. Verificare URL asset SVG, richiedere scansione manuale e misurare a 7/28 giorni. Nessun nuovo articolo oggi; reel e Analytics restano separati.
