@@ -1,0 +1,11 @@
+/* Local pilot consent controls; no third-party assets. */
+#agora-analytics-preferences{position:relative;z-index:1000;font:16px/1.5 system-ui,sans-serif;color:#30251e;text-align:left;background:#fffaf4;padding:12px 16px}
+#agora-analytics-preferences [hidden]{display:none!important}
+.agora-consent-panel{max-width:760px;margin:auto;padding:16px;border:1px solid #9a8069;border-radius:8px;background:#fffaf4;color:#30251e}
+.agora-consent-panel h2{font-size:1.15rem;margin:0 0 8px}
+.agora-consent-panel p{margin:8px 0}
+.agora-consent-panel a{color:#71351f;text-decoration:underline}
+.agora-consent-actions{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+#agora-analytics-preferences button{font:inherit;padding:10px 14px;min-height:44px;background:#fffaf4;color:#30251e;border:1px solid #71523e;border-radius:5px;cursor:pointer}
+#agora-analytics-preferences button:focus-visible,#agora-analytics-preferences a:focus-visible{outline:3px solid #71351f;outline-offset:3px}
+.agora-consent-settings{display:block;margin:8px auto}
