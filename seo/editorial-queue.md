@@ -18,3 +18,5 @@
 
 ## Serie trasversale: Platone per la consulenza filosofica
 Dieci episodi pilota dettagliati in seo/plato/episodes.json e seo/plato/production-queue.md. Tutti in bozza; verificare passi primari, produrre asset e confermare pubblicazione prima di avanzare stato. Due episodi/settimana come ipotesi, dentro il limite complessivo degli articoli; non sovrapporre campagne social.
+
+- 2026-12-06: PL-01 Alcibiade I — articolo con esercizio originale e scheda stampabile SVG, sorgenti nel branch editorial/pl01-alcibiade-2026-12-06; fonti e SERP riaperte, pubblicazione e build da verificare. Nessun reel pubblicato. Un solo nuovo articolo proposto in questo ciclo.
