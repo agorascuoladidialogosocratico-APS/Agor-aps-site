@@ -10,7 +10,8 @@ const files = [
   'assets/whatsapp-chat.css',
   'assets/cinematic-agora.css',
   'assets/cinematic-system.css',
-  'assets/cinematic-overture.css'
+  'assets/cinematic-overture.css',
+  'assets/analytics-consent.css'
 ];
 // Exclude only complete rules whose every selector begins with a class
 // exclusive to inner pages. Retain all shared selectors, at-rules, comments,
