@@ -15,3 +15,4 @@
 
 - 2026-12-06 PL-01: sorgente CMS `content/magazine/platone-alcibiade-cura-di-se.json`, cover SVG e risorsa `assets/risorse/pl01-criteri-di-scelta.svg` nel branch editorial/pl01-alcibiade-2026-12-06. Articolo in preparazione, non online; audio e video V2 invariati, QA e approvazione pendenti. Nessuna pubblicazione social.
 - 2026-12-06: articolo PL-01 online verificato, https://agora-scuoladidialogosocraticoecittadinanzattiva.site/magazine/platone-alcibiade-cura-di-se/ ; video e social non pubblicati, QA pendente. Misurazione articolo a 7/28 giorni.
+- 2026-12-06 PL-02: dossier interno `seo/plato/PL-02-lachete.md`, fonti e copione di lavoro verificati; nessun nuovo articolo, render o social.
