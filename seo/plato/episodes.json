@@ -57,7 +57,11 @@
       "voce_prevista": "Gioele Pio Fragale, registrazione fornita direttamente; nessuna clonazione",
       "stato_video": "prototipo_v2_locale_qa_pending",
       "note_render": "V2 in chat: 54 s, 1080×1920/30 fps (sorgente 900×1600/24 fps), H.264/AAC, illustrazioni 2D originali a rilievo, camera lenta. Master audio da originale con adeclip, EQ, denoise moderato, de-essing, compressione, loudness -16.32 LUFS e -1.45 dBTP. Decodifica completa e sei fotogrammi chiave verificati. Sottotitoli sintetici non verbatim, controllo audio percettivo e QA mobile pendenti. Non pubblicato.",
-      "style_system": "seo/plato/style-system-v2.md"
+      "style_system": "seo/plato/style-system-v2.md",
+      "stato_articolo": "cms_branch_pending_ci_deploy",
+      "articolo_cms": "content/magazine/platone-alcibiade-cura-di-se.json",
+      "risorsa_stampabile": "assets/risorse/pl01-criteri-di-scelta.svg",
+      "verifica_fonti_aggiornata": "2026-12-06: riaperti Horan e Joosse (abstract); no citazioni letterali, confronto SERP qualitativo nel report."
     },
     {
       "id": "PL-02",

@@ -25,3 +25,6 @@ P0: ispezione GSC completa 62/62 effettuata; 32 non indicizzati. Richiesta scans
 
 ## Esito audit pubblico 06/12
 PR #58 unita e CI positiva; 50 URL HTTP 200, cinque servizi e pilota raggiungibili. Due link Magazine aggiunti (riscontro aggregato live); verifica ancore e IndexNow solo dopo conferma puntuale. Branch metadata: title AGORÀ LIBERA, AGOGHÉ MEGARA e pilota, description AGORÀ LIBERA; attendere CI e test live prima di chiudere. Resta richiesta GSC manuale e verifica URL non coperti dal crawl gratuito. Non confondere indicizzabilità con indicizzazione.
+
+## Avanzamento editoriale 06/12
+PR #59 unita e verificata live, IndexNow tre URL accettati; GSC separato. PL-01: articolo CMS e scheda A4 preparati, verificare CI, PNG, RSS, sitemap e pubblicazione prima di IndexNow. Reel QA pendente. GA4 PR #57 richiede riallineamento alla nuova main, informativa e verifiche amministrative/browser. GEO: nessun check pagato, baseline non eseguita.

@@ -36,7 +36,10 @@
     "production_blocker": "PL-01 V2 consegnato in chat: revisione audio percettiva, allineamento verbatim dei sottotitoli, QA mobile e approvazione pendenti. Nessuna pubblicazione.",
     "voice_scripts_delivered": 1,
     "style_system": "seo/plato/style-system-v2.md",
-    "animation_benchmark": "seo/plato/animation-skills-benchmark.md"
+    "animation_benchmark": "seo/plato/animation-skills-benchmark.md",
+    "article_status": "cms_branch_pending_ci_deploy",
+    "article_branch": "editorial/pl01-alcibiade-2026-12-06",
+    "printable_resources_prepared": 1
   },
   "next_actions": [
     {
@@ -99,11 +102,18 @@
     "magazine_links_after": 47,
     "exact_live_anchors_verified": false,
     "ga4_openseo": "connected",
-    "ga4_public_collection_verified": false
+    "ga4_public_collection_verified": false,
+    "ga4_pr_status": "draft_conflict_privacy_pending"
   },
   "metadata_review": {
     "branch": "seo/metadata-2026-12-06",
-    "status": "prepared_pending_ci_and_deploy",
-    "urls": 3
+    "status": "merged_live_verified_indexnow_submitted",
+    "urls": 3,
+    "pr": 59,
+    "merge": "b7cbc4f395aec9ce33652f0e547a67202e6fd762",
+    "post_merge_build": 47637112750,
+    "cms_run": 47637112739,
+    "live_audit": "30288f2c-9426-4d34-9740-2e2b404d4ca2",
+    "indexnow_accepted": 3
   }
 }
