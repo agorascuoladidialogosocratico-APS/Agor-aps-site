@@ -28,7 +28,7 @@
   "series": {
     "path": "seo/plato/episodes.json",
     "drafts": 10,
-    "source_validated": 1,
+    "source_validated": 2,
     "rendered": 1,
     "published": 0,
     "metrics_rows": 0,
@@ -51,7 +51,8 @@
       "2026-12-13",
       "2027-01-03"
     ],
-    "resource_svg_live_verified": false
+    "resource_svg_live_verified": false,
+    "next_article_dossier": "seo/plato/PL-02-lachete.md"
   },
   "next_actions": [
     {
@@ -115,7 +116,9 @@
     "exact_live_anchors_verified": false,
     "ga4_openseo": "connected",
     "ga4_public_collection_verified": false,
-    "ga4_pr_status": "draft_conflict_privacy_pending"
+    "ga4_pr_status": "reconciled_draft_ci_passed_privacy_browser_pending",
+    "ga4_pr": 61,
+    "ga4_build_run": 47641470126
   },
   "metadata_review": {
     "branch": "seo/metadata-2026-12-06",
