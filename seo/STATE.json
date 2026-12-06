@@ -22,7 +22,8 @@
       "previous_clicks": 7,
       "previous_impressions": 50,
       "previous_ctr": 0.14
-    }
+    },
+    "sitemap_source_current_urls": 63
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -32,14 +33,25 @@
     "published": 0,
     "metrics_rows": 0,
     "next_episode": "PL-01",
-    "article_drafts": 1,
+    "article_drafts": 0,
     "production_blocker": "PL-01 V2 consegnato in chat: revisione audio percettiva, allineamento verbatim dei sottotitoli, QA mobile e approvazione pendenti. Nessuna pubblicazione.",
     "voice_scripts_delivered": 1,
     "style_system": "seo/plato/style-system-v2.md",
     "animation_benchmark": "seo/plato/animation-skills-benchmark.md",
-    "article_status": "cms_branch_pending_ci_deploy",
+    "article_status": "published_live_verified",
     "article_branch": "editorial/pl01-alcibiade-2026-12-06",
-    "printable_resources_prepared": 1
+    "printable_resources_prepared": 1,
+    "articles_published": 1,
+    "article_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/magazine/platone-alcibiade-cura-di-se/",
+    "article_published_at": "2026-12-06",
+    "article_indexnow": "submitted",
+    "article_google": "unknown_to_google",
+    "article_live_audit": "31f17e03-8bc3-4826-b018-0db0a51a3c5d",
+    "article_measurement_due": [
+      "2026-12-13",
+      "2027-01-03"
+    ],
+    "resource_svg_live_verified": false
   },
   "next_actions": [
     {
@@ -55,7 +67,7 @@
     {
       "priority": 3,
       "task": "Trasferire dossier PL-01 al CMS dopo verifica della coda e limite giornaliero; confermare build e URL pubblico",
-      "status": "draft_ready"
+      "status": "completed"
     },
     {
       "priority": 4,
