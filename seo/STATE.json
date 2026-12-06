@@ -1,15 +1,28 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 62,
-    "source": "seo/log.md; ultimo controllo registrato, non nuova misurazione",
+    "source": "GSC via OpenSEO 06/12/2026, 62 URL sitemap repository; non audit live",
     "services_public": 5,
     "services_google_indexed": 0,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "online verificato nel precedente ciclo",
-    "backlinks_acquired_confirmed": 0
+    "editorial_pilot_status": "GSC rilevata non indicizzata; sorgente verificato; live non recuperabile nel ciclo",
+    "backlinks_acquired_confirmed": 0,
+    "google_indexed": 30,
+    "google_discovered_not_indexed": 21,
+    "google_unknown": 11,
+    "gsc_final": {
+      "start": "2026-11-27",
+      "end": "2026-12-03",
+      "clicks": 9,
+      "impressions": 46,
+      "ctr": 0.195652,
+      "previous_clicks": 7,
+      "previous_impressions": 50,
+      "previous_ctr": 0.14
+    }
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -49,6 +62,11 @@
     {
       "priority": 5,
       "task": "Raccogliere metriche reali a 7/28 giorni e decidere temi/format successivi",
+      "status": "open"
+    },
+    {
+      "priority": 0,
+      "task": "Verificare sitemap live e richiedere scansione manuale GSC delle 10 priorità; report 2026-12-06",
       "status": "open"
     }
   ],
