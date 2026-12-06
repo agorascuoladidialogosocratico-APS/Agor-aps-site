@@ -22,3 +22,6 @@ Pilota pubblicato e verificato; sitemap 62 URL. Priorità: controllare Google e 
 
 ## Priorità aggiornata 06/12/2026
 P0: ispezione GSC completa 62/62 effettuata; 32 non indicizzati. Richiesta scansione manuale per formazione, AGORÀ LIBERA, AGOGHÉ MEGARA, profilo istituzionale, cinque servizi e pilota; verificare sitemap pubblica e inviata. Non reinviare IndexNow senza modifiche reali. P1: controllare link contestuali da pagine indicizzate e PR #56 dopo QA e riallineamento base; verificare 52 HTML residui e grafo live. P2: completare privacy e test browser della PR #57 prima del deploy. P3: PL-01 QA e revisione, contenuti solo dopo verifica live del pilota. GSC query-page 20/11–03/12 nessuna riga 8–20; priorità alla scoperta e indicizzazione anziché micro-ottimizzazioni di CTR su campioni minimi.
+
+## Esito audit pubblico 06/12
+PR #58 unita e CI positiva; 50 URL HTTP 200, cinque servizi e pilota raggiungibili. Due link Magazine aggiunti (riscontro aggregato live); verifica ancore e IndexNow solo dopo conferma puntuale. Branch metadata: title AGORÀ LIBERA, AGOGHÉ MEGARA e pilota, description AGORÀ LIBERA; attendere CI e test live prima di chiudere. Resta richiesta GSC manuale e verifica URL non coperti dal crawl gratuito. Non confondere indicizzabilità con indicizzazione.
