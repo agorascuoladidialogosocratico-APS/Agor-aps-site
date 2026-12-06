@@ -8,7 +8,7 @@
     "services_public": 5,
     "services_google_indexed": 0,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "GSC rilevata non indicizzata; sorgente verificato; live non recuperabile nel ciclo",
+    "editorial_pilot_status": "HTTP 200 audit pubblico 06/12; GSC rilevata non indicizzata",
     "backlinks_acquired_confirmed": 0,
     "google_indexed": 30,
     "google_discovered_not_indexed": 21,
@@ -80,5 +80,30 @@
   ],
   "history": "seo/log.md",
   "automation": "Agorà SEO Autopilot",
-  "automation_updated": "2026-12-02 — memoria operativa e serie Platone"
+  "automation_updated": "2026-12-02 — memoria operativa e serie Platone",
+  "live_audit": {
+    "date": "2026-12-06",
+    "id": "406cfb66-70d5-4617-a61e-f0285d36050b",
+    "pages": 50,
+    "http200": 50,
+    "technically_indexable": 50,
+    "uncrawled_discovered": 14,
+    "orphan_check": null
+  },
+  "engagement_review": {
+    "pr": 58,
+    "merge": "6ec3b4964562bb58edd34ec6b87bbdc0c2a2fe34",
+    "build_run": 47635014553,
+    "build_verified": true,
+    "magazine_links_before": 45,
+    "magazine_links_after": 47,
+    "exact_live_anchors_verified": false,
+    "ga4_openseo": "connected",
+    "ga4_public_collection_verified": false
+  },
+  "metadata_review": {
+    "branch": "seo/metadata-2026-12-06",
+    "status": "prepared_pending_ci_and_deploy",
+    "urls": 3
+  }
 }
