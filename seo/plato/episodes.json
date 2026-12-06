@@ -73,7 +73,7 @@
       "titolo": "Il coraggio è non avere paura?",
       "tema": "coraggio e decisione",
       "riferimento_stephanus_da_controllare": "190e–199e",
-      "stato": "bozza_editoriale",
+      "stato": "fonti_verificate_dossier_interno",
       "fonti": [
         "https://classics.mit.edu/Browse/browse-Plato.html",
         "https://plato.stanford.edu/entries/plato-ethics-shorter/"
@@ -107,7 +107,13 @@
       "prompt_visivo": "Animazione verticale 9:16, illustrazione editoriale 2D originale con terracotta, avorio, verde oliva, texture di carta e ombre delicate; motivo specifico: sentiero ventoso; figura ferma poi due percorsi; bussola. Movimento lento leggibile, continuità tra scene, nessun testo generato nelle immagini, nessun ritratto realistico o imitazione di artisti. Titoli e sottotitoli aggiunti nel montaggio.",
       "asset_video": null,
       "pubblicazione": null,
-      "metriche": null
+      "metriche": null,
+      "dossier": "seo/plato/PL-02-lachete.md",
+      "riferimento_stephanus_verificato": "190b–193e; 194a–195a; 198e–200a",
+      "fonti_verificate": [
+        "https://www.platonicfoundation.org/translation/platos-laches/",
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+      ]
     },
     {
       "id": "PL-03",
