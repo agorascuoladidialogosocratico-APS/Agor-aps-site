@@ -31,3 +31,6 @@ PR #59 unita e verificata live, IndexNow tre URL accettati; GSC separato. PL-01:
 
 ## Chiusura PL-01 articolo
 Articolo pubblico e IndexNow inviato, GSC ancora sconosciuto. Verificare URL asset SVG, richiedere scansione manuale e misurare a 7/28 giorni. Nessun nuovo articolo oggi; reel e Analytics restano separati.
+
+## Analytics e PL-02
+PR #61 sostituisce tecnicamente #57, CI superata, resta bozza per gate privacy e QA browser autorizzato. PL-02 dossier fonti pronto; non pubblicare altro articolo oggi e completare QA video PL-01.
