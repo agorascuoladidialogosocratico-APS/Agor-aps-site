@@ -34,3 +34,6 @@ Articolo pubblico e IndexNow inviato, GSC ancora sconosciuto. Verificare URL ass
 
 ## Analytics e PL-02
 PR #61 sostituisce tecnicamente #57, CI superata, resta bozza per gate privacy e QA browser autorizzato. PL-02 dossier fonti pronto; non pubblicare altro articolo oggi e completare QA video PL-01.
+
+## Priorità aggiornata 07/12/2026
+P0: 63 URL GSC ispezionati, 33 non indicizzati (26 rilevati, 7 sconosciuti), 0/5 servizi indicizzati. Audit pubblico complementare copre tutti i 63 URL sorgente, nessun blocco generale emerso. Richiesta scansione manuale GSC 11 priorità (5 servizi, formazione, profilo, AGORÀ LIBERA, AGOGHÉ MEGARA, pilota e PL-01). XML sitemap live e grafo orfani non confermati. P1: PR #62 in bozza per link contestuale Progetti→coaching e ancore descrittive; verificare CI/diff/resa, merge e live, solo allora IndexNow /progetti/. P2: EYP campo sito e Spazi Esclusi richiesta di aggiornamento da approvare; nessun backlink acquisito. P3: QA PL-01 e dossier PL-02, rispettare cadenza. P4: privacy/browser PR #61; nessuna conversione misurabile. Nessuna query 8–20 nelle 8 righe query-page 07/11–04/12; evitare ottimizzazioni CTR su campione minimo. GEO tracker assente, nessun costo senza consenso.

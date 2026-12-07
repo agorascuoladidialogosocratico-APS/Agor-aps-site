@@ -18,3 +18,9 @@ Buongiorno, stiamo aggiornando le risorse pubbliche relative al progetto condivi
 - Università di Bologna AIÓN: https://sitiwebondemand.unibo.it/aion/it/ricerca/pot/
 ## Gap competitor
 Filò ha materiali e curricolo didattico (https://www.filoedu.com/inventio/) e collaborazione con gruppi universitari: sviluppare risorse didattiche originali e casi verificati. Phronesis ha rivista, rete e registro professionale (https://associazionephronesis.com/): pubblicazioni e credenziali reali senza affiliazione implicita. Euphoria Net ha guide e formazione tematica (https://euphorianet.it/guida-alleuroprogettazione/): guide pratiche e modelli metodologici, senza violare regole dei bandi.
+
+## Controllo 07/12/2026
+- EYP: risultato indicizzato https://youth.europa.eu/volunteering/organisation/83571_it (cache circa due mesi) conferma organizzazione di sostegno, marchio e scadenza 31/12/2027. Apertura diretta web non riuscita; nessun dominio Agorà nell'estrazione. Pagina ESC sorgente già collega la scheda maltese: link uscente, non backlink. Verificare campo sito dal portale con account autorizzato; non modificare account/dati.
+- Spazi Esclusi: pagina riletta, nessuna corrispondenza dominio attuale nell'estrazione. Nessuna richiesta inviata, nessun backlink acquisito verificato. Bozza precedente ancora valida.
+### Bozza richiesta aggiornamento EYP (non inviata)
+Buongiorno, in riferimento alla scheda dell’organizzazione Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS (scheda 83571), desideriamo verificare se sia possibile integrare il campo sito web con l'indirizzo istituzionale https://agora-scuoladidialogosocraticoecittadinanzattiva.site/, affinché i giovani possano consultare informazioni aggiornate sul volontariato e sui contatti. Vi chiediamo cortesemente di indicarci la procedura corretta. Grazie per la collaborazione.

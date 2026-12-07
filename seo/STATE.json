@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
-    "sitemap_urls": 62,
-    "source": "GSC via OpenSEO 06/12/2026, 62 URL sitemap repository; non audit live",
+    "sitemap_urls": 63,
+    "source": "GSC via OpenSEO 07/12/2026, 63 URL sitemap sorgente; audit pubblico complementare 63/63",
     "services_public": 5,
     "services_google_indexed": 0,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "HTTP 200 audit pubblico 06/12; GSC rilevata non indicizzata",
+    "editorial_pilot_status": "HTTP 200 audit pubblico 07/12; GSC rilevata non indicizzata",
     "backlinks_acquired_confirmed": 0,
     "google_indexed": 30,
-    "google_discovered_not_indexed": 21,
-    "google_unknown": 11,
+    "google_discovered_not_indexed": 26,
+    "google_unknown": 7,
     "gsc_final": {
-      "start": "2026-11-27",
-      "end": "2026-12-03",
-      "clicks": 9,
-      "impressions": 46,
-      "ctr": 0.195652,
-      "previous_clicks": 7,
-      "previous_impressions": 50,
-      "previous_ctr": 0.14
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "clicks": 10,
+      "impressions": 47,
+      "ctr": 0.2127659574468085,
+      "previous_clicks": 6,
+      "previous_impressions": 46,
+      "previous_ctr": 0.13043478260869565
     },
     "sitemap_source_current_urls": 63
   },
@@ -55,6 +55,16 @@
     "next_article_dossier": "seo/plato/PL-02-lachete.md"
   },
   "next_actions": [
+    {
+      "priority": 0,
+      "task": "PR #62: verificare CI, diff e resa; merge solo a gate superato, audit live e IndexNow /progetti/ dopo conferma",
+      "status": "open"
+    },
+    {
+      "priority": 0,
+      "task": "Richiedere manualmente scansione Google delle 11 priorità; verificare XML sitemap live e campo sito EYP",
+      "status": "open"
+    },
     {
       "priority": 1,
       "task": "Verificare fonti primarie e secondarie e riferimento Stephanus del primo episodio",
@@ -98,13 +108,15 @@
   "automation": "Agorà SEO Autopilot",
   "automation_updated": "2026-12-02 — memoria operativa e serie Platone",
   "live_audit": {
-    "date": "2026-12-06",
-    "id": "406cfb66-70d5-4617-a61e-f0285d36050b",
-    "pages": 50,
-    "http200": 50,
-    "technically_indexable": 50,
-    "uncrawled_discovered": 14,
-    "orphan_check": null
+    "date": "2026-12-07",
+    "id": "312538ad-c5dc-46d4-9446-8781ea9b00d1",
+    "complement_id": "9d7210b9-0213-4ee7-9ad9-0836ce9f7d6a",
+    "pages": 63,
+    "http200": 63,
+    "technically_indexable": 63,
+    "sitemap_source_unchecked": 0,
+    "orphan_check": null,
+    "live_sitemap_xml_verified": false
   },
   "engagement_review": {
     "pr": 58,
@@ -130,5 +142,14 @@
     "cms_run": 47637112739,
     "live_audit": "30288f2c-9426-4d34-9740-2e2b404d4ca2",
     "indexnow_accepted": 3
+  },
+  "internal_link_review": {
+    "pr": 62,
+    "commit": "3c53bba94563465a8b2c3d868fd32c2f46ea26af",
+    "status": "draft_ci_in_progress",
+    "run": 47776516589,
+    "source_pages_checked": 11,
+    "target_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/",
+    "published": false
   }
 }

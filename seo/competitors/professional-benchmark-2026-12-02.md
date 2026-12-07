@@ -20,3 +20,12 @@ Confronto qualitativo delle offerte pubbliche, non ranking o stima del traffico.
 - Nessuna recensione inventata, nessun backlink acquistato, nessun dato di volume o ranking concorrente non misurato.
 ## Obiettivo
 Richieste pertinenti di consulenza filosofica, coaching orientativo, formazione/facilitazione, progettazione sociale ed europea. Misurare separatamente dagli obiettivi istituzionali. Stato iniziale dei contatti non misurato. 
+
+## Revisione qualitativa 07/12
+| Ambito | Fonte riletta | Evidenza | Azione |
+|---|---|---|---|
+| Consulenza | https://associazionephronesis.com/chi-siamo/ | Rete professionisti, codice e limiti non terapeutici | Metodo, limiti e prove verificabili; nessuna affiliazione implicita |
+| Orientamento | https://www.jobstep.it/career-coaching/ | Segmentazione per esperienza, CV, colloqui, test e CTA | Link contestuale al coaching, esercizi di scelta; non promettere placement |
+| Formazione | https://www.filoedu.com/inventio/ | Curricolo, attività, scheda scaricabile, rete e monitoraggio | Risorse originali, pilota verificato online; documentare prove reali |
+| Europrogettazione | https://euphorianet.it/guida-alleuroprogettazione/ | Guida scaricabile, metodo e corsi | Modello originale di analisi bisogni, rispetto originalità candidature |
+Nessun ranking, volume o backlink concorrente misurato; sitemap diff non eseguito. PR #62 collega orientamento da Progetti, senza attivare pagamenti o prenotazioni.

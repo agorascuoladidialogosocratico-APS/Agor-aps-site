@@ -21,3 +21,5 @@ Dieci episodi pilota dettagliati in seo/plato/episodes.json e seo/plato/producti
 
 - 2026-12-06: PL-01 Alcibiade I — articolo con esercizio originale e scheda stampabile SVG, sorgenti nel branch editorial/pl01-alcibiade-2026-12-06; fonti e SERP riaperte, pubblicazione e build da verificare. Nessun reel pubblicato. Un solo nuovo articolo proposto in questo ciclo.
 - 2026-12-06: PL-01 pubblicato e verificato HTTP 200, GSC sconosciuto, IndexNow inviato; scheda SVG presente nel repository, asset live non verificato. Nessun secondo articolo oggi.
+
+- 2026-12-07: pilota e PL-01 entrambi HTTP 200 nell'audit pubblico complementare; GSC pilota rilevato, PL-01 sconosciuto. Nessuna duplicazione e nessuna nuova pubblicazione; priorità collegamenti e indicizzazione. PL-02 dossier interno riletto, prossimo confronto SERP e preparazione pacchetto soltanto quando utile. Reel PL-01 QA pendente.
