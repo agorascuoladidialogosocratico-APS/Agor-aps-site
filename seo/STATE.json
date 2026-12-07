@@ -33,7 +33,7 @@
     "published": 0,
     "metrics_rows": 0,
     "next_episode": "PL-01",
-    "article_drafts": 0,
+    "article_drafts": 1,
     "production_blocker": "PL-01 V2 consegnato in chat: revisione audio percettiva, allineamento verbatim dei sottotitoli, QA mobile e approvazione pendenti. Nessuna pubblicazione.",
     "voice_scripts_delivered": 1,
     "style_system": "seo/plato/style-system-v2.md",
@@ -52,13 +52,17 @@
       "2027-01-03"
     ],
     "resource_svg_live_verified": false,
-    "next_article_dossier": "seo/plato/PL-02-lachete.md"
+    "next_article_dossier": "seo/plato/PL-02-lachete.md",
+    "pl02_package": "seo/plato/drafts/PL-02/",
+    "pl02_article_status": "draft_cms_compatible_not_published",
+    "pl02_voice_status": "script_ready_no_recording",
+    "pl02_video_status": "storyboard_and_provisional_cues_no_render"
   },
   "next_actions": [
     {
       "priority": 0,
-      "task": "PR #62 merged, CI positiva: verificare deploy pubblico e ancore /progetti/; IndexNow solo dopo conferma effettiva",
-      "status": "open"
+      "task": "PR #62: deploy riscontrato in aggregato e IndexNow inviato; verificare ancore esatte appena accessibili",
+      "status": "aggregate_verified_exact_pending"
     },
     {
       "priority": 0,
@@ -146,24 +150,27 @@
   "internal_link_review": {
     "pr": 62,
     "commit": "3c53bba94563465a8b2c3d868fd32c2f46ea26af",
-    "status": "merged_ci_passed_live_change_unconfirmed",
+    "status": "merged_ci_passed_live_aggregate_verified_indexnow_submitted",
     "run": 47776516589,
     "source_pages_checked": 11,
     "target_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/",
-    "published": false,
+    "published": true,
     "merge": "b46f0208f5b2e355b4ca8ad4a02bfb399d693a00",
     "build_verified": true,
     "post_merge_run": 47777114330,
     "post_merge_build_verified": true,
-    "live_audit": "69c41125-ddb7-40a0-83f6-71bf0059e8f0",
+    "live_audit": "d3415b5b-6de3-4368-ac03-9babcf9fe681",
     "live_before": {
       "words": 355,
       "internal_links": 20
     },
     "live_after": {
-      "words": 355,
-      "internal_links": 20
+      "words": 383,
+      "internal_links": 21
     },
-    "indexnow": "not_sent"
+    "indexnow": "submitted",
+    "exact_live_anchors_verified": false,
+    "indexnow_url_count": 1,
+    "indexnow_skipped": 0
   }
 }

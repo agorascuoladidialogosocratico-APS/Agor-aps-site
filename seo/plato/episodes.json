@@ -73,13 +73,13 @@
       "titolo": "Il coraggio è non avere paura?",
       "tema": "coraggio e decisione",
       "riferimento_stephanus_da_controllare": "190e–199e",
-      "stato": "fonti_verificate_dossier_interno",
+      "stato": "pacchetto_editoriale_preparato_non_pubblicato",
       "fonti": [
         "https://classics.mit.edu/Browse/browse-Plato.html",
         "https://plato.stanford.edu/entries/plato-ethics-shorter/"
       ],
       "verifica": "Riferimenti di lavoro; controllare passo e traduzione primaria prima di pubblicare. Nessuna citazione letterale.",
-      "voce": "Se resti fermo davanti a un pericolo, sei necessariamente coraggioso? Nel Lachete Socrate mette alla prova le definizioni del coraggio. La resistenza può essere anche ostinazione; il dialogo non si chiude con una definizione definitiva. Trasportiamo la domanda nella vita quotidiana: quando insistere è una scelta ragionata e quando è soltanto incapacità di cambiare? Pensa a una decisione che stai rimandando. Quali ragioni renderebbero sensato agire, oppure fermarti?",
+      "voce": "Restare fermi significa sempre essere coraggiosi? Nel Lachete, Socrate interroga due generali sul coraggio. La prima risposta non comprende tutti i casi. Neppure la perseveranza risolve il problema: possiamo insistere senza buone ragioni. Nicia propone una forma di conoscenza. Anche questa definizione incontra una difficoltà. Il dialogo resta aperto. Oggi possiamo distinguere quanto siamo disposti a sostenere una decisione e quali ragioni abbiamo per sostenerla. Cambiare direzione può essere una scelta ragionata. Quale argomento ti farebbe rivedere la tua decisione?",
       "visual": "sentiero ventoso; figura ferma poi due percorsi; bussola",
       "domanda": "Quando insistere diventa ostinazione?",
       "caption": "Il coraggio è non avere paura? Lachete: una lettura filosofica, non una formula di autoaiuto. Quando insistere diventa ostinazione? Approfondisci su Agorà APS. #Platone #DialogoSocratico #ConsulenzaFilosofica",
@@ -112,8 +112,18 @@
       "riferimento_stephanus_verificato": "190b–193e; 194a–195a; 198e–200a",
       "fonti_verificate": [
         "https://www.platonicfoundation.org/translation/platos-laches/",
-        "https://plato.stanford.edu/entries/plato-ethics-shorter/"
-      ]
+        "https://plato.stanford.edu/entries/plato-ethics-shorter/#Lac",
+        "https://adfonteslibrary.org/work-plato-laches"
+      ],
+      "verifica_fonti_aggiornata": "07/12/2026: Horan e SEP riaperti, greco Ad Fontes 192c–193e, 194e–195a e 199e; nessuna collazione critica integrale o citazione letterale",
+      "stato_articolo": "draft_cms_compatible_not_published",
+      "articolo_bozza": "seo/plato/drafts/PL-02/platone-lachete-coraggio.json",
+      "cover_bozza": "seo/plato/drafts/PL-02/platone-lachete-coraggio.svg",
+      "pacchetto_produzione": "seo/plato/drafts/PL-02/PL-02-produzione.md",
+      "cue_provvisori": "seo/plato/drafts/PL-02/PL-02-cue-provvisori.srt",
+      "stato_voce": "copione_pronto_registrazione_assente",
+      "stato_video": "storyboard_ready_no_render",
+      "durata": "59 s indicativi, da sincronizzare"
     },
     {
       "id": "PL-03",

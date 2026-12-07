@@ -11,3 +11,6 @@ Restare fermi significa sempre essere coraggiosi? Nel Lachete, Socrate interroga
 Caso inventato: un gruppo organizza un laboratorio con poche adesioni. Alcuni vogliono proseguire, altri cambiare formato. Nessuna opzione è coraggiosa per definizione. Annotare obiettivo, fatti disponibili, ragioni per proseguire, ragioni per modificare il piano e criterio verificabile per una nuova valutazione. Chiedere a un interlocutore un controesempio. Non è un test psicologico né una prescrizione.
 ## Produzione
 Asset, sottotitoli e articolo pubblico non realizzati. Prima di pubblicare: confronto SERP e duplicati, verifica frequenza, CMS e copertina, QA. CTA prevista /servizi/coaching-orientativo/; nessuna promessa di risultati.
+
+## Avanzamento 07/12/2026
+PL-02: preparati in seo/plato/drafts/PL-02/ JSON compatibile CMS published:false, cover SVG originale 1300×731, storyboard, copione, cue SRT testuali provvisori e caption non inviate. Consultati Horan, SEP §15, testo greco Ad Fontes; confronto qualitativo Treccani, Wikipedia e Ad Fontes; nessun duplicato CMS/cover. Nessun MP4, PNG, build o pubblicazione nuova; data CMS provvisoria e QA visivo/audio pendenti. Cartella seo/ esclusa dal deploy tramite .assetsignore, ma repository pubblico. Nessun acquisto/social/email; GEO, GA4 e richiesta Google restano separati.
