@@ -367,6 +367,22 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-06T18:35:45.565Z"
       }
+    },
+    "archivio-il-reale-colpevole": {
+      "facebook": {
+        "id": "6b1743be64f292e56bbea2c2",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-07T23:39:48.121Z"
+      },
+      "instagram": {
+        "id": "6b1743c46da600ca1565b109",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-07T23:39:58.937Z"
+      }
     }
   }
 }
