@@ -57,7 +57,7 @@
   "next_actions": [
     {
       "priority": 0,
-      "task": "PR #62: verificare CI, diff e resa; merge solo a gate superato, audit live e IndexNow /progetti/ dopo conferma",
+      "task": "PR #62 merged, CI positiva: verificare deploy pubblico e ancore /progetti/; IndexNow solo dopo conferma effettiva",
       "status": "open"
     },
     {
@@ -146,10 +146,24 @@
   "internal_link_review": {
     "pr": 62,
     "commit": "3c53bba94563465a8b2c3d868fd32c2f46ea26af",
-    "status": "draft_ci_in_progress",
+    "status": "merged_ci_passed_live_change_unconfirmed",
     "run": 47776516589,
     "source_pages_checked": 11,
     "target_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/",
-    "published": false
+    "published": false,
+    "merge": "b46f0208f5b2e355b4ca8ad4a02bfb399d693a00",
+    "build_verified": true,
+    "post_merge_run": 47777114330,
+    "post_merge_build_verified": true,
+    "live_audit": "69c41125-ddb7-40a0-83f6-71bf0059e8f0",
+    "live_before": {
+      "words": 355,
+      "internal_links": 20
+    },
+    "live_after": {
+      "words": 355,
+      "internal_links": 20
+    },
+    "indexnow": "not_sent"
   }
 }
