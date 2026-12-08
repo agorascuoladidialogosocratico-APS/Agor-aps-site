@@ -383,6 +383,31 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-07T23:39:58.937Z"
       }
+    },
+    "intelligenza-artigianale-ai-e-liberta-di-giudizio": {
+      "facebook": {
+        "id": "6b187b53696dd8524cf39f69",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-08T21:49:12.829Z"
+      },
+      "instagram": {
+        "id": "6b187b590ab8b19f261665e0",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-08T21:49:23.853Z"
+      }
+    },
+    "intelligenza-artigianale-ai-e-liberta-di-giudizio-storia": {
+      "instagram": {
+        "id": "6b187b64935b6cbd932b2beb",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-08T21:49:32.958Z"
+      }
     }
   }
 }
