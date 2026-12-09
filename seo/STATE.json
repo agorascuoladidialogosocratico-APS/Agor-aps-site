@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 63,
@@ -59,6 +59,11 @@
     "pl02_video_status": "storyboard_and_provisional_cues_no_render"
   },
   "next_actions": [
+    {
+      "priority": 0,
+      "task": "Verificare indicizzazione Google e richieste pertinenti delle pagine servizi dopo PR #64; non reinviare URL invariati.",
+      "status": "open"
+    },
     {
       "priority": 0,
       "task": "PR #62: deploy riscontrato in aggregato e IndexNow inviato; verificare ancore esatte appena accessibili",
@@ -172,5 +177,24 @@
     "exact_live_anchors_verified": false,
     "indexnow_url_count": 1,
     "indexnow_skipped": 0
-  }
+  },
+  "resource_journey_review": {
+    "date": "2026-12-09",
+    "pr": 64,
+    "merge": "52af701f2fe6e863422634687b418b386b29a61e",
+    "ci": [
+      48258239146,
+      48258389064
+    ],
+    "status": "merged_ci_passed_live_aggregate_verified_indexnow_submitted",
+    "audits": [
+      "77aa2151-7d25-42de-b003-6b250ecc572f",
+      "b5efafc6-335c-45e2-926d-5a1ac83ce277"
+    ],
+    "changed_urls": 5,
+    "indexnow_submitted": 5,
+    "exact_live_anchors_verified": false,
+    "report": "seo/reports/2026-12-09-competitivita.md"
+  },
+  "memory_note": "I campi storici last_verified e series richiedono ancora riallineamento alla pubblicazione PL-02; il precedente salvataggio del report cumulativo del 09/12 non è riuscito. Il nuovo intervento PR #64 è registrato separatamente."
 }

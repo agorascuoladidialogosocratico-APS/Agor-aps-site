@@ -29,3 +29,10 @@ Richieste pertinenti di consulenza filosofica, coaching orientativo, formazione/
 | Formazione | https://www.filoedu.com/inventio/ | Curricolo, attività, scheda scaricabile, rete e monitoraggio | Risorse originali, pilota verificato online; documentare prove reali |
 | Europrogettazione | https://euphorianet.it/guida-alleuroprogettazione/ | Guida scaricabile, metodo e corsi | Modello originale di analisi bisogni, rispetto originalità candidature |
 Nessun ranking, volume o backlink concorrente misurato; sitemap diff non eseguito. PR #62 collega orientamento da Progetti, senza attivare pagamenti o prenotazioni.
+
+## Riesame 09/12/2026
+- https://associazionephronesis.com/domande-frequenti/ — FAQ, natura dialogica e distinzione da prestazioni cliniche.
+- https://www.jobstep.it/career-coaching/ — percorsi distinti per esperienza e obiettivi.
+- https://www.filoedu.com/progetti-per-le-scuole/ — destinatari scolastici distinti e materiali consultabili.
+- https://euphorianet.it/guida-alleuroprogettazione/ — guide operative e risorse.
+Confronto qualitativo, nessuna posizione, volume o backlink concorrente misurato. PR #64: collegamento a materiali propri e indicazioni per formulare richieste informative; nessuna copia o promessa di risultato.
