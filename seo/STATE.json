@@ -3,27 +3,27 @@
   "updated": "2026-12-09",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
-    "sitemap_urls": 63,
-    "source": "GSC via OpenSEO 07/12/2026, 63 URL sitemap sorgente; audit pubblico complementare 63/63",
+    "sitemap_urls": 64,
+    "source": "GSC via OpenSEO 09/12/2026, nuova ispezione integrale 64/64",
     "services_public": 5,
     "services_google_indexed": 0,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "HTTP 200 audit pubblico 07/12; GSC rilevata non indicizzata",
+    "editorial_pilot_status": "GSC rilevato non indicizzato al 09/12; HTTP 200 audit precedente",
     "backlinks_acquired_confirmed": 0,
     "google_indexed": 30,
-    "google_discovered_not_indexed": 26,
-    "google_unknown": 7,
+    "google_discovered_not_indexed": 24,
+    "google_unknown": 10,
     "gsc_final": {
-      "start": "2026-11-28",
-      "end": "2026-12-04",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
       "clicks": 10,
-      "impressions": 47,
-      "ctr": 0.2127659574468085,
-      "previous_clicks": 6,
-      "previous_impressions": 46,
-      "previous_ctr": 0.13043478260869565
+      "impressions": 45,
+      "ctr": 0.2222222222222222,
+      "previous_clicks": 5,
+      "previous_impressions": 44,
+      "previous_ctr": 0.11363636363636363
     },
-    "sitemap_source_current_urls": 63
+    "sitemap_source_current_urls": 64
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -33,7 +33,7 @@
     "published": 0,
     "metrics_rows": 0,
     "next_episode": "PL-01",
-    "article_drafts": 1,
+    "article_drafts": 0,
     "production_blocker": "PL-01 V2 consegnato in chat: revisione audio percettiva, allineamento verbatim dei sottotitoli, QA mobile e approvazione pendenti. Nessuna pubblicazione.",
     "voice_scripts_delivered": 1,
     "style_system": "seo/plato/style-system-v2.md",
@@ -41,11 +41,11 @@
     "article_status": "published_live_verified",
     "article_branch": "editorial/pl01-alcibiade-2026-12-06",
     "printable_resources_prepared": 1,
-    "articles_published": 1,
+    "articles_published": 2,
     "article_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/magazine/platone-alcibiade-cura-di-se/",
     "article_published_at": "2026-12-06",
     "article_indexnow": "submitted",
-    "article_google": "unknown_to_google",
+    "article_google": "discovered_not_indexed",
     "article_live_audit": "31f17e03-8bc3-4826-b018-0db0a51a3c5d",
     "article_measurement_due": [
       "2026-12-13",
@@ -54,11 +54,31 @@
     "resource_svg_live_verified": false,
     "next_article_dossier": "seo/plato/PL-02-lachete.md",
     "pl02_package": "seo/plato/drafts/PL-02/",
-    "pl02_article_status": "draft_cms_compatible_not_published",
+    "pl02_article_status": "published_live_verified",
     "pl02_voice_status": "script_ready_no_recording",
-    "pl02_video_status": "storyboard_and_provisional_cues_no_render"
+    "pl02_video_status": "storyboard_and_provisional_cues_no_render",
+    "pl02_article_url": "https://agora-scuoladidialogosocraticoecittadinanzattiva.site/magazine/platone-lachete-coraggio/",
+    "pl02_article_published_at": "2026-12-09",
+    "pl02_article_google": "unknown_to_google",
+    "pl02_article_indexnow": "submitted",
+    "pl02_article_live_audit": "2cf3d928-b770-49b8-b49c-459d05a758dd",
+    "pl02_pr": 63,
+    "pl02_measurement_due": [
+      "2026-12-16",
+      "2027-01-06"
+    ]
   },
   "next_actions": [
+    {
+      "priority": 0,
+      "task": "Acquisire report AI generativa da interfaccia Search Console e osservazioni manuali su Google AI Mode/Overviews; niente attivazione a pagamento.",
+      "status": "open"
+    },
+    {
+      "priority": 0,
+      "task": "Richiedere manualmente scansione Google delle 12 priorità; 0/5 servizi indicizzati.",
+      "status": "open"
+    },
     {
       "priority": 0,
       "task": "Verificare indicizzazione Google e richieste pertinenti delle pagine servizi dopo PR #64; non reinviare URL invariati.",
@@ -196,5 +216,31 @@
     "exact_live_anchors_verified": false,
     "report": "seo/reports/2026-12-09-competitivita.md"
   },
-  "memory_note": "I campi storici last_verified e series richiedono ancora riallineamento alla pubblicazione PL-02; il precedente salvataggio del report cumulativo del 09/12 non è riuscito. Il nuovo intervento PR #64 è registrato separatamente."
+  "memory_note": "Riallineati stato sintetico di indicizzazione, PL-02 e PR #65 con evidenze dei cicli del 09/12. Episodi JSON e coda produzione ancora da sincronizzare; non ripubblicare PL-02. Verifica visiva e metriche restano separate.",
+  "aeo_review": {
+    "date": "2026-12-09",
+    "pr": 65,
+    "merge": "60d7cf8a5b7d2065f9150f9d4af5d3aa5642741e",
+    "ci": [
+      48267391180,
+      48267521056
+    ],
+    "audit": "20f6c8f4-4ace-4a9c-b8ff-3ec512ddc5ef",
+    "status": "merged_ci_passed_live_aggregate_verified_indexnow_submitted",
+    "changed_urls": 2,
+    "indexnow_submitted": 2
+  },
+  "geo_free": {
+    "date": "2026-12-09",
+    "registry": "seo/geo/README.md",
+    "prompt_count": 38,
+    "supplementary_count": 2,
+    "planned_google_observations": 76,
+    "actual_ai_observations": 0,
+    "citation_rate": null,
+    "mention_rate": null,
+    "paid_tracker_configured": false,
+    "credits_spent": 0,
+    "report": "seo/reports/2026-12-09-geo-gratuito.md"
+  }
 }
