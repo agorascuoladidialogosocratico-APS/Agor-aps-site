@@ -27,3 +27,6 @@
 5. Revisione settimanale: confronto competitor e prestazioni, aggiornare piano in base a dati omogenei; controllare anche la serie Platone. Revisione mensile: consolidare sintesi, non gonfiare il contesto.
 ## Regola editoriale di feedback
 Misurare contenuti a 7 e 28 giorni dalla pubblicazione (solo finestre maturate); confrontare contenuti simili per formato e pubblico. Usare salvataggi/condivisioni, tempo di visione e completamento quando disponibili; per il sito impressioni, CTR, clic e richieste pertinenti quando realmente tracciate. Segnalare dati mancanti come null, non zero. Evitare decisioni su singole impressioni e distinguere correlazione da causalità. Dopo 5 episodi pubblicati e finestre mature, identificare due ipotesi e modificare una sola variabile per test (incipit, ritmo o domanda finale). Non rinunciare al rigore filosofico per inseguire visualizzazioni.
+
+## Monitoraggio GEO gratuito — 09/12/2026
+Vedere [seo/geo/README.md](geo/README.md) per 38 prompt originali, 2 domande aggiuntive, registro delle osservazioni e campione web. Non attivare raccolte a pagamento; distinguere le verifiche manuali dalle misurazioni reali.
