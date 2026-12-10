@@ -103,3 +103,7 @@ P0: QA browser reale, stampa, richiesta Google manuale e misurazione GSC.
 ## Palestra pensiero critico
 - 10/12/2026 — Palestra pensiero critico PR73 integrata (4f6756d), 8 casi/40 quesiti/120 opzioni, feedback e test DOM, CI 48529727243/48529855747 success. Pubblico palestra ancora 404, formazione/generatore/articolo/kit HTTP 200, nessun IndexNow. Automazione giornaliera aggiornata per supervisione specifica. Report seo/reports/2026-12-10-palestra-pensiero-critico.md. Nessuna spesa/altro sprint; QA reale pendente.
 P0: verifica pubblica e browser prima di IndexNow.
+
+## Verifica complessiva didattica
+- 10/12/2026 — verifica didattica complessiva: 5/5 pagine e 2/2 JS HTTP 200, Palestra live audit b7d9fc68, formazione 903 parole/22 link. CI PR73 riletta success. Un solo rilievo informativo title-too-long Palestra; IndexNow 2 URL submitted. GSC formazione/articolo rilevati non indicizzati, generatore/Palestra sconosciuti; kit noindex. Automazione esistente attiva, prossimo ciclo 11/12 ore 08. DNS container bloccato, QA browser/CWV pendenti. Report seo/reports/2026-12-10-palestra-deploy-supervisione.md. Nessuna spesa o nuovo sprint.
+P0: QA browser reale e richiesta Google manuale. P2: valutare title Palestra più breve.
