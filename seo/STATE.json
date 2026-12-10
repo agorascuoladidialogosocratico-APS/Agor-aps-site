@@ -340,5 +340,24 @@
     ],
     "targets_are_forecasts": false,
     "next": "Validate pending deploy and editorial QA; turn draft into CMS article and printable resource; prioritize existing indexed hubs; do not activate newsletter or social distribution without authorization."
+  },
+  "top5_performance": {
+    "date": "2026-12-10",
+    "playbook": "seo/skills/top5-performance-playbook-2026-12-10.md",
+    "status": "reference_review_and_operating_plan_saved_not_installed",
+    "repositories_reviewed": 6,
+    "gsc_query_page_period": [
+      "2026-11-10",
+      "2026-12-07"
+    ],
+    "primary_query_candidates": [
+      "dialogo socratico Sicilia",
+      "laboratorio dialogo socratico scuola",
+      "consulenza filosofica Sicilia",
+      "analisi dei bisogni progetto Erasmus",
+      "come verificare le risposte dell'intelligenza artificiale"
+    ],
+    "field_cwv": null,
+    "next": "Confirm deploy and target index status; benchmark first intent and measure mobile performance with existing free tools; no paid API or workflow changes."
   }
 }
