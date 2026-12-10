@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: verificare deploy PR70 e sette link HTTP, QA visiva; IndexNow solo formazione se nuova versione online, richiesta manuale Google e GSC. Altri sprint non avviati.",
+    "next": "Solo didattica: richiesta indicizzazione Google manuale per formazione e articolo pilota, QA visiva biblioteca e misurazione CWV gratuita; monitoraggio GSC. Altri sprint non avviati.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -373,10 +373,12 @@
         48507783282
       ],
       "ci_status": "success",
-      "public_deploy_verified": false,
+      "public_deploy_verified": true,
       "indexnow_submitted": 0,
       "query": "dialogo socratico Sicilia",
-      "position": null
+      "position": null,
+      "public_audit": "6277b812-59c0-4dd0-9835-4d3afa5c412e",
+      "public_verification_scope": "titolo e descrizione nuovi, rilevati incidentalmente durante verifica link didattici; nessun reinvio IndexNow in questo ciclo"
     },
     "sprint02": {
       "report": "seo/reports/2026-12-10-top5-sprint-02-didattica.md",
@@ -423,15 +425,24 @@
           48521241412
         ],
         "ci_status": "success",
-        "public_deploy_verified": false,
+        "public_deploy_verified": true,
         "cards": 4,
         "source_link_targets_verified": 7,
-        "indexnow_submitted": 0,
-        "gsc": "discovered_not_indexed",
+        "indexnow_submitted": 1,
+        "gsc": "unknown_not_indexed",
         "baseline": {
           "words": 595,
           "internal_links": 15
-        }
+        },
+        "verification_report": "seo/reports/2026-12-10-didattica-biblioteca-deploy.md",
+        "public_audit": "bcbc7722-52e9-4928-a6ed-3323740c3b8a",
+        "public_link_targets_http200": 7,
+        "public_metrics": {
+          "words": 858,
+          "internal_links": 20,
+          "http_response_ms": 12
+        },
+        "qa_visual": null
       }
     }
   }
