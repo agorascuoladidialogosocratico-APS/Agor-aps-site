@@ -75,3 +75,7 @@ P0: verificare nuovo titolo pubblico PR68 e XML PR66, non reinviare URL invariat
 ## Top 5 sprint 02 — solo didattica
 - 10/12/2026 — Sprint 02 esclusivo: PR69 kit didattico HTML A4 a due sezioni e aggiornamento CMS articolo 45 minuti, merge 8080a4d, CMS 348274d, CI 48508802350/48508953290/48508953322 success. HTML/JSON-LD/RSS/sitemap e asset riletti su main; pubblico non confermato, kit 404 agli audit. Nessun IndexNow, costo o social. Report seo/reports/2026-12-10-top5-sprint-02-didattica.md.
 P0: verificare routing e deploy kit, nuovo titolo articolo e stampa/mobile. Non avanzare altri sprint.
+
+## Verifica sprint 02
+- 10/12/2026 — verifica sprint 02: articolo e kit HTTP 200, nuovo title e 1168 parole/20 link articolo, kit 419 parole e noindex. Audit b4863469 e 3922e358. QA Chromium locale su blob esatto: 5 viewport senza overflow, stampa 2 A4 senza tagli visibili. GSC articolo rilevato non indicizzato, kit sconosciuto (noindex intenzionale); IndexNow 1 URL submitted, 0 skipped. Richiesta Google manuale pendente. Nessun costo o altro sprint. Report seo/reports/2026-12-10-top5-sprint-02-verifica.md.
+P0: richiesta Google manuale e monitoraggio GSC, CWV e XML/RSS live non verificati. Altri sprint sospesi.
