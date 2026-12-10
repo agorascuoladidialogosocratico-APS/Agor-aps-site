@@ -13,7 +13,7 @@ const d1={prepare:prep,async batch(ops){
  db.exec('BEGIN');try{const results=[];for(const op of ops)results.push(/^SELECT /.test(op.sql)?{...await op.all(),success:true}:await op.run());db.exec('COMMIT');return results;}catch(e){db.exec('ROLLBACK');throw e;}
 }};
 const issuer='https://qa-only.cloudflareaccess.com',aud='browser-qa-only';
-const people={admin:'admin@example.invalid',office:'office@example.invalid',presidency:'president@example.invalid'};
+const people={admin:'admin@example.invalid',office:'office@example.invalid',delegate:'delegate@example.invalid',presidency:'president@example.invalid',outsider:'outsider@example.invalid'};
 const {privateKey,publicKey}=generateKeyPairSync('rsa',{modulusLength:2048});
 const pub={...publicKey.export({format:'jwk'}),kid:'browser-qa'};
 const b64=v=>Buffer.from(JSON.stringify(v)).toString('base64url');
@@ -30,7 +30,7 @@ const maxCalls=3;
 let calls=0;
 const env={AGORA_QR_RATE_LIMITER:{limit:async()=>({success:++calls<=maxCalls})},
  AGORA_REGISTRY_DB:d1,AGORA_REGISTRY_ENABLED:'true',CF_ACCESS_TEAM_DOMAIN:issuer,AGORA_REGISTRY_ACCESS_AUD:aud,
- AGORA_REGISTRY_ADMIN_EMAILS:people.admin,AGORA_REGISTRY_PRESIDENCY_EMAILS:people.presidency,AGORA_REGISTRY_SECRETARY_EMAILS:people.office};
+ AGORA_REGISTRY_ADMIN_EMAILS:people.admin,AGORA_REGISTRY_PRESIDENCY_EMAILS:people.presidency,AGORA_REGISTRY_SECRETARY_EMAILS:[people.office,people.delegate].join(','),AGORA_REGISTRY_EXPORT_EMAILS:people.delegate};
 const assets=new Map([
  ['/assets/vendor/agora-qrcode.min.js',['application/javascript',await readFile(new URL('../../assets/vendor/agora-qrcode.min.js',import.meta.url))]],
  ['/assets/agora_icon.png',['image/png',await readFile(new URL('../../assets/agora_icon.png',import.meta.url))]]
@@ -42,7 +42,7 @@ const server=createServer(async (req,res)=>{
   const path=new URL(req.url,origin).pathname;
   if(assets.has(path)){const [mime,bytes]=assets.get(path);res.writeHead(200,{'Content-Type':mime});res.end(bytes);return;}
   if(![admin,publicPath,exportPath,'/api/tessere/verifica'].includes(path)){res.writeHead(404);res.end();return;}
-  const cookie=(req.headers.cookie||'').match(/(?:^|; *)imagoQa=(admin|office|presidency)(?:;|$)/)?.[1];
+  const cookie=(req.headers.cookie||'').match(/(?:^|; *)imagoQa=(admin|office|delegate|presidency|outsider)(?:;|$)/)?.[1];
   const headers=new Headers(req.headers);
   headers.delete('Cf-Access-Jwt-Assertion');
   headers.set('CF-Connecting-IP','192.0.2.1');
@@ -71,6 +71,10 @@ try{
  const anonymous=await profile(null,{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
  assert.equal((await anonymous.goto(origin+admin)).status(),401);
  await waitText(anonymous,'heading','Accesso riservato');
+ assert.equal((await anonymous.goto(origin+exportPath)).status(),401);
+ const outsider=await profile('outsider');
+ assert.equal((await outsider.goto(origin+admin)).status(),403);
+ assert.equal((await outsider.goto(origin+exportPath)).status(),403);
  const office=await profile('office',{viewport:{width:390,height:844}});
  assert.equal((await office.goto(origin+admin)).status(),200);
  assert.equal(await office.getByRole('link',{name:/esporta/i}).count(),0);
@@ -81,6 +85,10 @@ try{
  if(visual)await office.screenshot({path:visual+'/01-segreteria-mobile.png',fullPage:true});
  assert.equal((await office.goto(origin+exportPath)).status(),403);
  const presidency=await profile('presidency');
+ assert.equal((await presidency.goto(origin+admin)).status(),200);
+ assert.equal(await presidency.getByRole('button',{name:'Registra da verificare',exact:true}).count(),0);
+ assert.equal(await presidency.getByRole('link',{name:/esporta/i}).count(),0);
+ assert.equal((await presidency.goto(origin+exportPath)).status(),403);
  await presidency.goto(origin+admin);
  await fill(presidency,'Data ammissione',today);await fill(presidency,'Riferimento delibera','Verbale QA fittizio');
  await click(presidency,'Conferma ammissione');
@@ -124,6 +132,26 @@ try{
  const saved=JSON.parse(await readFile(await (await exportDownload).path(),'utf8'));
  assert.equal(saved.members.length,1);assert.equal(saved.cards.length,1);assert.equal('token_hash' in saved.cards[0],false);
  assert.equal(db.prepare("SELECT count(*) AS n FROM registry_audit WHERE operation='exported'").get().n,1);
+ const delegated=await profile('delegate');
+ assert.equal((await delegated.goto(origin+admin)).status(),200);
+ assert.equal(await delegated.getByRole('button',{name:'Emetti tessera',exact:true}).count(),0);
+ assert.equal(await delegated.getByRole('button',{name:'Revoca tessera',exact:true}).count(),0);
+ const [delegatedExport]=await Promise.all([delegated.waitForEvent('download'),delegated.getByRole('link',{name:/Esporta archivio JSON/}).click()]);
+ const exported=JSON.parse(await readFile(await delegatedExport.path(),'utf8'));
+ assert.equal('token_hash' in exported.cards[0],false);
+ const auditActors=db.prepare("SELECT actor FROM registry_audit WHERE operation='exported' ORDER BY actor").all().map(row=>row.actor);
+ assert.deepEqual(auditActors,[people.admin,people.delegate]);
+ // Revoking this synthetic delegation must apply on the next request, without a new login.
+ env.AGORA_REGISTRY_EXPORT_EMAILS='';
+ assert.equal((await delegated.goto(origin+exportPath)).status(),403);
+ assert.equal((await delegated.goto(origin+admin)).status(),200);
+ assert.equal(await delegated.getByRole('link',{name:/esporta/i}).count(),0);
+ // Conflicting assignments are a configuration error, never a privilege union.
+ env.AGORA_REGISTRY_PRESIDENCY_EMAILS=[people.presidency,people.office].join(',');
+ assert.equal((await office.goto(origin+admin)).status(),503);
+ assert.equal((await superAdmin.goto(origin+exportPath)).status(),503);
+ assert.equal(db.prepare("SELECT count(*) AS n FROM registry_audit WHERE operation='exported'").get().n,2);
+ console.log('PASS Ruoli: visitatore e utente non abilitato negati, Presidenza senza export, delega individuale con audit e revoca immediata, conflitto ruoli negato.');
  console.log('PASS Chromium locale: profili, ammissione, tessera, PNG reale, verifica mobile, revoca, limite QR, export e audit.');
 }finally{
  await browser.close(); await new Promise(resolve=>server.close(resolve));db.close();globalThis.fetch=originalFetch;
