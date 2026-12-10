@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 64,
@@ -294,6 +294,37 @@
       "main_verified": true,
       "public_deploy_verified": false
     },
-    "next": "Verificare sitemap pubblica e richiesta di scansione Google; migliorare grafo e lastmod con test; nessun reinvio IndexNow per URL invariati."
+    "next": "Verificare deploy PR #66 e #67; IndexNow solo per le due pagine modificate dopo evidenza live. Richiesta scansione Google manuale. Valutare byline verso profilo da sette articoli indicizzati dopo verifica attribuzioni.",
+    "source_graph": {
+      "snapshot": "feaec434b3d1d04ab19ddd257d2dd764f71faabf",
+      "pages": 64,
+      "canonical_correct": 64,
+      "noindex_pages": 0,
+      "orphans": 0,
+      "edges_before": 946,
+      "edges_after_by_diff": 950,
+      "max_depth": 2,
+      "scope": "static source only; exact live graph unverified",
+      "report": "seo/reports/2026-12-10-link-graph.md"
+    },
+    "contextual_links": {
+      "pr": 67,
+      "head": "60b4e83a8baa9673a45cc8c0ba5d792a8cf7b39d",
+      "merge": "0cf5f56d4b33b997e95e12685b29f6690814a049",
+      "ci": [
+        48497260022,
+        48497336094
+      ],
+      "ci_status": "success",
+      "source_verified": true,
+      "links_added": 4,
+      "changed_urls": [
+        "/dialogo-socratico/",
+        "/progetti/soda-labs/"
+      ],
+      "public_audit": "a7ad7811-6331-4d28-be49-e758ef63d695",
+      "public_deploy_verified": false,
+      "indexnow_submitted": 0
+    }
   }
 }
