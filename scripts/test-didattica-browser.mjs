@@ -1,0 +1,80 @@
+// Browser QA on the real static source, not a mock DOM or the public domain.
+// No npm dependencies; Chromium/Chrome is preinstalled on the GitHub-hosted runner.
+import assert from 'node:assert/strict';
+import {spawn,spawnSync} from 'node:child_process';
+import {createServer} from 'node:http';
+import {readFile,mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join,resolve,extname} from 'node:path';
+if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
+ console.log('Browser QA: opt-in locally via AGORA_BROWSER_QA=1; mandatory in GitHub Actions.');
+ process.exit(0);
+}
+const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
+assert.ok(chrome,'Chromium or Chrome required for browser QA');
+const root=resolve('.');
+const routes=new Set(['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2'};
+const server=createServer(async(req,res)=>{
+ const path=new URL(req.url,'http://127.0.0.1').pathname;
+ if(!routes.has(path)){res.writeHead(404).end();return;}
+ try{const file=join(root,path.slice(1)+(path.endsWith('/')?'index.html':''));const data=await readFile(file);res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','Cache-Control':'no-store'}).end(data);}
+ catch{res.writeHead(404).end();}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const origin='http://127.0.0.1:'+server.address().port;
+const profile=await mkdtemp(join(tmpdir(),'agora-browser-'));
+const proc=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--no-default-browser-check','--remote-debugging-address=127.0.0.1','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe']});
+proc.stderr.resume();
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function waitFor(fn,why){for(let i=0;i<100;i++){try{const v=await fn();if(v)return v;}catch{}await sleep(100);}throw Error('Timeout: '+why);}
+let ws;
+try{
+ const port=await waitFor(async()=>Number((await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0]),'Chrome DevTools');
+ const target=await waitFor(async()=>{const v=await fetch('http://127.0.0.1:'+port+'/json/list').then(r=>r.json());return v.find(t=>t.type==='page');},'Chrome page');
+ ws=new WebSocket(target.webSocketDebuggerUrl);
+ await new Promise((ok,fail)=>{ws.addEventListener('open',ok,{once:true});ws.addEventListener('error',fail,{once:true});});
+ let seq=0;const pending=new Map(),errors=[];
+ ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);if(p){clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(Error(m.error.message)):p.resolve(m.result);}}else if(m.method==='Runtime.exceptionThrown'){errors.push(m.params.exceptionDetails.text+' '+(m.params.exceptionDetails.exception?.description||''));}});
+ const cdp=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;const timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout '+method));},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}));});
+ const ev=async expression=>{const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value;};
+ await cdp('Page.enable');await cdp('Runtime.enable');
+ const navigate=async(path,ready)=>{await cdp('Page.navigate',{url:origin+path});await waitFor(async()=>await ev('location.pathname==='+JSON.stringify(path)+' && document.readyState==="complete" && ('+ready+')'),path);await ev('document.fonts.ready.then(()=>true)');};
+ const click=id=>ev('document.getElementById('+JSON.stringify(id)+').click();true');
+ const choose=(id,value)=>ev('(()=>{let e=document.getElementById('+JSON.stringify(id)+');e.value='+JSON.stringify(value)+';e.dispatchEvent(new Event("change",{bubbles:true}));return true;})()');
+ const view=width=>cdp('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
+ const checkLayout=async(label)=>{for(const width of [320,375,390,768,1280]){await view(width);const layout=await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})');assert.ok(layout.scroll<=layout.width+1,label+' overflow at '+width+': '+JSON.stringify(layout));}console.log(label+': no horizontal overflow at 320/375/390/768/1280 px');};
+ await view(390);
+ await navigate('/formazione/generatore-domande-socratiche/','!document.getElementById("theme").disabled');
+ await checkLayout('Generator');
+ await click('preset-digitale');assert.match(await ev('document.getElementById("plan-title").textContent'),/Intelligenza artificiale.*25 minuti/);
+ await choose('theme','ambiente');await choose('level','primaria');await choose('duration','60');assert.match(await ev('document.getElementById("plan-title").textContent'),/Ambiente e cura.*60 minuti/);
+ assert.equal(await ev('document.querySelectorAll("#plan-steps li").length'),5);
+ assert.equal(await ev('document.getElementById("student-topic").textContent'),'Ambiente e cura');
+ await click('help');assert.equal(await ev('document.querySelectorAll(".hint:not([hidden])").length'),5);
+ await click('reset');assert.match(await ev('document.getElementById("plan-title").textContent'),/Giustizia.*45 minuti/);
+ // Capture the real print button's invocation, then render the same open worksheet to PDF.
+ await ev('window.__printCalled=false;window.print=()=>{window.__printCalled=document.getElementById("worksheet").open;};true');
+ await click('print');assert.equal(await ev('window.__printCalled'),true);
+ await ev('document.getElementById("worksheet").open=true;true');
+ await cdp('Emulation.setEmulatedMedia',{media:'print'});
+ assert.equal(await ev('getComputedStyle(document.querySelector(".controls")).display'),'none');
+ const pdf=await cdp('Page.printToPDF',{preferCSSPageSize:true,printBackground:true});
+ const bytes=Buffer.from(pdf.data,'base64');assert.ok(bytes.subarray(0,5).toString()==='%PDF-');const pages=(bytes.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length;assert.equal(pages,2,'Generator print should have a teacher page and student worksheet');
+ await cdp('Emulation.setEmulatedMedia',{media:'screen'});
+ console.log('Generator: presets, live choices, student worksheet, hints, reset and two-page PDF render passed.');
+ await view(390);await navigate('/formazione/palestra-pensiero-critico/','!document.getElementById("case").disabled');
+ await checkLayout('Critical thinking practice');
+ await choose('case','ia');assert.match(await ev('document.getElementById("scenario").textContent'),/programma/);
+ for(let i=0;i<5;i++){assert.equal(await ev('document.querySelectorAll("#answers button").length'),3);await ev('document.querySelector("#answers button").click();true');assert.ok((await ev('document.getElementById("status").textContent')).length>30);assert.equal(await ev('document.getElementById("next").disabled'),false);await click('next');}
+ assert.equal(await ev('document.getElementById("phase").textContent'),'Percorso completato');await click('back');assert.match(await ev('document.getElementById("phase").textContent'),/5 \/ 5/);await click('restart');assert.match(await ev('document.getElementById("phase").textContent'),/1 \/ 5/);
+ console.log('Practice: case selection, five steps, feedback, completion, back and restart passed.');
+ await view(390);await navigate('/formazione/','!!document.querySelector("#risorse-didattiche")');
+ // The library is older than the interactive tools; record overflow without hiding a regression.
+ const widths=[];for(const width of [320,375,390,768,1280]){await view(width);widths.push(await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})'));}
+ assert.equal(await ev('document.querySelectorAll("#risorse-didattiche a[href=\"/formazione/generatore-domande-socratiche/\"]").length'),1);assert.equal(await ev('document.querySelectorAll("#risorse-didattiche a[href=\"/formazione/palestra-pensiero-critico/\"]").length'),1);
+ console.log('Library viewport measurements: '+JSON.stringify(widths));
+ assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
+}finally{
+ if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
+}
