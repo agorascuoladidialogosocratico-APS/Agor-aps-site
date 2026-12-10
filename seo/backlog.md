@@ -107,3 +107,7 @@ P0: verifica pubblica e browser prima di IndexNow.
 ## Verifica complessiva didattica
 - 10/12/2026 — verifica didattica complessiva: 5/5 pagine e 2/2 JS HTTP 200, Palestra live audit b7d9fc68, formazione 903 parole/22 link. CI PR73 riletta success. Un solo rilievo informativo title-too-long Palestra; IndexNow 2 URL submitted. GSC formazione/articolo rilevati non indicizzati, generatore/Palestra sconosciuti; kit noindex. Automazione esistente attiva, prossimo ciclo 11/12 ore 08. DNS container bloccato, QA browser/CWV pendenti. Report seo/reports/2026-12-10-palestra-deploy-supervisione.md. Nessuna spesa o nuovo sprint.
 P0: QA browser reale e richiesta Google manuale. P2: valutare title Palestra più breve.
+
+## QA Chromium didattica
+- 10/12/2026 — QA Chromium reale su sorgenti: PR74 merge 579a533, CI 48534419331 e 48534566657 success, log letti. Primo run errore selettore test, corretto. 5 viewport senza overflow per generatore, Palestra e biblioteca, 2 link, PDF generatore 2 pagine, navigazione interattiva e nessuna eccezione JS non gestita. Test permanenti npm test in CI; non verifica live o CWV. Automazione attiva, prossimo ciclo 11/12 ore 08. Nessuna modifica alle pagine/IndexNow. Report seo/reports/2026-12-10-didattica-browser-qa.md.
+P0 residuo: indicizzazione Google, QA browser pubblico e CWV; P1: accessibilità e prova su dispositivi reali.
