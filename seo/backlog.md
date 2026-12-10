@@ -87,3 +87,7 @@ P0: verifica pubblica e QA visuale della nuova sezione, richiesta Google manuale
 ## Biblioteca didattica — verifica pubblica
 - 10/12/2026 — biblioteca didattica PR70 pubblica verificata audit bcbc7722: HTTP 200, nuova description, 858 parole/20 link; 7/7 destinazioni HTTP 200, IndexNow formazione 1 submitted. GSC formazione sconosciuta, pilota rilevato non indicizzato. PR68 titolo nuovo rilevato incidentalmente, nessun reinvio in questo ciclo. QA visiva e CWV pendenti. Nessun costo o altro sprint. Report seo/reports/2026-12-10-didattica-biblioteca-deploy.md.
 P0: richiesta Google manuale, QA visiva e CWV. Altri sprint sospesi.
+
+## Generatore socratico
+- 10/12/2026 — generatore socratico PR71 merge deeb21bb: 54 combinazioni, 18 casi, cinque fasi, copia/stampa, senza dati inviati dal modulo. CI 48523816361/48524065132 success, test simulazione DOM integrato. Main riletto, URL/sitemap persistenti. Audit pubblico nuovo URL 404, formazione vecchia versione; deploy non confermato, nessun IndexNow. QA browser reale pendente. Report seo/reports/2026-12-10-didattica-generatore-socratico.md. Nessun altro sprint, costo o social.
+P0: verifica pubblica e QA browser; IndexNow solo dopo conferma.
