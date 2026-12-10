@@ -1,0 +1,8 @@
+# Generatore socratico v2 — verifica pubblica 10/12/2026
+Sprint 02. PR72 già integrata e CI 48525769018/48525942264 success. Main riletto, HTML fcbda6eb37b1a38f2b781a21463f985d63e5869b, JS ab39204692bb3490efd98a53703078fe03bec5b5, formazione 59b55b02b05c6b63370e84608d668d64d964c8d2, sitemap lastmod 10/12.
+## Deploy
+Audit 684bb0ab-c3bc-4deb-b065-b2e88e68f3a6: generatore HTTP 200, descrizione 24 temi/tre livelli/quattro durate/scheda studente/guida docente, 596 parole (394 v1), 6 link, indexable true, in sitemap, risposta HTTP 11ms; report issues vuoto. Audit 9e5e96f5-9354-4f9f-ab7c-0bd9615630d2: formazione HTTP 200, 882 parole (878 v1), 21 link, generatore v2 raggiungibile nel crawl, 13ms formazione. Audit asset b0bcee92-71d3-4fd0-909f-ee8a3f328e52: /assets/socratic-generator-v2.js HTTP 200, fetch ok, non indicizzabile come risorsa non HTML. Evidenza aggregata di deploy v2; byte JS live, MIME e ancore HTML pubbliche non verificati singolarmente. Le latenze del crawler non sono LCP/INP/CLS.
+## SEO
+GSC: generatore sconosciuto a Google, formazione rilevata ma attualmente non indicizzata. IndexNow solo generatore e formazione, 2 URL submitted, 0 skipped. Google separato; nessun ranking o volume stimato. 
+## QA residua
+CI verifica 288 combinazioni, 72 casi e simulazione DOM. Accesso diretto web e curl falliti (DNS nel container); nessuna verifica reale interattiva, grafica, stampa fisica o CWV in questo ciclo. Non attivate API a pagamento né crawl JS a costo potenziale. Sitemap riconosciuta dal crawler, XML pubblico non letto direttamente. Nessuna nuova modifica applicativa; priorità successiva QA browser e richiesta Google manuale. Nessun altro sprint, costo nuovo o social.
