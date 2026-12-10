@@ -8,6 +8,10 @@
     "binding": "ASSETS",
     "run_worker_first": [
       "/api/*",
+      "/tessere",
+      "/tessere/*",
+      "/segreteria/registro-soci",
+      "/segreteria/registro-soci/*",
       "/area-docenti/*",
       "/guida-candidature",
       "/guida-candidature/*",
