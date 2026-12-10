@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: verificare PR71 deploy, modulo JS, CTA formazione, QA browser e stampa; IndexNow solo nuovi URL live; GSC separato. Altri sprint non avviati.",
+    "next": "Solo didattica: verificare v2 pubblica (meta 24 temi, JS v2, CTA), QA browser/stampa, IndexNow solo URL aggiornati. GSC separato.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -455,11 +455,33 @@
         "ci_status": "success",
         "combinations": 54,
         "cases": 18,
-        "public_deploy_verified": false,
-        "last_http": 404,
+        "public_deploy_verified": true,
+        "last_http": 200,
         "indexnow_submitted": 0,
         "qa_dom_simulated": true,
-        "qa_browser": null
+        "qa_browser": null,
+        "public_audit": "ffdfb0f9-8724-41e0-a1b8-d44c12a2c3bd",
+        "gsc": "L'URL è sconosciuto a Google",
+        "version2": {
+          "report": "seo/reports/2026-12-10-didattica-generatore-v2.md",
+          "pr": 72,
+          "merge": "5498b993556f50c09145ddeb13f970cde7d6ca10",
+          "ci": [
+            48525769018,
+            48525942264
+          ],
+          "ci_status": "success",
+          "themes": 24,
+          "cases": 72,
+          "combinations": 288,
+          "presets": 4,
+          "public_deploy_verified": false,
+          "last_http": 200,
+          "last_public_version": 1,
+          "indexnow_submitted": 0,
+          "qa_dom_simulated": true,
+          "qa_browser": null
+        }
       }
     }
   }
