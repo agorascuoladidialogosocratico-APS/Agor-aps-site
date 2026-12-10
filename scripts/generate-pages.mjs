@@ -231,7 +231,7 @@ for(const [path,html] of Object.entries(pages)){
   let previous;try{previous=readFileSync(path,'utf8')}catch(error){if(error.code!=='ENOENT')throw error;}
   if(previous!==html){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,html);previousDates.set(site+'/'+path.replace(/index\.html$/,''),today);}
 }
-const urls=[...new Set(['/','/formazione/','/formazione/il-libro-presente/','/formazione/generatore-domande-socratiche/','/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/',...Object.keys(pages).map(path=>'/'+path.replace(/index\.html$/,''))])];
+const urls=[...new Set(['/','/formazione/','/formazione/il-libro-presente/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/',...Object.keys(pages).map(path=>'/'+path.replace(/index\.html$/,''))])];
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(path=>'  <url><loc>'+site+path+'</loc>'+(previousDates.has(site+path)?'<lastmod>'+previousDates.get(site+path)+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n';
 writeFileSync('sitemap.xml',xml);
 console.log('Agorà: generate '+Object.keys(pages).length+' pagine autonome e sitemap.');
