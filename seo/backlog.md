@@ -71,3 +71,7 @@ P0: sbloccare verifiche pubbliche; P1: risorsa didattica IA, poi orientamento e 
 ## Top 5 sprint 01
 - 10/12/2026 — Top 5 sprint 01: PR67 deploy aggregato verificato (audit 56d5b117 e 66afbcbb, link 21→24 e 13→14, HTTP 200), IndexNow 2 URL submitted. PR68 titolo e descrizione Sicilia, distinzione elenchos/maieutica, esempio originale e indicazioni territoriali; merge 307c566, CI 48507665094/48507783282 success, main verificato. Audit 4ba2a629 e 81a2f790 ancora vecchio title; nuovo deploy non confermato, nessun reinvio PR68. CWV e ranking locale non misurati, nessun costo. Report seo/reports/2026-12-10-top5-sprint-01.md.
 P0: verificare nuovo titolo pubblico PR68 e XML PR66, non reinviare URL invariati. P1: baseline mobile gratuita, risorsa IA. Nessun ranking presunto.
+
+## Top 5 sprint 02 — solo didattica
+- 10/12/2026 — Sprint 02 esclusivo: PR69 kit didattico HTML A4 a due sezioni e aggiornamento CMS articolo 45 minuti, merge 8080a4d, CMS 348274d, CI 48508802350/48508953290/48508953322 success. HTML/JSON-LD/RSS/sitemap e asset riletti su main; pubblico non confermato, kit 404 agli audit. Nessun IndexNow, costo o social. Report seo/reports/2026-12-10-top5-sprint-02-didattica.md.
+P0: verificare routing e deploy kit, nuovo titolo articolo e stampa/mobile. Non avanzare altri sprint.
