@@ -294,7 +294,7 @@
       "main_verified": true,
       "public_deploy_verified": false
     },
-    "next": "Verificare deploy PR #66 e #67; IndexNow solo per le due pagine modificate dopo evidenza live. Richiesta scansione Google manuale. Valutare byline verso profilo da sette articoli indicizzati dopo verifica attribuzioni.",
+    "next": "Verify public XML PR66 and new title PR68, IndexNow for PR68 only after deploy, GSC manual request as appropriate.",
     "source_graph": {
       "snapshot": "feaec434b3d1d04ab19ddd257d2dd764f71faabf",
       "pages": 64,
@@ -323,8 +323,13 @@
         "/progetti/soda-labs/"
       ],
       "public_audit": "a7ad7811-6331-4d28-be49-e758ef63d695",
-      "public_deploy_verified": false,
-      "indexnow_submitted": 0
+      "public_deploy_verified": true,
+      "indexnow_submitted": 2,
+      "public_verification_scope": "aggregate word and link counts, exact anchors unverified",
+      "followup_audits": [
+        "56d5b117-ae4a-4f1a-ac98-d18ab44ff628",
+        "66afbcbb-5497-4736-a747-7850bfda3cd9"
+      ]
     }
   },
   "audience_growth": {
@@ -358,6 +363,20 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Confirm deploy and target index status; benchmark first intent and measure mobile performance with existing free tools; no paid API or workflow changes."
+    "next": "Verify PR68 public title then IndexNow; measure local query and mobile performance with free tools; continue resource QA.",
+    "sprint01": {
+      "report": "seo/reports/2026-12-10-top5-sprint-01.md",
+      "pr": 68,
+      "merge": "307c566e0b365788bc154d8e70caf616f9c135ad",
+      "ci": [
+        48507665094,
+        48507783282
+      ],
+      "ci_status": "success",
+      "public_deploy_verified": false,
+      "indexnow_submitted": 0,
+      "query": "dialogo socratico Sicilia",
+      "position": null
+    }
   }
 }
