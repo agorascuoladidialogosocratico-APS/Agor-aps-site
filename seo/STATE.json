@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: verificare v2 pubblica (meta 24 temi, JS v2, CTA), QA browser/stampa, IndexNow solo URL aggiornati. GSC separato.",
+    "next": "Solo didattica: QA browser reale/impaginazione stampa e richiesta Google manuale; misurare GSC in finestre mature. Deploy v2 confermato, HTML e asset HTTP 200.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -475,12 +475,25 @@
           "cases": 72,
           "combinations": 288,
           "presets": 4,
-          "public_deploy_verified": false,
+          "public_deploy_verified": true,
           "last_http": 200,
-          "last_public_version": 1,
-          "indexnow_submitted": 0,
+          "last_public_version": 2,
+          "indexnow_submitted": 2,
           "qa_dom_simulated": true,
-          "qa_browser": null
+          "qa_browser": null,
+          "verification_report": "seo/reports/2026-12-10-didattica-generatore-v2-deploy.md",
+          "public_audits": [
+            "684bb0ab-c3bc-4deb-b065-b2e88e68f3a6",
+            "9e5e96f5-9354-4f9f-ab7c-0bd9615630d2",
+            "b0bcee92-71d3-4fd0-909f-ee8a3f328e52"
+          ],
+          "public_js_http": 200,
+          "public_metrics": {
+            "words": 596,
+            "internal_links": 6,
+            "http_response_ms": 11
+          },
+          "gsc": "unknown_not_indexed"
         }
       }
     }
