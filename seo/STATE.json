@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: tutte le cinque risorse HTTP 200; QA browser reale e CWV gratuiti, richiesta Google manuale, GSC in finestre mature. Valutare titolo Palestra informativo, non urgente. Nessun altro sprint.",
+    "next": "Solo didattica: test Chromium CI superati e permanenti; verificare browser sul dominio pubblico quando possibile, CWV, accessibilità approfondita, GSC e richiesta indicizzazione manuale. Nessun altro sprint.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -442,7 +442,38 @@
           "internal_links": 20,
           "http_response_ms": 12
         },
-        "qa_visual": null
+        "qa_visual": null,
+        "qa_browser": {
+          "report": "seo/reports/2026-12-10-didattica-browser-qa.md",
+          "pr": 74,
+          "merge": "579a533d2d39aa3bea9dbeac9cbff88e5d21861b",
+          "script_blob": "4e8aa6be479a682e199718ec474beefdcae4d1ea",
+          "failed_initial_run": 48534255110,
+          "ci": [
+            48534419331,
+            48534566657
+          ],
+          "ci_status": "success",
+          "scope": "real_headless_chromium_local_source",
+          "viewport_widths": [
+            320,
+            375,
+            390,
+            768,
+            1280
+          ],
+          "horizontal_overflow": false,
+          "unhandled_js_errors": 0,
+          "public_browser_verified": false,
+          "scroll_widths": [
+            305,
+            360,
+            375,
+            753,
+            1265
+          ],
+          "tool_links_verified": 2
+        }
       },
       "generator": {
         "report": "seo/reports/2026-12-10-didattica-generatore-socratico.md",
@@ -480,7 +511,31 @@
           "last_public_version": 2,
           "indexnow_submitted": 2,
           "qa_dom_simulated": true,
-          "qa_browser": null,
+          "qa_browser": {
+            "report": "seo/reports/2026-12-10-didattica-browser-qa.md",
+            "pr": 74,
+            "merge": "579a533d2d39aa3bea9dbeac9cbff88e5d21861b",
+            "script_blob": "4e8aa6be479a682e199718ec474beefdcae4d1ea",
+            "failed_initial_run": 48534255110,
+            "ci": [
+              48534419331,
+              48534566657
+            ],
+            "ci_status": "success",
+            "scope": "real_headless_chromium_local_source",
+            "viewport_widths": [
+              320,
+              375,
+              390,
+              768,
+              1280
+            ],
+            "horizontal_overflow": false,
+            "unhandled_js_errors": 0,
+            "public_browser_verified": false,
+            "print_pages": 2,
+            "print_visual_review": false
+          },
           "verification_report": "seo/reports/2026-12-10-didattica-generatore-v2-deploy.md",
           "public_audits": [
             "684bb0ab-c3bc-4deb-b065-b2e88e68f3a6",
@@ -512,7 +567,29 @@
         "last_http": 200,
         "indexnow_submitted": 2,
         "qa_dom_simulated": true,
-        "qa_browser": null,
+        "qa_browser": {
+          "report": "seo/reports/2026-12-10-didattica-browser-qa.md",
+          "pr": 74,
+          "merge": "579a533d2d39aa3bea9dbeac9cbff88e5d21861b",
+          "script_blob": "4e8aa6be479a682e199718ec474beefdcae4d1ea",
+          "failed_initial_run": 48534255110,
+          "ci": [
+            48534419331,
+            48534566657
+          ],
+          "ci_status": "success",
+          "scope": "real_headless_chromium_local_source",
+          "viewport_widths": [
+            320,
+            375,
+            390,
+            768,
+            1280
+          ],
+          "horizontal_overflow": false,
+          "unhandled_js_errors": 0,
+          "public_browser_verified": false
+        },
         "verification_report": "seo/reports/2026-12-10-palestra-deploy-supervisione.md",
         "public_audit": "b7d9fc68-597e-4566-9b7d-ef5908a3ab8f",
         "public_js_audit": "c91fcc8a-a01b-4b51-bb6d-b86bafdb728f",
@@ -540,7 +617,31 @@
         },
         "next_run": "2026-12-11T08:00:00+01:00",
         "automation_verified": true,
-        "verification_report": "seo/reports/2026-12-10-palestra-deploy-supervisione.md"
+        "verification_report": "seo/reports/2026-12-10-palestra-deploy-supervisione.md",
+        "browser_qa_report": "seo/reports/2026-12-10-didattica-browser-qa.md"
+      },
+      "browser_qa": {
+        "report": "seo/reports/2026-12-10-didattica-browser-qa.md",
+        "pr": 74,
+        "merge": "579a533d2d39aa3bea9dbeac9cbff88e5d21861b",
+        "script_blob": "4e8aa6be479a682e199718ec474beefdcae4d1ea",
+        "failed_initial_run": 48534255110,
+        "ci": [
+          48534419331,
+          48534566657
+        ],
+        "ci_status": "success",
+        "scope": "real_headless_chromium_local_source",
+        "viewport_widths": [
+          320,
+          375,
+          390,
+          768,
+          1280
+        ],
+        "horizontal_overflow": false,
+        "unhandled_js_errors": 0,
+        "public_browser_verified": false
       }
     }
   }
