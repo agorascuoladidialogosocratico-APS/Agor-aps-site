@@ -108,6 +108,8 @@ try{
  if(visual){await qr.saveAs(visual+'/02-qr-sintetico.png');await presidency.screenshot({path:visual+'/02-emissione.png',fullPage:true});}
  await anonymous.goto(origin+publicPath+verification.hash);
  await anonymous.getByText('Esito: valida',{exact:true}).waitFor();
+ assert.equal(await anonymous.getByRole('img',{name:'Logo Agorà'}).evaluate(img=>img.complete && img.naturalWidth===96),true);
+ assert.equal(await anonymous.getByRole('textbox',{name:'Codice di verifica'}).getAttribute('autocapitalize'),'off');
  assert.equal(new URL(anonymous.url()).hash,'');
  assert.equal(await anonymous.getByText('Persona Fittizia',{exact:true}).count(),0);
  if(visual)await anonymous.screenshot({path:visual+'/03-verifica-mobile.png',fullPage:true});
