@@ -99,3 +99,7 @@ P0: verifica nuova versione pubblica e browser/stampa, IndexNow dopo conferma.
 ## Generatore v2 — verifica pubblica
 - 10/12/2026 — generatore v2 pubblicazione verificata: audit 684bb0ab (24 temi, 596 parole, 200), 9e5e96f5 (formazione 882 parole, 21 link, 200), b0bcee92 (JS v2 HTTP 200). Nessun problema nell'audit pagina. IndexNow 2 URL submitted; GSC generatore sconosciuto e formazione rilevata non indicizzata. DNS/accesso diretto bloccato, QA browser/stampa e CWV pendenti. Report seo/reports/2026-12-10-didattica-generatore-v2-deploy.md. Nessun altro sprint o costo.
 P0: QA browser reale, stampa, richiesta Google manuale e misurazione GSC.
+
+## Palestra pensiero critico
+- 10/12/2026 — Palestra pensiero critico PR73 integrata (4f6756d), 8 casi/40 quesiti/120 opzioni, feedback e test DOM, CI 48529727243/48529855747 success. Pubblico palestra ancora 404, formazione/generatore/articolo/kit HTTP 200, nessun IndexNow. Automazione giornaliera aggiornata per supervisione specifica. Report seo/reports/2026-12-10-palestra-pensiero-critico.md. Nessuna spesa/altro sprint; QA reale pendente.
+P0: verifica pubblica e browser prima di IndexNow.
