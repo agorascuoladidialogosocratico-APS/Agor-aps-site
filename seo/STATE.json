@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: richiesta indicizzazione Google manuale per formazione e articolo pilota, QA visiva biblioteca e misurazione CWV gratuita; monitoraggio GSC. Altri sprint non avviati.",
+    "next": "Solo didattica: verificare PR71 deploy, modulo JS, CTA formazione, QA browser e stampa; IndexNow solo nuovi URL live; GSC separato. Altri sprint non avviati.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -443,6 +443,23 @@
           "http_response_ms": 12
         },
         "qa_visual": null
+      },
+      "generator": {
+        "report": "seo/reports/2026-12-10-didattica-generatore-socratico.md",
+        "pr": 71,
+        "merge": "deeb21bb54324629069c0dc1db7f28acb8c56d4d",
+        "ci": [
+          48523816361,
+          48524065132
+        ],
+        "ci_status": "success",
+        "combinations": 54,
+        "cases": 18,
+        "public_deploy_verified": false,
+        "last_http": 404,
+        "indexnow_submitted": 0,
+        "qa_dom_simulated": true,
+        "qa_browser": null
       }
     }
   }
