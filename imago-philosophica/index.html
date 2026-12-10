@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Imago Philosophica | Agorà APS</title>
+<style>
+:root{color-scheme:light;--text:#18343b;--olive:#495934;--gold:#ab863c;--paper:#fbf6e8;--rust:#8c402e;--line:#c9b991;font:100%/1.6 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#f4ebd6;color:var(--text);overflow-wrap:anywhere}
+main{width:min(100% - 2rem,58rem);margin-inline:auto;padding-block:2rem 5rem}
+header{margin-bottom:2rem}
+h1,h2{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2rem,6vw,4.35rem);margin:0.35em 0}
+h2{font-size:clamp(1.5rem,4vw,2.1rem)}
+.kicker{font-size:.875rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--olive)}
+.panel,fieldset{min-inline-size:0;background:var(--paper);border:1px solid var(--line);border-radius:.6rem;padding:clamp(.65rem,3vw,1.3rem);margin-bottom:1.2rem}
+label{display:block;padding:.45rem 0} label:has(input){display:flex;align-items:baseline;gap:.55rem}
+legend{font-weight:700;max-width:100%;padding-inline:.4rem}
+button,select{font:inherit;padding:.45rem .7rem;border-radius:.45rem;min-height:44px}
+button{color:white;background:#19434a;border:2px solid #19434a;font-weight:700;cursor:pointer}
+button[type=reset],button.secondary{color:var(--text);background:var(--paper)}
+:focus-visible{outline:3px solid #8c402e;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:.65rem}
+textarea{width:100%;min-height:8rem;background:white;color:var(--text);font:inherit;border:1px solid var(--line);border-radius:.35rem;padding:.45rem}
+.status{color:var(--rust)}
+select{width:100%;max-width:25rem;background:white;color:var(--text);border:1px solid var(--line)}
+</style>
+<script type="module" src="./quest-ui.js"></script>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">Agorà APS • Laboratorio simbolico</p>
+<h1>Imago Philosophica</h1>
+<p>Componi un’immagine a partire da valori, paesaggi e modi di stare in dialogo. Questa attività è facoltativa e non misura la personalità. La proposta combina preferenze espresse e affinità tra i temi; a parità di risultato segue l’ordine delle domande. Puoi cambiare gli archetipi e riscrivere il motto.</p>
+<p><strong>Le risposte restano in questa pagina.</strong> Non chiediamo nome o contatti, non salviamo né inviamo le risposte; ricaricando la pagina si azzerano. Il risultato non è una tessera associativa e non accerta alcuno stato amministrativo.</p>
+</header>
+<section class="panel" aria-labelledby="modalita">
+<h2 id="modalita">Scegli come iniziare</h2>
+<p>Rispondi a otto domande, approfondisci con ventotto, oppure componi liberamente senza questionario.</p>
+<div class="controls"><button type="button" id="rapida">Rapida · 8 domande</button><button type="button" id="approfondita">Approfondita · 28 domande</button><button type="button" id="libera" class="secondary">Componi liberamente</button></div>
+<noscript><p>Attiva JavaScript per comporre l’immagine senza inviare dati.</p></noscript>
+</section>
+<div id="quiz"></div><div id="output"></div>
+</main>
+</body></html>
