@@ -95,3 +95,7 @@ P0: verifica pubblica e QA browser; IndexNow solo dopo conferma.
 ## Generatore v2
 - 10/12/2026 — generatore v2 PR72 merge 5498b99: 24 temi, 72 casi, 288 combinazioni, 4 preset, auto-update, scheda e rubrica; CI 48525769018/48525942264 success. V1 pubblica HTTP 200 verificata, v2 ancora non rilevata (meta v1). GSC generatore L'URL è sconosciuto a Google. Nessun IndexNow; QA browser reale/stampa pendente. Report seo/reports/2026-12-10-didattica-generatore-v2.md. Nessuna spesa o altro sprint.
 P0: verifica nuova versione pubblica e browser/stampa, IndexNow dopo conferma.
+
+## Generatore v2 — verifica pubblica
+- 10/12/2026 — generatore v2 pubblicazione verificata: audit 684bb0ab (24 temi, 596 parole, 200), 9e5e96f5 (formazione 882 parole, 21 link, 200), b0bcee92 (JS v2 HTTP 200). Nessun problema nell'audit pagina. IndexNow 2 URL submitted; GSC generatore sconosciuto e formazione rilevata non indicizzata. DNS/accesso diretto bloccato, QA browser/stampa e CWV pendenti. Report seo/reports/2026-12-10-didattica-generatore-v2-deploy.md. Nessun altro sprint o costo.
+P0: QA browser reale, stampa, richiesta Google manuale e misurazione GSC.
