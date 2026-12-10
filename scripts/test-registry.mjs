@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {handleRegistry,currentStatus} from '../src/registry.js';
+import {handleRegistry,currentStatus,exportRegistry} from '../src/registry.js';
 const origin='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
 const row={year:2026,expires_on:'2026-12-31',member_status:'active',revoked_at:null};
 assert.equal(currentStatus(null,'2026-12-10'),'non riconosciuta');
@@ -14,7 +14,11 @@ const token='a'.repeat(64);
 const publicPage=await handleRegistry(request('/tessere/'),{});
 assert.equal(publicPage.status,200);
 assert.match(publicPage.headers.get('cache-control'),/no-store/);
-assert.match(await publicPage.text(),/Autenticità della tessera/);
+const markup=await publicPage.text();
+assert.match(markup,/Autenticità della tessera/);
+assert.match(markup,/<form id="check" method="post" action="\/api\/tessere\/verifica">/);
+assert.match(markup,/<input id="token" name="token" disabled/);
+assert.match(markup,/<button disabled>Verifica tessera/);
 assert.equal((await handleRegistry(request('/segreteria/registro-soci/'),{})).status,503);
 assert.equal((await handleRegistry(request('/api/tessere/admin/export'),{})).status,503);
 assert.equal((await handleRegistry(post(token),{})).status,503);
@@ -31,3 +35,21 @@ assert.equal(live.status,200);
 assert.deepEqual(await live.json(),{status:'valida'});
 assert.match(bound,/^[0-9a-f]{64}$/);assert.notEqual(bound,token);
 console.log('Registro tessere: stati, accessi fail-closed, origine, hash e minimizzazione verificati.');
+
+const operator='operator@example.invalid';
+const dbForExport=success=>({
+ prepare(sql){return {sql,bind(...args){return {sql,args}}}},
+ async batch(ops){
+  assert.equal(ops.length,4);
+  assert.match(ops[0].sql,/registry_members/);
+  assert.doesNotMatch(ops[1].sql,/token_hash/);
+  assert.match(ops[3].sql,/INSERT INTO registry_audit/);
+  assert.deepEqual(ops[3].args.slice(0,4),['registry','membership','exported',operator]);
+  return [...ops.slice(0,3).map(()=>({success:true,results:[]})),{success,meta:{changes:success?1:0}}];
+ }
+});
+const exported=await exportRegistry(dbForExport(true),operator);
+assert.match(exported.headers.get('cache-control'),/no-store/);
+assert.deepEqual(await exported.json(),{members:[],cards:[],audit:[]});
+await assert.rejects(exportRegistry(dbForExport(false),operator),/Export unavailable/);
+console.log('Verificati blocco prima dell’avvio JavaScript e audit obbligatorio per l’esportazione.');
