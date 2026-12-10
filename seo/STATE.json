@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Verify PR68 public title then IndexNow; measure local query and mobile performance with free tools; continue resource QA.",
+    "next": "Solo sprint 02: verificare deploy e routing kit, QA stampa/mobile e nuovo titolo articolo; IndexNow solo articolo dopo verifica. Altri sprint sospesi fino a indicazione utente.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -376,6 +376,23 @@
       "public_deploy_verified": false,
       "indexnow_submitted": 0,
       "query": "dialogo socratico Sicilia",
+      "position": null
+    },
+    "sprint02": {
+      "report": "seo/reports/2026-12-10-top5-sprint-02-didattica.md",
+      "pr": 69,
+      "merge": "8080a4d62b3acc4269d39d829b196c892cdf3165",
+      "cms_commit": "348274d068307e1332e1e88167ce855acb4b635e",
+      "ci": [
+        48508802350,
+        48508953290,
+        48508953322
+      ],
+      "ci_status": "success",
+      "public_deploy_verified": false,
+      "kit_last_status": 404,
+      "indexnow_submitted": 0,
+      "query": "laboratorio dialogo socratico scuola",
       "position": null
     }
   }
