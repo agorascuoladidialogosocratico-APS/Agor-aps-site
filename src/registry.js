@@ -11,7 +11,7 @@ const css='*{box-sizing:border-box}body{margin:0;background:#f8f0e6;color:#193b4
 const headers={'Cache-Control':'private, no-store, max-age=0','X-Robots-Tag':'noindex, nofollow, noarchive','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY'};
 function page(title,body,status=200,script='',vendor=false){
  const nonce=random();
- return new Response('<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+esc(title)+' · Agorà APS</title><style nonce="'+nonce+'">'+css+'</style></head><body><main><header><img src="/assets/agora_icon.png" alt="Logo Agorà"><div><strong>AGORÀ APS</strong><br><small>IMAGO PHILOSOPHICA · SEGRETERIA DIGITALE</small></div></header>'+body+'<p class="muted"><a href="/">Sito istituzionale</a> · <a href="/privacy/">Privacy</a> · <a href="'+PUBLIC+'">Verifica tessera</a></p></main>'+(vendor?'<script src="/assets/vendor/agora-qrcode.min.js" nonce="'+nonce+'"></script>':'')+(script?'<script nonce="'+nonce+'">'+script+'</script>':'')+'</body></html>',{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':"default-src 'none'; script-src 'nonce-"+nonce+"'; style-src 'nonce-"+nonce+"' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"}});
+ return new Response('<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+esc(title)+' · Agorà APS</title><style nonce="'+nonce+'">'+css+'</style></head><body><main><header><img src="/assets/agora_icon.png" alt="Logo Agorà"><div><strong>AGORÀ APS</strong><br><small>IMAGO PHILOSOPHICA · SEGRETERIA DIGITALE</small></div></header>'+body+'<p class="muted"><a href="/">Sito istituzionale</a> · <a href="/privacy/">Privacy</a> · <a href="'+PUBLIC+'">Verifica tessera</a></p></main>'+(vendor?'<script src="/assets/vendor/agora-qrcode.min.js" nonce="'+nonce+'"></script>':'')+(script?'<script nonce="'+nonce+'">'+script+'</script>':'')+'</body></html>',{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':"default-src 'none'; script-src 'nonce-"+nonce+"'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"}});
 }
 const message=(title,msg,status)=>page(title,'<h1>'+esc(title)+'</h1><article><p>'+esc(msg)+'</p><p><a href="'+ADMIN+'">Torna al registro</a></p></article>',status);
 const json=(status,data)=>new Response(JSON.stringify(data),{status,headers:{...headers,'Content-Type':'application/json; charset=utf-8'}});
@@ -23,7 +23,7 @@ async function payload(req){
  const raw=await req.text();if(raw.length>16000)return null;
  return new URLSearchParams(raw);
 }
-const currentStatus=(r,today=date())=>!r?'non riconosciuta':r.revoked_at||r.member_status!=='active'?'non valida':r.expires_on<today?'scaduta':'valida';
+const currentStatus=(r,today=date())=>!r?'non riconosciuta':r.revoked_at||r.member_status!=='active'?'non valida':String(r.year)>today.slice(0,4)?'non ancora valida':r.expires_on<today?'scaduta':'valida';
 export {currentStatus};
 async function publicCheck(req,env){
  if(req.method!=='POST')return json(405,{status:'metodo non consentito'});
@@ -31,7 +31,7 @@ async function publicCheck(req,env){
  const token=p.get('token');if(!isToken(token))return json(400,{status:'codice non valido'});
  if(!ready(env))return json(503,{status:'verifica temporaneamente non disponibile'});
  try{
-  const row=await dbOf(env).prepare('SELECT c.expires_on,c.revoked_at,m.status AS member_status FROM registry_cards c JOIN registry_members m ON m.id=c.member_id WHERE c.token_hash=?').bind(await hash(token)).first();
+  const row=await dbOf(env).prepare('SELECT c.year,c.expires_on,c.revoked_at,m.status AS member_status FROM registry_cards c JOIN registry_members m ON m.id=c.member_id WHERE c.token_hash=?').bind(await hash(token)).first();
   return json(200,{status:currentStatus(row)});
  }catch{return json(503,{status:'verifica temporaneamente non disponibile'});}
 }
@@ -96,8 +96,8 @@ export async function handleRegistry(req,env){
    const [m,c,a]=await Promise.all([db.prepare('SELECT * FROM registry_members').all(),db.prepare('SELECT id,member_id,code,year,created_at,expires_on,revoked_at,revocation_ref,updated_by FROM registry_cards').all(),db.prepare('SELECT * FROM registry_audit ORDER BY id').all()]);
    return new Response(JSON.stringify({members:m.results,cards:c.results,audit:a.results}),{headers:{...headers,'Content-Type':'application/json','Content-Disposition':'attachment; filename="agora-registro-riservato.json"'}});
   }
-  if(path==='/segreteria/registro-soci'&&req.method==='GET')return dashboard(db);
-  if(path==='/segreteria/registro-soci'&&req.method==='POST')return mutate(req,db,state.email);
+  if(path==='/segreteria/registro-soci'&&req.method==='GET')return await dashboard(db);
+  if(path==='/segreteria/registro-soci'&&req.method==='POST')return await mutate(req,db,state.email);
   return message('Metodo non consentito','Operazione non disponibile.',405);
  }catch{return message('Operazione non completata','Controlla eventuali duplicati o la configurazione del database. Nessun esito positivo viene dichiarato.',409);}
 }
