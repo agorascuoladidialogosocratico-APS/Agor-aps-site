@@ -67,3 +67,7 @@ P0: sbloccare verifiche pubbliche; P1: risorsa didattica IA, poi orientamento e 
 
 ## Top 5 e prestazioni — 10/12/2026
 - 10/12/2026 — ricercati sei repository GitHub (cinque raccolte di skill e Lighthouse CI), protocollo Top 5 salvato e verificato in seo/skills/top5-performance-playbook-2026-12-10.md; GSC 28 giorni 10/11–07/12: dialogo socratico posizione 61/3 impressioni, metodo 67/1, nome completo Agorà 1 su due URL/una impressione ciascuno. Nessuna posizione stabile dedotta; cinque query obiettivo proposte, nessun volume misurato. Sorgente verify-performance.mjs già copre CSS, immagini responsive e priorità LCP; CWV sul campo non misurati. Nessun pacchetto installato, costo o modifica pubblica. Prima verificare deploy e indicizzazione, poi sprint per intento e baseline mobile.
+
+## Top 5 sprint 01
+- 10/12/2026 — Top 5 sprint 01: PR67 deploy aggregato verificato (audit 56d5b117 e 66afbcbb, link 21→24 e 13→14, HTTP 200), IndexNow 2 URL submitted. PR68 titolo e descrizione Sicilia, distinzione elenchos/maieutica, esempio originale e indicazioni territoriali; merge 307c566, CI 48507665094/48507783282 success, main verificato. Audit 4ba2a629 e 81a2f790 ancora vecchio title; nuovo deploy non confermato, nessun reinvio PR68. CWV e ranking locale non misurati, nessun costo. Report seo/reports/2026-12-10-top5-sprint-01.md.
+P0: verificare nuovo titolo pubblico PR68 e XML PR66, non reinviare URL invariati. P1: baseline mobile gratuita, risorsa IA. Nessun ranking presunto.
