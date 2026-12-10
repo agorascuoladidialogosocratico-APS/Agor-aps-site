@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo sprint 02: richiesta indicizzazione Google manuale e misurazione futura GSC. CWV e XML/RSS live non verificati. Altri sprint non avviati.",
+    "next": "Solo didattica: verificare deploy PR70 e sette link HTTP, QA visiva; IndexNow solo formazione se nuova versione online, richiesta manuale Google e GSC. Altri sprint non avviati.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -413,6 +413,25 @@
           1280
         ],
         "horizontal_overflow": false
+      },
+      "library": {
+        "report": "seo/reports/2026-12-10-didattica-biblioteca.md",
+        "pr": 70,
+        "merge": "79c92c9430cfc8a8c0fd254e9b991ccf5bdf0fc8",
+        "ci": [
+          48521116245,
+          48521241412
+        ],
+        "ci_status": "success",
+        "public_deploy_verified": false,
+        "cards": 4,
+        "source_link_targets_verified": 7,
+        "indexnow_submitted": 0,
+        "gsc": "discovered_not_indexed",
+        "baseline": {
+          "words": 595,
+          "internal_links": 15
+        }
       }
     }
   }
