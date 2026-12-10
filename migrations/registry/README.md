@@ -26,3 +26,7 @@ Importazione massiva, riconciliazione quote, editor grafico completo Imago Philo
 - La verifica pubblica richiede il binding Workers `AGORA_QR_RATE_LIMITER`: 20 chiamate in 60 secondi per identità di rete Cloudflare, per singola località. Non è un limite globale garantito. Se la protezione manca o non è disponibile, non interrogare il database. Il codice non registra indirizzi né token QR.
 - Il limite di questa modifica è l'area amministrativa: l'accesso personale dei soci, quote e rinnovi dedicati non vengono attivati.
 - Eseguire `node migrations/registry/test-isolated.mjs`, `npm run build` e collaudo con browser sull'ambiente isolato. Prima di abilitare la produzione verificare database D1 e binding corretti, Access e autorizzazioni specifiche; mantenere il flag disattivato se un controllo non passa.
+
+### Test ripetibile nel browser
+
+Con Node 24 e Playwright/Chromium installati, eseguire `node migrations/registry/test-browser-isolated.mjs`. Il test apre un server temporaneo solo su loopback, usa il database in memoria, genera chiavi e identità fittizie e blocca le richieste esterne. Non richiede accesso a Cloudflare. Impostare `IMAGO_QA_OUTPUT` a una directory privata fuori dal repository per salvare schermate e PNG di prova. Il test include i POST del browser, la riapertura di un QR nello stesso tab, la revoca, l’export e il diniego per la Segreteria. Non equivale al collaudo di Cloudflare Access o del binding D1 in anteprima.
