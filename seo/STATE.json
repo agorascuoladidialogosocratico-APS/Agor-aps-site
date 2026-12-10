@@ -326,5 +326,19 @@
       "public_deploy_verified": false,
       "indexnow_submitted": 0
     }
+  },
+  "audience_growth": {
+    "date": "2026-12-10",
+    "plan": "seo/reports/2026-12-10-crescita-pubblico.md",
+    "first_draft": "seo/drafts/verificare-risposte-ia-scheda-didattica.md",
+    "status": "strategy_and_draft_verified_in_repository_not_published",
+    "goal": "qualified organic audience growth and repeat resource use",
+    "traffic_targets_monthly_clicks": [
+      100,
+      500,
+      1000
+    ],
+    "targets_are_forecasts": false,
+    "next": "Validate pending deploy and editorial QA; turn draft into CMS article and printable resource; prioritize existing indexed hubs; do not activate newsletter or social distribution without authorization."
   }
 }
