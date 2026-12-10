@@ -29,3 +29,5 @@ Dieci episodi pilota dettagliati in seo/plato/episodes.json e seo/plato/producti
 - 2026-12-09: PL-02 già pubblicato (PR #63), IndexNow inviato, Google sconosciuto. PR #65: scheda analisi dei bisogni e restituzione formativa online nelle due pagine servizi, nessun nuovo articolo. Registro GEO in seo/geo/; nessuna duplicazione o ulteriore pubblicazione oggi.
 
 - 2026-12-10: priorità crescita pubblico — checklist IA sviluppata come bozza interna in seo/drafts/verificare-risposte-ia-scheda-didattica.md; distinta dall'editoriale Intelligenza Artigianale e dal pilota 45 minuti. Fonti e confronto qualitativo consultati, scheda testuale pronta; CMS, SVG, build, deploy e indicizzazione da verificare. Piano seo/reports/2026-12-10-crescita-pubblico.md.
+
+- 10/12/2026 — Sprint 02 esclusivo: PR69 kit didattico HTML A4 a due sezioni e aggiornamento CMS articolo 45 minuti, merge 8080a4d, CMS 348274d, CI 48508802350/48508953290/48508953322 success. HTML/JSON-LD/RSS/sitemap e asset riletti su main; pubblico non confermato, kit 404 agli audit. Nessun IndexNow, costo o social. Report seo/reports/2026-12-10-top5-sprint-02-didattica.md.
