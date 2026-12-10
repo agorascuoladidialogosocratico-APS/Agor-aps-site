@@ -36,8 +36,8 @@ async function publicCheck(req,env){
  }catch{return json(503,{status:'verifica temporaneamente non disponibile'});}
 }
 function publicPage(){
- return page('Verifica tessera','<h1>Autenticità della tessera.</h1><p>Verifica la validità della tessera associativa Agorà APS. Nessun dato anagrafico viene mostrato.</p><article><form id="check"><label for="token">Codice di verifica</label><input id="token" name="token" autocomplete="off" spellcheck="false" maxlength="64" required pattern="[a-f0-9]{64}"><button>Verifica tessera</button></form><output id="result" aria-live="polite">Scansiona il QR della tessera o inserisci il codice.</output></article><p class="muted">L’esito attesta lo stato della tessera, non l’identità della persona che la presenta.</p>',200,
- "const f=document.querySelector('#check'),t=document.querySelector('#token'),o=document.querySelector('#result');async function verify(){o.textContent='Verifica in corso…';try{const r=await fetch('/api/tessere/verifica',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({token:t.value.trim()})});const j=await r.json();o.textContent='Esito: '+j.status;}catch{o.textContent='Verifica temporaneamente non disponibile.';}}f.addEventListener('submit',e=>{e.preventDefault();verify()});const token=location.hash.slice(1);if(/^[a-f0-9]{64}$/.test(token)){history.replaceState(null,'',location.pathname);t.value=token;verify();}");
+ return page('Verifica tessera','<h1>Autenticità della tessera.</h1><p>Verifica la validità della tessera associativa Agorà APS. Nessun dato anagrafico viene mostrato.</p><article><form id="check" method="post" action="/api/tessere/verifica"><noscript><p>Attiva JavaScript per verificare la tessera.</p></noscript><label for="token">Codice di verifica</label><input id="token" name="token" disabled autocomplete="off" spellcheck="false" maxlength="64" required pattern="[a-f0-9]{64}"><button disabled>Verifica tessera</button></form><output id="result" aria-live="polite">Scansiona il QR della tessera o inserisci il codice.</output></article><p class="muted">L’esito attesta lo stato della tessera, non l’identità della persona che la presenta.</p>',200,
+ "const f=document.querySelector('#check'),t=document.querySelector('#token'),o=document.querySelector('#result');async function verify(){o.textContent='Verifica in corso…';try{const r=await fetch('/api/tessere/verifica',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({token:t.value.trim()})});const j=await r.json();o.textContent='Esito: '+j.status;}catch{o.textContent='Verifica temporaneamente non disponibile.';}}f.addEventListener('submit',e=>{e.preventDefault();verify()});t.disabled=false;f.querySelector('button').disabled=false;const token=location.hash.slice(1);if(/^[a-f0-9]{64}$/.test(token)){history.replaceState(null,'',location.pathname);t.value=token;verify();}");
 }
 async function auth(req,env){
  return authorized(req,{CF_ACCESS_TEAM_DOMAIN:env.CF_ACCESS_TEAM_DOMAIN,CF_ACCESS_AUD:env.AGORA_REGISTRY_ACCESS_AUD,AGORA_MEMBER_EMAILS:env.AGORA_REGISTRY_ADMIN_EMAILS});
@@ -82,6 +82,16 @@ async function mutate(req,db,email){
  const r=await db.prepare(sql).bind(...args).run();
  return r.meta?.changes?success():message('Operazione non effettuata','Verifica lo stato della posizione.',409);
 }
+export async function exportRegistry(db,email){
+ const [m,c,a,audit]=await db.batch([
+  db.prepare('SELECT * FROM registry_members'),
+  db.prepare('SELECT id,member_id,code,year,created_at,expires_on,revoked_at,revocation_ref,updated_by FROM registry_cards'),
+  db.prepare('SELECT * FROM registry_audit ORDER BY id'),
+  db.prepare('INSERT INTO registry_audit(entity,entity_id,operation,actor,at) VALUES(?,?,?,?,?)').bind('registry','membership','exported',email,new Date().toISOString())
+ ]);
+ if(audit?.success!==true||audit.meta?.changes!==1||[m,c,a].some(r=>r?.success!==true||!Array.isArray(r.results)))throw Error('Export unavailable');
+ return new Response(JSON.stringify({members:m.results,cards:c.results,audit:a.results}),{headers:{...headers,'Content-Type':'application/json','Content-Disposition':'attachment; filename="agora-registro-riservato.json"'}});
+}
 export async function handleRegistry(req,env){
  const path=new URL(req.url).pathname.replace(/\/$/,'');
  if(path==='/tessere'&&['GET','HEAD'].includes(req.method))return publicPage();
@@ -92,10 +102,7 @@ export async function handleRegistry(req,env){
  if(!ready(env))return message('Registro in attivazione','Database associativo non ancora collegato.',503);
  const db=dbOf(env);
  try{
-  if(path==='/api/tessere/admin/export'&&req.method==='GET'){
-   const [m,c,a]=await Promise.all([db.prepare('SELECT * FROM registry_members').all(),db.prepare('SELECT id,member_id,code,year,created_at,expires_on,revoked_at,revocation_ref,updated_by FROM registry_cards').all(),db.prepare('SELECT * FROM registry_audit ORDER BY id').all()]);
-   return new Response(JSON.stringify({members:m.results,cards:c.results,audit:a.results}),{headers:{...headers,'Content-Type':'application/json','Content-Disposition':'attachment; filename="agora-registro-riservato.json"'}});
-  }
+  if(path==='/api/tessere/admin/export'&&req.method==='GET')return await exportRegistry(db,state.email);
   if(path==='/segreteria/registro-soci'&&req.method==='GET')return await dashboard(db);
   if(path==='/segreteria/registro-soci'&&req.method==='POST')return await mutate(req,db,state.email);
   return message('Metodo non consentito','Operazione non disponibile.',405);
