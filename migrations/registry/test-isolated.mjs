@@ -20,10 +20,11 @@ function jwt(user){
 }
 const origFetch=globalThis.fetch;
 globalThis.fetch=async (url)=>{assert.equal(url,issuer+'/cdn-cgi/access/certs');return Response.json({keys:[pub]});};
-const env={CF_ACCESS_TEAM_DOMAIN:issuer,AGORA_REGISTRY_ACCESS_AUD:aud,AGORA_REGISTRY_ADMIN_EMAILS:email,AGORA_REGISTRY_ENABLED:'true',AGORA_REGISTRY_DB:d1};
+const secretary='office@example.invalid',presidency='presidency@example.invalid';
+const env={AGORA_QR_RATE_LIMITER:{limit:async()=>({success:true})},AGORA_REGISTRY_SECRETARY_EMAILS:secretary,AGORA_REGISTRY_PRESIDENCY_EMAILS:presidency,CF_ACCESS_TEAM_DOMAIN:issuer,AGORA_REGISTRY_ACCESS_AUD:aud,AGORA_REGISTRY_ADMIN_EMAILS:email,AGORA_REGISTRY_ENABLED:'true',AGORA_REGISTRY_DB:d1};
 const admin='/segreteria/registro-soci/',exportAt='/api/tessere/admin/export',verifyAt='/api/tessere/verifica',year=new Date().getUTCFullYear(),today=new Date().toISOString().slice(0,10);
 async function run(path,{fields,who=email,context=env}={}){
- const headers={};if(who)headers['Cf-Access-Jwt-Assertion']=jwt(who);
+ const headers={'CF-Connecting-IP':'192.0.2.1'};if(who)headers['Cf-Access-Jwt-Assertion']=jwt(who);
  if(fields)Object.assign(headers,{Origin:origin,'Content-Type':'application/x-www-form-urlencoded'});
  return handleRegistry(new Request(origin+path,{headers,...(fields?{method:'POST',body:new URLSearchParams(fields)}:{})}),context);
 }
@@ -34,14 +35,24 @@ try{
  assert.equal((await run(admin,{who:'not-authorized@example.invalid'})).status,403);
  assert.equal((await run(admin,{context:{...env,AGORA_REGISTRY_ENABLED:'false'}})).status,503);
  assert.equal((await run(admin)).status,200);check('Accesso autorizzato, negato e flag di chiusura');
+ const officeView=await (await run(admin,{who:secretary})).text();
+ assert.match(officeView,/Registra da verificare/);
+ assert.doesNotMatch(officeView,/Esporta archivio JSON|Conferma ammissione/);
+ assert.equal((await run(exportAt,{who:secretary})).status,403);
+ assert.equal((await run(exportAt,{who:presidency})).status,403);
+ assert.equal((await run(admin,{who:secretary,context:{...env,AGORA_REGISTRY_PRESIDENCY_EMAILS:secretary}})).status,503);
  const fields={action:'add',name:'Socio',surname:'Fittizio',code:'QA-001'};
- assert.equal((await run(admin,{fields})).status,303);
+ assert.equal((await run(admin,{fields,who:presidency})).status,403);
+ assert.equal((await run(admin,{fields,who:secretary})).status,303);
  assert.equal((await run(admin,{fields:{...fields,code:'qa-001'}})).status,409);
  const {id}=db.prepare('SELECT id FROM registry_members WHERE code=?').get('QA-001');
  const issue={action:'issue',id,year,cardCode:'QA-TEST-1'};
  assert.equal((await run(admin,{fields:issue})).status,409);
- assert.equal((await run(admin,{fields:{action:'admit',id,date:today,ref:'QA delibera fittizia'}})).status,303);check('Registrazione, doppione ed ammissione separati');
- const result=await run(admin,{fields:issue});assert.equal(result.status,201);
+ const admit={action:'admit',id,date:today,ref:'QA delibera fittizia'};
+ assert.equal((await run(admin,{fields:admit,who:secretary})).status,403);
+ assert.equal((await run(admin,{fields:admit,who:presidency})).status,303);check('Registrazione, doppione ed ammissione separati');
+ assert.equal((await run(admin,{fields:issue,who:secretary})).status,403);
+ const result=await run(admin,{fields:issue,who:presidency});assert.equal(result.status,201);
  const token=(await result.text()).match(/\/tessere\/#([a-f0-9]{64})/)?.[1];assert.match(token,/^[a-f0-9]{64}$/);
  const verify=async token=>{const x=await run(verifyAt,{fields:{token},who:null});assert.equal(x.status,200);assert.match(x.headers.get('cache-control'),/no-store/);return x.json()};
  const card=db.prepare('SELECT * FROM registry_cards').get();
@@ -59,7 +70,10 @@ try{
  const data=await out.json();assert.equal(data.members.length,1);assert.equal(data.cards.length,2);
  assert.equal(data.cards.some(c=>Object.hasOwn(c,'token_hash')),false);
  assert.equal(db.prepare("SELECT count(*) AS n FROM registry_audit WHERE operation='exported'").get().n,1);
- check('Export riservato e audit obbligatorio');
+ const limited=await run(exportAt,{who:secretary,context:{...env,AGORA_REGISTRY_EXPORT_EMAILS:secretary}});
+ assert.equal(limited.status,200);
+ assert.equal(db.prepare("SELECT count(*) AS n FROM registry_audit WHERE operation='exported'").get().n,2);
+ check('Export riservato, delega esplicita e audit obbligatorio');
  const snap=new DatabaseSync(tmp+'/backup.db',{readOnly:true});
  await backup(snap,tmp+'/restored.db');snap.close();
  const recovered=new DatabaseSync(tmp+'/restored.db',{readOnly:true});

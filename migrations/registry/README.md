@@ -15,3 +15,14 @@ Il codice socio è stabile; le tessere hanno codice e anno distinti. La validit�
 L'archivio iniziale non contiene nominativi reali; esportazione JSON riservata e audit automatico. Il backup D1 deve includere anche gli hash delle tessere, conservato in modo riservato. L'esportazione JSON operativa non è un backup di ripristino.
 ## Limiti della prima versione
 Importazione massiva, riconciliazione quote, editor grafico completo Imago Philosophica, registro formale da convalidare e QR precedenti non migrati: da integrare dopo configurazione. Prima di attivare su dati reali verificare ruoli, conservazione, backup e informativa privacy.
+
+### Collaudo dei permessi e della verifica pubblica
+
+- `AGORA_REGISTRY_ADMIN_EMAILS`: amministratori del registro, già autorizzati; accesso, gestione ed export.
+- `AGORA_REGISTRY_PRESIDENCY_EMAILS`: Presidenza; consultazione, ammissioni, emissioni, revoche e cessazioni.
+- `AGORA_REGISTRY_SECRETARY_EMAILS`: Segreteria; consultazione operativa e inserimento di nuove posizioni da verificare.
+- `AGORA_REGISTRY_EXPORT_EMAILS`: delega esplicita di export per la Segreteria. Da sola non autorizza l'accesso. Non assegnare lo stesso indirizzo a ruoli diversi.
+- Lasciare gli indirizzi in secret distinti per ambiente e mantenerli coerenti con l'app Cloudflare Access. Non usare dati reali o il database di produzione nelle anteprime.
+- La verifica pubblica richiede il binding Workers `AGORA_QR_RATE_LIMITER`: 20 chiamate in 60 secondi per identità di rete Cloudflare, per singola località. Non è un limite globale garantito. Se la protezione manca o non è disponibile, non interrogare il database. Il codice non registra indirizzi né token QR.
+- Il limite di questa modifica è l'area amministrativa: l'accesso personale dei soci, quote e rinnovi dedicati non vengono attivati.
+- Eseguire `node migrations/registry/test-isolated.mjs`, `npm run build` e collaudo con browser sull'ambiente isolato. Prima di abilitare la produzione verificare database D1 e binding corretti, Access e autorizzazioni specifiche; mantenere il flag disattivato se un controllo non passa.

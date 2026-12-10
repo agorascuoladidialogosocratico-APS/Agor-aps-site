@@ -32,6 +32,9 @@
       "0 4 * * *"
     ]
   },
+  "ratelimits": [
+    { "name": "AGORA_QR_RATE_LIMITER", "namespace_id": "718506326", "simple": { "limit": 20, "period": 60 } }
+  ],
   "vars": {
     "CHAT_MODE": "free-dashboard",
     "CHAT_ENABLED": "false",
