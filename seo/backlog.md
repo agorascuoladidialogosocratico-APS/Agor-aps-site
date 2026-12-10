@@ -91,3 +91,7 @@ P0: richiesta Google manuale, QA visiva e CWV. Altri sprint sospesi.
 ## Generatore socratico
 - 10/12/2026 — generatore socratico PR71 merge deeb21bb: 54 combinazioni, 18 casi, cinque fasi, copia/stampa, senza dati inviati dal modulo. CI 48523816361/48524065132 success, test simulazione DOM integrato. Main riletto, URL/sitemap persistenti. Audit pubblico nuovo URL 404, formazione vecchia versione; deploy non confermato, nessun IndexNow. QA browser reale pendente. Report seo/reports/2026-12-10-didattica-generatore-socratico.md. Nessun altro sprint, costo o social.
 P0: verifica pubblica e QA browser; IndexNow solo dopo conferma.
+
+## Generatore v2
+- 10/12/2026 — generatore v2 PR72 merge 5498b99: 24 temi, 72 casi, 288 combinazioni, 4 preset, auto-update, scheda e rubrica; CI 48525769018/48525942264 success. V1 pubblica HTTP 200 verificata, v2 ancora non rilevata (meta v1). GSC generatore L'URL è sconosciuto a Google. Nessun IndexNow; QA browser reale/stampa pendente. Report seo/reports/2026-12-10-didattica-generatore-v2.md. Nessuna spesa o altro sprint.
+P0: verifica nuova versione pubblica e browser/stampa, IndexNow dopo conferma.
