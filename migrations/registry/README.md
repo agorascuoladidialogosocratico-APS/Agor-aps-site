@@ -30,3 +30,5 @@ Importazione massiva, riconciliazione quote, editor grafico completo Imago Philo
 ### Test ripetibile nel browser
 
 Con Node 24 e Playwright/Chromium installati, eseguire `node migrations/registry/test-browser-isolated.mjs`. Il test apre un server temporaneo solo su loopback, usa il database in memoria, genera chiavi e identità fittizie e blocca le richieste esterne. Non richiede accesso a Cloudflare. Impostare `IMAGO_QA_OUTPUT` a una directory privata fuori dal repository per salvare schermate e PNG di prova. Il test include i POST del browser, la riapertura di un QR nello stesso tab, la revoca, l’export e il diniego per la Segreteria. Non equivale al collaudo di Cloudflare Access o del binding D1 in anteprima.
+
+Il collaudo salva tramite il link nativo `Salva QR PNG` e controlla il file scaricato (640 × 640). Se sono configurati i moduli facoltativi Sharp e jsQR, verifica il contenuto del QR a 640, 320 e 192 pixel.

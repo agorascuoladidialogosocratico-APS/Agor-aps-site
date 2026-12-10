@@ -89,20 +89,21 @@ try{
  await click(presidency,'Emetti tessera');await waitText(presidency,'heading','Tessera emessa.');
  const verification=new URL(await presidency.getByRole('link',{name:'Apri verifica'}).getAttribute('href'));
  assert.match(verification.hash,/^#[a-f0-9]{64}$/);
- const pngDownload=presidency.waitForEvent('download');await click(presidency,'Salva QR PNG');
- const qr=await pngDownload;
+ const saveQr=presidency.getByRole('link',{name:'Salva QR PNG'});
+ await presidency.getByText('PNG pronto per il download.',{exact:true}).waitFor();
+ const [qr]=await Promise.all([presidency.waitForEvent('download'),saveQr.click()]);
  assert.equal(qr.suggestedFilename(),'agora-qr.png');
  const png=await readFile(await qr.path());assert.equal(png.subarray(1,4).toString(),'PNG');
- assert.equal(png.readUInt32BE(16),592);assert.equal(png.readUInt32BE(20),592);
+ assert.equal(png.readUInt32BE(16),640);assert.equal(png.readUInt32BE(20),640);
  if(process.env.IMAGO_SHARP_MODULE&&process.env.IMAGO_JSQR_MODULE){
   const {default:sharp}=await import(process.env.IMAGO_SHARP_MODULE);
   const {default:decode}=await import(process.env.IMAGO_JSQR_MODULE);
-  for(const size of [592,296,180]){
+  for(const size of [640,320,192]){
    const {data,info}=await sharp(png).resize(size,size).ensureAlpha().raw().toBuffer({resolveWithObject:true});
    const decoded=decode(new Uint8ClampedArray(data),info.width,info.height);
    assert.equal(decoded?.data,verification.href, 'QR payload must match generated verification URL');
   }
-  console.log('PASS Downloaded PNG decoded at 592, 296 and 180 px');
+  console.log('PASS Downloaded PNG decoded at 640, 320 and 192 px');
  }
  if(visual){await qr.saveAs(visual+'/02-qr-sintetico.png');await presidency.screenshot({path:visual+'/02-emissione.png',fullPage:true});}
  await anonymous.goto(origin+publicPath+verification.hash);
