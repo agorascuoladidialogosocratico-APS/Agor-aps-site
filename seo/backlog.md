@@ -79,3 +79,7 @@ P0: verificare routing e deploy kit, nuovo titolo articolo e stampa/mobile. Non 
 ## Verifica sprint 02
 - 10/12/2026 — verifica sprint 02: articolo e kit HTTP 200, nuovo title e 1168 parole/20 link articolo, kit 419 parole e noindex. Audit b4863469 e 3922e358. QA Chromium locale su blob esatto: 5 viewport senza overflow, stampa 2 A4 senza tagli visibili. GSC articolo rilevato non indicizzato, kit sconosciuto (noindex intenzionale); IndexNow 1 URL submitted, 0 skipped. Richiesta Google manuale pendente. Nessun costo o altro sprint. Report seo/reports/2026-12-10-top5-sprint-02-verifica.md.
 P0: richiesta Google manuale e monitoraggio GSC, CWV e XML/RSS live non verificati. Altri sprint sospesi.
+
+## Biblioteca didattica
+- 10/12/2026 — biblioteca didattica: PR70 integrata (79c92c9), CI 48521116245/48521241412 success; quattro risorse in /formazione/#risorse-didattiche, 7/7 destinazioni presenti in sorgente, lastmod 10/12. Audit 1121f5cc e 7b1a63d6 ancora vecchia descrizione/595 parole/15 link. Deploy non confermato, nessun IndexNow; GSC formazione rilevata non indicizzata. Report seo/reports/2026-12-10-didattica-biblioteca.md. Nessun altro sprint, costo o social.
+P0: verifica pubblica e QA visuale della nuova sezione, richiesta Google manuale.
