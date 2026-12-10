@@ -83,3 +83,7 @@ P0: richiesta Google manuale e monitoraggio GSC, CWV e XML/RSS live non verifica
 ## Biblioteca didattica
 - 10/12/2026 — biblioteca didattica: PR70 integrata (79c92c9), CI 48521116245/48521241412 success; quattro risorse in /formazione/#risorse-didattiche, 7/7 destinazioni presenti in sorgente, lastmod 10/12. Audit 1121f5cc e 7b1a63d6 ancora vecchia descrizione/595 parole/15 link. Deploy non confermato, nessun IndexNow; GSC formazione rilevata non indicizzata. Report seo/reports/2026-12-10-didattica-biblioteca.md. Nessun altro sprint, costo o social.
 P0: verifica pubblica e QA visuale della nuova sezione, richiesta Google manuale.
+
+## Biblioteca didattica — verifica pubblica
+- 10/12/2026 — biblioteca didattica PR70 pubblica verificata audit bcbc7722: HTTP 200, nuova description, 858 parole/20 link; 7/7 destinazioni HTTP 200, IndexNow formazione 1 submitted. GSC formazione sconosciuta, pilota rilevato non indicizzato. PR68 titolo nuovo rilevato incidentalmente, nessun reinvio in questo ciclo. QA visiva e CWV pendenti. Nessun costo o altro sprint. Report seo/reports/2026-12-10-didattica-biblioteca-deploy.md.
+P0: richiesta Google manuale, QA visiva e CWV. Altri sprint sospesi.
