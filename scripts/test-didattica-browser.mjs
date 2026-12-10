@@ -72,7 +72,10 @@ try{
  await view(390);await navigate('/formazione/','!!document.querySelector("#risorse-didattiche")');
  // The library is older than the interactive tools; record overflow without hiding a regression.
  const widths=[];for(const width of [320,375,390,768,1280]){await view(width);widths.push(await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})'));}
- assert.equal(await ev('document.querySelectorAll("#risorse-didattiche a[href=\"/formazione/generatore-domande-socratiche/\"]").length'),1);assert.equal(await ev('document.querySelectorAll("#risorse-didattiche a[href=\"/formazione/palestra-pensiero-critico/\"]").length'),1);
+ for(const href of ['/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/']){
+  const selector='#risorse-didattiche a[href="'+href+'"]';
+  assert.equal(await ev('document.querySelectorAll('+JSON.stringify(selector)+').length'),1);
+ }
  console.log('Library viewport measurements: '+JSON.stringify(widths));
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
