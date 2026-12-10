@@ -242,5 +242,58 @@
     "paid_tracker_configured": false,
     "credits_spent": 0,
     "report": "seo/reports/2026-12-09-geo-gratuito.md"
+  },
+  "cycle_2026_12_10": {
+    "date": "2026-12-10",
+    "report": "seo/reports/2026-12-10.md",
+    "gsc_final": {
+      "current_period": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "clicks": 12,
+      "impressions": 41,
+      "ctr": 0.2926829268292683,
+      "previous_period": [
+        "2026-11-24",
+        "2026-11-30"
+      ],
+      "previous_clicks": 5,
+      "previous_impressions": 45,
+      "previous_ctr": 0.1111111111111111
+    },
+    "index": {
+      "total": 64,
+      "indexed": 30,
+      "discovered_not_indexed": 24,
+      "unknown": 10,
+      "services_indexed": 0,
+      "inspected": 64
+    },
+    "crawl": {
+      "ids": [
+        "80b60503-29d9-4d2b-b62b-944a02523ed7",
+        "bdb8bbf0-751b-4b31-a385-b96767784850"
+      ],
+      "covered": 64,
+      "http_200": 64,
+      "technically_indexable": 64,
+      "global_orphans_verified": false,
+      "public_xml_verified": false
+    },
+    "lastmod": {
+      "pr": 66,
+      "commit": "d8b84ed606c0f09536aecc1da6da20c22f352c0e",
+      "merge": "308ba5053f3b7fabf727f4ed21c0bf7dd2e6d7f9",
+      "ci": [
+        48496039297,
+        48496173853
+      ],
+      "ci_status": "success",
+      "dates_corrected": 6,
+      "main_verified": true,
+      "public_deploy_verified": false
+    },
+    "next": "Verificare sitemap pubblica e richiesta di scansione Google; migliorare grafo e lastmod con test; nessun reinvio IndexNow per URL invariati."
   }
 }
