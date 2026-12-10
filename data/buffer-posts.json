@@ -408,6 +408,31 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-08T21:49:32.958Z"
       }
+    },
+    "algoritmi-feed-e-democrazia-chi-decide-cosa-vediamo": {
+      "facebook": {
+        "id": "6b19f4e3e63d8e6a1bcfba10",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-10T00:40:12.746Z"
+      },
+      "instagram": {
+        "id": "6b19f4ed98a36609c6cf1149",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-10T00:40:23.808Z"
+      }
+    },
+    "algoritmi-feed-e-democrazia-chi-decide-cosa-vediamo-storia": {
+      "instagram": {
+        "id": "6b19f4f8d456f1c6e62fb693",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-10T00:40:35.027Z"
+      }
     }
   }
 }
