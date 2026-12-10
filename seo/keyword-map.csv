@@ -12,7 +12,7 @@ query,intent,monthly_volume,difficulty,target_url,status,current_position,last_c
 "silvia morreale","identità","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/chi-siamo/silvia-morreale/","live","",""
 "alessia infantolino","identità","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/chi-siamo/alessia-infantolino/","live","",""
 "rossano pio fragale","identità","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/chi-siamo/rossano-pio-fragale/","live","",""
-"dialogo socratico","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/dialogo-socratico/","live","61","2026-12-07"
+"dialogo socratico","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/dialogo-socratico/","live","59","2026-12-10"
 "progetti Erasmus+ Agorà","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/","live","",""
 "SODA-LABS dialogo socratico","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/soda-labs/","live","",""
 "Odisseo Philosophorum DiscoverEU","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/odisseo-philosophorum/","live","",""
@@ -67,3 +67,4 @@ query,intent,monthly_volume,difficulty,target_url,status,current_position,last_c
 "alcibiade I cura di sé","informativo","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/magazine/platone-alcibiade-cura-di-se/","live","","2026-12-06"
 "Come fare l’analisi dei bisogni per un progetto europeo?","informativo","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/servizi/progettazione-europea/","live","","2026-12-09"
 "Come valutare un laboratorio di dialogo socratico?","informativo","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/servizi/formazione-facilitazione/","live","","2026-12-09"
+"metodo socratico","informativo / partecipazione","","","https://agora-scuoladidialogosocraticoecittadinanzattiva.site/dialogo-socratico/","live","67","2026-12-10"
