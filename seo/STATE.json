@@ -363,7 +363,7 @@
       "come verificare le risposte dell'intelligenza artificiale"
     ],
     "field_cwv": null,
-    "next": "Solo didattica: QA browser reale/impaginazione stampa e richiesta Google manuale; misurare GSC in finestre mature. Deploy v2 confermato, HTML e asset HTTP 200.",
+    "next": "Solo didattica: verificare deploy PR73 e JS/CTA, QA browser palestra e generatore v2, IndexNow solo URL pubblicati, richiesta Google manuale e misurazione GSC; nessun altro sprint.",
     "sprint01": {
       "report": "seo/reports/2026-12-10-top5-sprint-01.md",
       "pr": 68,
@@ -494,6 +494,36 @@
             "http_response_ms": 11
           },
           "gsc": "unknown_not_indexed"
+        }
+      },
+      "practice": {
+        "report": "seo/reports/2026-12-10-palestra-pensiero-critico.md",
+        "pr": 73,
+        "merge": "4f6756d5d26a13fe1d39f1d19af75234bbb58179",
+        "ci": [
+          48529727243,
+          48529855747
+        ],
+        "ci_status": "success",
+        "cases": 8,
+        "exercises": 40,
+        "options": 120,
+        "public_deploy_verified": false,
+        "last_http": 404,
+        "indexnow_submitted": 0,
+        "qa_dom_simulated": true,
+        "qa_browser": null
+      },
+      "supervision": {
+        "automation": "Agorà SEO Autopilot",
+        "cadence": "daily 08:00 Europe/Rome",
+        "updated": "2026-12-10",
+        "last_checked_http": {
+          "formazione": 200,
+          "generator": 200,
+          "article": 200,
+          "kit": 200,
+          "practice": 404
         }
       }
     }
