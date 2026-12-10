@@ -27,3 +27,5 @@ Dieci episodi pilota dettagliati in seo/plato/episodes.json e seo/plato/producti
 - 2026-12-07, ciclo successivo: PL-02 pacchetto editoriale completo in bozza interna, seo/plato/drafts/PL-02/platone-lachete-coraggio.json; copertina originale SVG e cue provvisori pronti. Nessun nuovo articolo pubblicato; non forzare frequenza. Verifica data reale, QA e promozione CMS da effettuare.
 
 - 2026-12-09: PL-02 già pubblicato (PR #63), IndexNow inviato, Google sconosciuto. PR #65: scheda analisi dei bisogni e restituzione formativa online nelle due pagine servizi, nessun nuovo articolo. Registro GEO in seo/geo/; nessuna duplicazione o ulteriore pubblicazione oggi.
+
+- 2026-12-10: priorità crescita pubblico — checklist IA sviluppata come bozza interna in seo/drafts/verificare-risposte-ia-scheda-didattica.md; distinta dall'editoriale Intelligenza Artigianale e dal pilota 45 minuti. Fonti e confronto qualitativo consultati, scheda testuale pronta; CMS, SVG, build, deploy e indicizzazione da verificare. Piano seo/reports/2026-12-10-crescita-pubblico.md.
