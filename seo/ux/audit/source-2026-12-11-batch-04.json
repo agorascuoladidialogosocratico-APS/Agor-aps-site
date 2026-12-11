@@ -1,0 +1,250 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    37,
+    48
+  ],
+  "rows": [
+    {
+      "path": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
+      "sha": "ecb5353ed270857cced604cb383794d25d14529e",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/che-cosa-significa-essere-cittadini-oggi/",
+      "sha": "b1a4ff98ee016cf3e6a36f39f8937e49e4a5fd1e",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/inclusione-non-basta-invitare-bisogna-rendere-possibile/",
+      "sha": "1eb2bf3133b725e618aea9b27f38b75095c03dda",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/algoritmi-feed-e-democrazia-chi-decide-cosa-vediamo/",
+      "sha": "f78069da9f90c2949c437b1d2e4469f60d562dc8",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/intelligenza-artigianale-ai-e-liberta-di-giudizio/",
+      "sha": "9e43bf3867d1b1161c6c429c580bf50692db1b3b",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/viaggiare-non-basta-cambiare-sguardo-filosofia/",
+      "sha": "88e5a0c6a06945e8c15ba6f97c06949bb0f21df0",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/benvenuti-in-agora-magazine/",
+      "sha": "66810f8a9ed8db3d64398135d97eb1f5836cee14",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-antropologia-di-claude-levi-strauss/",
+      "sha": "08e59e6a4fbae8fc1a09a5d9ee4c5dcb43a61e47",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-la-filosofia-kantiana-cose/",
+      "sha": "3e3049ecb9653b1bc7da3b18f2d08eb6371da3d4",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-ecologia-e-responsabilita-bisogna-fermare-lemissioni-di-co2/",
+      "sha": "f6f05661a585e4db1ce10b068ce51df248903830",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-three-ways-to-read-a-philosophy-book/",
+      "sha": "fe059c5d9ae2baa67e5cc422229cfdffcaa75905",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-due-nuovi-libri-due-momenti-di-crescita-individuale-e-collettiva/",
+      "sha": "520b0ada4861378805015cf30bed4ae0802db092",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    }
+  ]
+}
