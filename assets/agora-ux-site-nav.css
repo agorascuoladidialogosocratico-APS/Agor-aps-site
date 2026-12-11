@@ -86,7 +86,7 @@ html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system :is(.info-header
 }
 html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system :is(.info-brand,.mag-brand,.mag-editor-link),
 html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a {
-  color:#302921!important;
+  color:#302921!important;transition:none!important;
 }
 html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:is(:hover,[aria-current="page"],[data-section="current"]){
   background:#fff!important;border-color:#302921;text-decoration:underline!important;
