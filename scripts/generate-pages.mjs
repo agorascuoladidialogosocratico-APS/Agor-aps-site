@@ -1,5 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {dirname} from 'node:path';
+import {renderSiteNavigation,SITE_NAV_CSS} from './ux-navigation.mjs';
 import {buildPeopleSection,buildPeopleProfilePages} from './people-pages.mjs';
 const keys=["association","method","projects","opportunities","contact","transparency","governance","home","whatsapp","identity"];
 const D=Object.fromEntries(keys.map(key=>[key,JSON.parse(readFileSync('content/'+key+'.json','utf8'))]));
@@ -91,7 +92,6 @@ const buildPages=function buildPages(D){
     {'@type':isPerson?'ProfilePage':'WebPage','@id':canonical+'#pagina',url:canonical,name:title,description:desc,inLanguage:'it-IT',...(isPerson?{mainEntity:{'@id':canonical+'#persona'}}:{}),
      isPartOf:{'@id':siteId},breadcrumb:{'@id':canonical+'#breadcrumb'},primaryImageOfPage:{'@type':'ImageObject',url:base+leadPhoto.src}}
    ]}).replace(/</g,'\\u003c');
-   const nav=internal.map(([url,label])=>`<a href="${url}"${path===url?' aria-current="page"':""}>${e(label)}</a>`).join("");
    return `<!doctype html>
 <html lang="it"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -104,11 +104,11 @@ const buildPages=function buildPages(D){
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(seoTitle)}"><meta name="twitter:description" content="${e(desc)}"><meta name="twitter:image" content="${base}${leadPhoto.src}">
 <link rel="icon" type="image/png" href="/assets/agora_icon.png">
 <link rel="alternate" type="application/rss+xml" title="Agorà Magazine" href="/magazine/rss.xml">
-<link rel="stylesheet" href="/assets/sections.css?v=20261111"><link rel="stylesheet" href="/assets/people.css?v=20261122"><link rel="stylesheet" href="/assets/accessibility.css?v=20261111"><link rel="stylesheet" href="/assets/experience.css?v=20261111"><link rel="stylesheet" href="/assets/visual-story.css?v=20261111"><link rel="stylesheet" href="/assets/site-polish.css?v=20261112"><link rel="stylesheet" href="/assets/whatsapp-chat.css?v=20261112"><link rel="stylesheet" href="/assets/cinematic-system.css?v=20261113">
+<link rel="stylesheet" href="/assets/sections.css?v=20261111"><link rel="stylesheet" href="/assets/people.css?v=20261122"><link rel="stylesheet" href="/assets/accessibility.css?v=20261111"><link rel="stylesheet" href="/assets/experience.css?v=20261111"><link rel="stylesheet" href="/assets/visual-story.css?v=20261111"><link rel="stylesheet" href="/assets/site-polish.css?v=20261112"><link rel="stylesheet" href="/assets/whatsapp-chat.css?v=20261112"><link rel="stylesheet" href="/assets/cinematic-system.css?v=20261113"><link rel="stylesheet" href="${SITE_NAV_CSS}">
 <script type="application/ld+json">${schema}</script><script defer src="/assets/a11y.js?v=20261111"></script><script defer src="/assets/experience.js?v=20261111"></script><script defer src="/assets/contact-form.js?v=20261111"></script><script defer src="/assets/whatsapp-chat.js?v=20261112"></script><script defer src="/assets/cinematic-system.js?v=20261113"></script>
 </head><body class="info-page cinema-system">
 <a class="skip-link" href="#contenuto">Salta al contenuto</a>
-<header class="info-header"><div class="info-header-inner"><a class="info-brand" href="/" aria-label="Agorà APS, torna all'inizio"><img alt="" src="/assets/agora_icon.png" width="48" height="48"><span>Agorà APS<small>Scuola di Dialogo Socratico</small></span></a><nav class="info-nav" aria-label="Navigazione principale">${nav}</nav></div></header>
+<header class="info-header"><div class="info-header-inner"><a class="info-brand" href="/" aria-label="Agorà APS, torna all'inizio"><img alt="" src="/assets/agora_icon.png" width="48" height="48"><span>Agorà APS<small>Scuola di Dialogo Socratico</small></span></a>${renderSiteNavigation(path,"info")}</div></header>
 <main class="info-main" id="contenuto"><nav class="info-breadcrumbs" aria-label="Percorso di navigazione"><a href="/">Home</a> / <span aria-current="page">${e(eyebrow)}</span></nav>
 <header class="info-hero visual-cover theme-${theme}"><div class="visual-cover-copy"><p class="eyebrow">${e(eyebrow)}</p><span class="visual-cover-number" aria-hidden="true">AG / 2026</span><h1>${e(title)}</h1><p class="lead">${e(desc)}</p><a class="visual-cover-explore" href="#approfondisci">Scopri di più <span aria-hidden="true">↘</span></a></div>${heroVisual}${sceneVisual}<span class="visual-cover-decor" aria-hidden="true">✳</span></header><div id="approfondisci" class="visual-story-body">${stagedBody}</div>${interlude}${visualGallery}</main>
 <footer class="info-footer"><div class="info-footer-inner"><span>© 2026 Agorà APS</span><nav class="info-footer-links" aria-label="Informazioni e documenti"><a href="/magazine/">Magazine</a><a href="/sostienici/">Sostienici</a><a href="/trasparenza/">Trasparenza</a><a href="/privacy/">Privacy</a><a href="/accessibilita/">Accessibilità</a><a href="${runts}" rel="noopener noreferrer" target="_blank">RUNTS</a></nav><div class="accessibility-tools" aria-label="Preferenze di lettura"><button type="button" data-a11y="text" aria-pressed="false">A+ Testo</button><button type="button" data-a11y="contrast" aria-pressed="false">Contrasto</button></div></div></footer></body></html>\n`;
