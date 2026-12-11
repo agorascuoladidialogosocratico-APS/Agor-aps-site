@@ -63,7 +63,7 @@
 }
 @media(min-width:1200px){
   :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] {
-    flex:1 1 100%;order:3;justify-content:center;
+    flex:1 1 680px;width:auto;border-top:0;justify-content:flex-start;
   }
 }
 @media(max-width:1199px){
