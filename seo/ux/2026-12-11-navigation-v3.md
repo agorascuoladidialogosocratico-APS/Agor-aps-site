@@ -1,0 +1,8 @@
+# UX3 — completezza della navigazione pubblica
+11/12/2026. Segue UX2 PR82, push 48818431262 success e CSS pubblico HTTP 200 (audit 3961e049-feba-404d-a851-c12355ecba51). HTML e browser live UX2 non verificati.
+## Intervento
+Sette pagine autonome: AGORÀ LIBERA, AGOGHÉ MEGARA, /servizi/ e quattro verticali dei servizi. Menu condiviso già esistente (11 destinazioni), logo e navigazioni locali preservati; diff byte per byte fuori header/link CSS invariato. Totale 65 pagine interne con contratto condiviso. Home: conservati libro, scene, menu rapido, dock, controlli, CSS bundle; aggiunti all'indice link pubblici mancanti e servizi/AGORÀ LIBERA. Otto porte nella griglia percorsi (quattro originali più biblioteca didattica, orientamento, Magazine, servizi). Non aggiunto profilo individuale in home. Nessuna nuova libreria, script, dipendenza, CSS pubblico o dati.
+## Gate
+Contratto statico su 11 autonome, 54 generate e home (66 sitemap, eventuali future generate ammesse); 11 pagine autonome x 5 viewport, 5 campioni cinematici x 5, home x 5 in reduced-motion. Verifica target, Tab, stampa, contrasto, indice apertura/chiusura e navigazione reale dalla home ai servizi. Test generatore/palestra e tutti i controlli preesistenti. Non dichiarare pass fino a CI; nessun invio form reale. Nessuna modifica registry, autenticazione, Buffer o SEO sostanziale. Nessun costo.
+## Prossimo
+Solo dopo verifica CI e deploy, consolidare componenti (CTA, schede, moduli) e ricerca globale. Il contratto 66 URL non equivale a redesign visivo completo o conformità WCAG; collaudo reale su tutti gli URL, Safari e test utenti ancora necessari.
