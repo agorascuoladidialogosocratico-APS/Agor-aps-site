@@ -6,6 +6,24 @@ import {createServer} from 'node:http';
 import {readFile,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
+
+const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
+const uxLinks=['/','/formazione/','/dialogo-socratico/','/progetti/','/magazine/','/tirocini/','/partecipa/','/contatti/'];
+const uxCss='/assets/agora-ux-navigation.css';
+// Test the common markup even on local runs without Chrome.
+for(const route of uxRoutes){
+ const html=await readFile(route.slice(1)+'index.html','utf8');
+ const nav=html.match(/<nav class="agora-ux-nav" aria-label="Navigazione principale">([\s\S]*?)<\/nav>/);
+ assert.ok(nav,'Common navigation missing: '+route);
+ assert.deepEqual([...nav[1].matchAll(/href="([^"]+)"/g)].map(m=>m[1]),uxLinks,route+' navigation contract');
+ assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,route==='/formazione/'?1:0);
+ assert.ok(html.includes('href="'+uxCss+'?v=1"'),route+' navigation stylesheet');
+ assert.ok(html.includes('href="#contenuto"'),route+' skip link');
+}
+for(const route of uxLinks)await readFile(route.slice(1)+'index.html');
+await readFile(uxCss.slice(1));
+console.log('UX navigation: 4 pages, 8 ordered real routes, static markup and stylesheet passed.');
+
 if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
  console.log('Browser QA: opt-in locally via AGORA_BROWSER_QA=1; mandatory in GitHub Actions.');
  process.exit(0);
@@ -13,8 +31,8 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set(['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2'};
+const routes=new Set([...uxRoutes,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
  if(!routes.has(path)){res.writeHead(404).end();return;}
@@ -44,6 +62,33 @@ try{
  const choose=(id,value)=>ev('(()=>{let e=document.getElementById('+JSON.stringify(id)+');e.value='+JSON.stringify(value)+';e.dispatchEvent(new Event("change",{bubbles:true}));return true;})()');
  const view=width=>cdp('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
  const checkLayout=async(label)=>{for(const width of [320,375,390,768,1280]){await view(width);const layout=await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})');assert.ok(layout.scroll<=layout.width+1,label+' overflow at '+width+': '+JSON.stringify(layout));}console.log(label+': no horizontal overflow at 320/375/390/768/1280 px');};
+
+ // Shared navigation uses native anchors (no JS dependence). Test the actual
+ // stylesheet, target sizes, layout and focus across four separate templates.
+ for(const route of uxRoutes){
+  await view(390);
+  await navigate(route,'!!document.querySelector(".agora-ux-nav")');
+  assert.equal(await ev('Array.from(document.styleSheets).some(s=>s.href&&new URL(s.href).pathname==="/assets/agora-ux-navigation.css"&&s.cssRules.length>0)'),true,route+' CSS loaded');
+  for(const width of [320,375,390,768,1280]){
+   await view(width);
+   const layout=await ev('(()=>{const links=Array.from(document.querySelectorAll(".agora-ux-nav a"));return {width:innerWidth,scroll:document.documentElement.scrollWidth,targets:links.map(a=>{const r=a.getBoundingClientRect();return {w:r.width,h:r.height,l:r.left,r:r.right}})}})()');
+   assert.equal(layout.targets.length,8);
+   assert.ok(layout.scroll<=layout.width+1,route+' overflow at '+width+': '+JSON.stringify(layout));
+   assert.ok(layout.targets.every(t=>t.w>=43.5&&t.h>=43.5&&t.l>=-1&&t.r<=layout.width+1),route+' touch targets at '+width+': '+JSON.stringify(layout));
+  }
+  await view(390);
+  await ev('document.querySelector(".agora-ux-nav a").focus();true');
+  await cdp('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
+  await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
+  assert.equal(await ev('document.activeElement.getAttribute("href")'),'/formazione/',route+' keyboard order');
+  assert.equal(await ev('document.activeElement.matches(":focus-visible")&&getComputedStyle(document.activeElement).outlineStyle==="solid"'),true,route+' focus indicator');
+  await cdp('Emulation.setEmulatedMedia',{media:'print'});
+  assert.equal(await ev('getComputedStyle(document.querySelector(".agora-ux-nav")).display'),'none',route+' no navigation in print');
+  await cdp('Emulation.setEmulatedMedia',{media:'screen'});
+ }
+ await ev('document.querySelector(".agora-ux-nav a[href=\'/formazione/\']").click();true');
+ await waitFor(async()=>await ev('location.pathname==="/formazione/"&&document.readyState==="complete"'),'book to formation link');
+ console.log('UX navigation: 4 templates × 5 viewports, real CSS, 44px targets, keyboard focus, print and return to formation passed.');
  await view(390);
  await navigate('/formazione/generatore-domande-socratiche/','!document.getElementById("theme").disabled');
  await checkLayout('Generator');
