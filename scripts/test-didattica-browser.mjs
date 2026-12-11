@@ -9,26 +9,34 @@ import {join,resolve,extname} from 'node:path';
 import {UX_LINKS,UX_CSS,SITE_NAV_CSS,renderUxNavigation,renderSiteNavigation} from './ux-navigation.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
+const standaloneRoutes=['/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/'];
 const uxLinks=UX_LINKS.map(([href])=>href);
+const homeTargets=['/chi-siamo/','/progetti/','/tirocini/','/contatti/#scrivici','/formazione/#risorse-didattiche','/progetti/agora-libera/','/magazine/','/servizi/'];
 const uxCss=UX_CSS.split('?')[0];
 const siteNavCss=SITE_NAV_CSS.split('?')[0];
 const siteSample=['/chi-siamo/','/contatti/','/magazine/','/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/','/sostienici/'];
 // Test the common markup even on local runs without Chrome.
-for(const route of uxRoutes){
+for(const route of [...uxRoutes,...standaloneRoutes]){
  const html=await readFile(route.slice(1)+'index.html','utf8');
  const nav=html.match(/<nav class="agora-ux-nav" aria-label="Navigazione principale">([\s\S]*?)<\/nav>/);
  assert.ok(nav,'Common navigation missing: '+route);
  assert.equal(nav[0],renderUxNavigation(route),route+' shared renderer contract');
  assert.deepEqual([...nav[1].matchAll(/href="([^"]+)"/g)].map(m=>m[1]),uxLinks,route+' navigation contract');
- assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,route==='/formazione/'?1:0);
+ assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,uxLinks.includes(route)?1:0);
  assert.ok(html.includes('href="'+UX_CSS+'"'),route+' navigation stylesheet');
- const skip=html.match(/<a class="skip" href="#([a-zA-Z0-9_-]+)">/);
+ const skip=html.match(/<a[^>]*class="(?:skip|lib-skip|skip-link)"[^>]*href="#([a-zA-Z0-9_-]+)"[^>]*>/);
  assert.ok(skip,route+' skip link');
  assert.ok(new RegExp('<main\\b[^>]*\\bid="'+skip[1]+'"').test(html),route+' skip target must be main');
 }
 for(const route of uxLinks)await readFile(route.slice(1)+'index.html');
 await readFile(uxCss.slice(1));
-console.log('UX navigation: 4 formation pages, '+uxLinks.length+' ordered real routes, static markup and stylesheet passed.');
+const home=await readFile('index.html','utf8');
+const bookIndex=home.match(/<nav aria-label="Indice del libro" class="book-index" id="book-index">[\s\S]*?<\/nav>/)?.[0];
+assert.ok(bookIndex,'Book index preserved');
+for(const href of [...uxLinks.filter(h=>h!=='/'),'/servizi/','/progetti/agora-libera/'])assert.ok(bookIndex.includes('href="'+href+'"'),'Missing home index destination '+href);
+const homeCards=[...home.matchAll(/<a class="pathway-card" href="([^"]+)"/g)].map(m=>m[1]);
+assert.deepEqual(homeCards,homeTargets,'Eight homepage pathways');
+console.log('UX navigation: 11 standalone pages, '+uxLinks.length+' ordered real routes, and eight homepage pathways passed.');
 const sitemap=await readFile('sitemap.xml','utf8');
 const sitemapRoutes=[...sitemap.matchAll(/<loc>https:\/\/agora-scuoladidialogosocraticoecittadinanzattiva\.site([^<]+)<\/loc>/g)].map(m=>m[1]);
 const families={info:0,mag:0};
@@ -41,6 +49,7 @@ for(const route of sitemapRoutes){
  assert.ok(html.includes('href="'+SITE_NAV_CSS+'"'),route+' stylesheet');
 }
 assert.ok(families.info>=19&&families.mag>=35,'Generated pages must not disappear');
+assert.equal(sitemapRoutes.length,1+uxRoutes.length+standaloneRoutes.length+families.info+families.mag,'All sitemap pages covered by UX contract');
 await readFile(siteNavCss.slice(1));
 console.log('UX generated navigation contract: '+JSON.stringify(families)+'; '+uxLinks.length+' destinations on every generated page.');
 
@@ -51,7 +60,7 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set([...uxRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const routes=new Set(['/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
@@ -107,8 +116,8 @@ try{
   await cdp('Emulation.setEmulatedMedia',{media:'screen'});
  }
  await ev('document.querySelector(".agora-ux-nav a[href=\'/formazione/\']").click();true');
- await waitFor(async()=>await ev('location.pathname==="/formazione/"&&document.readyState==="complete"'),'book to formation link');
- console.log('UX navigation: 4 templates × 5 viewports, real CSS, 44px targets, keyboard focus, print and return to formation passed.');
+ await waitFor(async()=>await ev('location.pathname==="/formazione/"&&document.readyState==="complete"'),'standalone to formation link');
+ console.log('UX navigation: 11 standalone pages × 5 viewports, real CSS, 44px targets, keyboard focus, print and return to formation passed.');
 
  // Test the generated cinematic headers on representative institution,
  // magazine landing, article and support templates. Only public assets served.
@@ -141,6 +150,28 @@ try{
   await cdp('Emulation.setEmulatedMedia',{media:'screen'});
  }
  console.log('UX cinematic navigation: 5 templates × 5 viewports, target sizes, Tab, contrast mode and print passed.');
+ // Homepage: test the actual cards and book index in reduced-motion mode.
+ await cdp('Emulation.setEmulatedMedia',{media:'screen',features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+ await view(390);
+ await navigate('/','!!document.querySelector(".pathways-grid")');
+ for(const width of [320,375,390,768,1280]){
+  await view(width);
+  const layout=await ev('(()=>{const cards=Array.from(document.querySelectorAll(".pathway-card"));return {width:innerWidth,scroll:document.documentElement.scrollWidth,targets:cards.map(a=>{const r=a.getBoundingClientRect();return {w:r.width,h:r.height,l:r.left,r:r.right}})}})()');
+  assert.equal(layout.targets.length,8);
+  assert.ok(layout.targets.every(t=>t.w>=44&&t.h>=44&&t.l>=-1&&t.r<=layout.width+1),'Homepage card layout '+width+': '+JSON.stringify(layout));
+  console.log('Home UX '+width+'px page scrollWidth='+layout.scroll);
+ }
+ await view(390);
+ await ev('document.querySelector(".index-toggle").click();true');
+ assert.equal(await ev('document.querySelector(".index-toggle").getAttribute("aria-expanded")'),'true','Book index opens');
+ assert.equal(await ev('getComputedStyle(document.querySelector(".book-index")).display!=="none"'),true,'Book index visible');
+ assert.equal(await ev('document.querySelector(".book-index a[href=\'/servizi/\']").hidden'),false,'Services link available in book index');
+ await ev('document.querySelector(".index-toggle").click();true');
+ assert.equal(await ev('document.querySelector(".index-toggle").getAttribute("aria-expanded")'),'false','Book index closes');
+ await ev('document.querySelector(".pathway-card[href=\'/servizi/\']").click();true');
+ await waitFor(async()=>await ev('location.pathname==="/servizi/"&&document.readyState==="complete"'),'Home to services');
+ await cdp('Emulation.setEmulatedMedia',{media:'screen',features:[]});
+ console.log('UX homepage: 8 cards × 5 viewports, book index open/close, direct service link passed.');
  await view(390);
  await navigate('/formazione/generatore-domande-socratiche/','!document.getElementById("theme").disabled');
  await checkLayout('Generator');
