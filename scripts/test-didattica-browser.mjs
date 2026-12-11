@@ -24,7 +24,8 @@ for(const route of [...uxRoutes,...standaloneRoutes]){
  assert.deepEqual([...nav[1].matchAll(/href="([^"]+)"/g)].map(m=>m[1]),uxLinks,route+' navigation contract');
  assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,uxLinks.includes(route)?1:0);
  assert.ok(html.includes('href="'+UX_CSS+'"'),route+' navigation stylesheet');
- const skip=html.match(/<a[^>]*class="(?:skip|lib-skip|skip-link)"[^>]*href="#([a-zA-Z0-9_-]+)"[^>]*>/);
+ const skipTag=[...html.matchAll(/<a\b[^>]*>/g)].map(m=>m[0]).find(tag=>/class="[^"]*\b(?:skip|lib-skip|skip-link)\b[^"]*"/.test(tag));
+ const skip=skipTag?.match(/href="#([a-zA-Z0-9_-]+)"/);
  assert.ok(skip,route+' skip link');
  assert.ok(new RegExp('<main\\b[^>]*\\bid="'+skip[1]+'"').test(html),route+' skip target must be main');
 }
