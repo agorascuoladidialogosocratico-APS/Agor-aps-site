@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 64,
@@ -644,5 +644,43 @@
         "public_browser_verified": false
       }
     }
+  },
+  "cycle_2026_12_11": {
+    "report": "seo/reports/2026-12-11-didattica-supervisione.md",
+    "gsc_final": {
+      "current_period": [
+        "2026-12-02",
+        "2026-12-08"
+      ],
+      "clicks": 9,
+      "impressions": 35,
+      "ctr": 0.2571428571428571,
+      "previous_period": [
+        "2026-11-25",
+        "2026-12-01"
+      ],
+      "previous_clicks": 8,
+      "previous_impressions": 47,
+      "previous_ctr": 0.1702127659574468
+    },
+    "index": {
+      "total": 66,
+      "indexed": 31,
+      "discovered_not_indexed": 22,
+      "unknown": 13,
+      "services_indexed": 1,
+      "inspected": 66,
+      "formazione": "conflicting_nonindexed"
+    },
+    "didactic_live": {
+      "http200": 5,
+      "js_http200": 2,
+      "lh_results": 0,
+      "lh_error": "insufficient credits",
+      "audit": "abdb3dfa-f419-44b1-94c7-92c6e7aaaa76"
+    },
+    "branch": "seo/didattica-supervisione-2026-12-11",
+    "change_status": "prepared_not_merged_ci_pending",
+    "next": "Verify CI, preserve unrelated registry and social changes, manual GSC crawl request, verify title live before IndexNow."
   }
 }
