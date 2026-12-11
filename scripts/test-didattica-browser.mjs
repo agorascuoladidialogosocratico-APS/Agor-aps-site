@@ -20,7 +20,9 @@ for(const route of uxRoutes){
  assert.deepEqual([...nav[1].matchAll(/href="([^"]+)"/g)].map(m=>m[1]),uxLinks,route+' navigation contract');
  assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,route==='/formazione/'?1:0);
  assert.ok(html.includes('href="'+UX_CSS+'"'),route+' navigation stylesheet');
- assert.ok(html.includes('href="#contenuto"'),route+' skip link');
+ const skip=html.match(/<a class="skip" href="#([a-zA-Z0-9_-]+)">/);
+ assert.ok(skip,route+' skip link');
+ assert.ok(new RegExp('<main\\b[^>]*\\bid="'+skip[1]+'"').test(html),route+' skip target must be main');
 }
 for(const route of uxLinks)await readFile(route.slice(1)+'index.html');
 await readFile(uxCss.slice(1));
