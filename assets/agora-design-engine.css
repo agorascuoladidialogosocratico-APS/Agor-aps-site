@@ -1,0 +1,85 @@
+/* Agorà Design Engine 1.0 — opt-in, public content only.
+ * Shared semantic tokens; retain page layout, narrative, native states and print.
+ * Existing fonts and images remain in their originating templates.
+ */
+:root {
+ --ade-ink:#302b25;
+ --ade-paper:#fffaf5;
+ --ade-olive:#526247;
+ --ade-terracotta:#874017;
+ --ade-sage:#d7e2da;
+ --ade-gold:#f0c88c;
+ --ade-line:#d6c6ae;
+ --ade-control-line:#78674f;
+ --ade-radius:8px;
+ --ade-control-radius:6px;
+ --ade-target:44px;
+ --ade-space:8px;
+ --ade-focus:3px;
+}
+@media screen {
+ /* One tactile grammar, with existing variant colours preserved where needed. */
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button.contact-submit,button.btn,button.primary,#search-controls button) {
+  box-sizing:border-box;min-height:var(--ade-target);max-width:100%;
+  border-radius:var(--ade-control-radius);
+  display:inline-flex;align-items:center;justify-content:center;
+  text-align:center;white-space:normal;overflow-wrap:anywhere;line-height:1.4;
+ }
+ body main :is(a.info-btn,a.button:not(.secondary),a.btn:not(.outline),a.cta:not(.secondary),button.contact-submit,button.btn,button.primary,#search-controls button) {
+  background:var(--ade-olive);color:white!important;border-color:var(--ade-olive);
+ }
+ body main :is(a.button.secondary,a.btn.outline,a.cta.secondary) {
+  background:var(--ade-paper);color:var(--ade-ink)!important;border-color:var(--ade-control-line);
+ }
+ body main :is(a.lib-cta,a.mag-action,a.discover-library) {
+  background:var(--ade-gold);color:var(--ade-ink)!important;border-color:var(--ade-olive);
+ }
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button.contact-submit,button.btn,button.primary,#search-controls button):hover:not(:disabled) {
+  text-decoration:underline!important;text-underline-offset:3px;
+ }
+ body main :is(.info-card,.mag-card,.discover-card,.search-card,.track,.lib-card,.pillar,.partner,.card,.panel,.socicard,.contact-form,#search-controls) {
+  border-radius:var(--ade-radius);min-width:0;overflow-wrap:anywhere;
+ }
+ body main :is(.info-card,.mag-card,.discover-card,.search-card,.track,.lib-card,.card):focus-within {
+  outline:2px solid var(--ade-control-line);outline-offset:2px;
+ }
+ /* Only named public fields: never style honeypots, hidden fields or checkboxes. */
+ body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case) {
+  box-sizing:border-box;min-height:var(--ade-target);max-width:100%;min-width:0;
+  border:1px solid var(--ade-control-line);border-radius:var(--ade-control-radius);
+  background:var(--ade-paper);color:var(--ade-ink);
+ }
+ body main :is(#contact-name,#contact-email,#contact-message,#join_name,#join_email,#join_message,#query)::placeholder {color:#625747;opacity:1}
+ body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case)[aria-invalid="true"] {border:2px solid #a13224}
+ body main :is(#contact-message,#join_message){resize:vertical}
+ body main :is(.contact-consent,.privacyline) :is(input[type="checkbox"]){accent-color:var(--ade-olive)}
+ body main :is(.mag-filters button,.support-bank button,.presets button,.answers button,.actions button){
+  min-height:var(--ade-target);max-width:100%;border-radius:var(--ade-control-radius);
+ }
+ body main :is(button,input,select,textarea):disabled {cursor:not-allowed}
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button,input:not([type="hidden"]),select,textarea):focus-visible {
+  outline:var(--ade-focus) solid var(--ade-terracotta)!important;outline-offset:3px!important;
+  box-shadow:0 0 0 2px var(--ade-paper)!important;
+ }
+ html.a11y-high-contrast body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button.contact-submit,button.btn,button.primary,#search-controls button) {
+  background:#302921!important;color:#fff!important;border-color:#302921!important;text-decoration:underline!important;transition:none!important;
+ }
+ html.a11y-high-contrast body main :is(a.button.secondary,a.btn.outline,a.cta.secondary){
+  background:#fff!important;color:#302921!important;border-color:#302921!important;
+ }
+ html.a11y-high-contrast body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case){
+  background:#fff!important;color:#302921!important;border-color:#302921!important;transition:none!important;
+ }
+ html.a11y-high-contrast body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button,input,select,textarea):focus-visible{
+  outline-color:#302921!important;box-shadow:0 0 0 2px #fff!important;
+ }
+}
+@media screen and (prefers-reduced-motion:reduce) {
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button,input,select,textarea,.info-card,.mag-card,.mag-card img,.discover-card,.search-card) {
+  transition:none!important;animation:none!important;
+ }
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button,.info-card,.mag-card,.mag-card img):hover{transform:none!important}
+}
+@media screen and (forced-colors:active) {
+ body main :is(a.info-btn,a.button,a.btn,a.cta,a.lib-cta,a.mag-action,a.discover-library,button,input,select,textarea):focus-visible{outline-color:Highlight!important;box-shadow:none!important}
+}
