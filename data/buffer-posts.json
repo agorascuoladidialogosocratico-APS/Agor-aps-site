@@ -433,6 +433,31 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-10T00:40:35.027Z"
       }
+    },
+    "inclusione-non-basta-invitare-bisogna-rendere-possibile": {
+      "facebook": {
+        "id": "6b1b68c0a8083ebd21651ca9",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-11T03:06:45.517Z"
+      },
+      "instagram": {
+        "id": "6b1b68c68c76380bdda84dd0",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-11T03:06:56.698Z"
+      }
+    },
+    "inclusione-non-basta-invitare-bisogna-rendere-possibile-storia": {
+      "instagram": {
+        "id": "6b1b68d18c76380bdda84e96",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-11T03:07:06.075Z"
+      }
     }
   }
 }
