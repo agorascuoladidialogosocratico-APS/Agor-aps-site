@@ -1,0 +1,262 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    13,
+    24
+  ],
+  "rows": [
+    {
+      "path": "/chi-siamo/",
+      "sha": "994cc91671a3295e0648135a0ffb5763243d4435",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/gioele-pio-fragale/",
+      "sha": "5d64e8b291690974d7d692c68b5bd37b3364322f",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/mario-guarnera/",
+      "sha": "1c01138622bd1ac73ee54906468c19a8dd267588",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/benedetta-spampinato/",
+      "sha": "8765653293692f6b1e7949326107b9193002f432",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/paolo-putrino/",
+      "sha": "3d5af81b8ef1772a317d071bdc9666b4d93dd6a5",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/silvia-morreale/",
+      "sha": "221c6e1392f173893497d72493ff1ced5278cbc2",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/alessia-infantolino/",
+      "sha": "5e7a7cba5cb657a23e5ec399b1cf61936d64c296",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/chi-siamo/rossano-pio-fragale/",
+      "sha": "d56b3d6b7a7424d49e6770737c2169c6c760384a",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/dialogo-socratico/",
+      "sha": "799fa7e45d77fbc08aafdc56ab22d51069438951",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/progetti/",
+      "sha": "70299f9b62a106124bbc9d30277eb17cfcf7a6fb",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/progetti/soda-labs/",
+      "sha": "785e36c25aacc599d73c446f1cb7030283c89049",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/progetti/odisseo-philosophorum/",
+      "sha": "4be9e6daf58d7bf731e4497c58718a61d3d66ec7",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    }
+  ]
+}
