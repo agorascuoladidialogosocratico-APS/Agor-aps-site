@@ -51,6 +51,12 @@
  }
  body main :is(#contact-name,#contact-email,#contact-message,#join_name,#join_email,#join_message,#query)::placeholder {color:#625747;opacity:1}
  body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case)[aria-invalid="true"] {border:2px solid #a13224}
+ /* Text fields always show focus, including touch and programmatic focus. */
+ body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case):focus {
+  outline:var(--ade-focus) solid var(--ade-terracotta)!important;outline-offset:3px!important;
+  box-shadow:0 0 0 2px var(--ade-paper)!important;
+ }
+ body main :is(#contact-name,#contact-email,#contact-topic,#contact-message,#join_name,#join_email,#join_message,#query,#category,#theme,#level,#duration,#case)[aria-invalid="true"] {transition:none!important}
  body main :is(#contact-message,#join_message){resize:vertical}
  body main :is(.contact-consent,.privacyline) :is(input[type="checkbox"]){accent-color:var(--ade-olive)}
  body main :is(.mag-filters button,.support-bank button,.presets button,.answers button,.actions button){
