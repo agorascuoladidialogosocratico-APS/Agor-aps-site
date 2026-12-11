@@ -7,6 +7,7 @@ import {readFile,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
 import {UX_LINKS,UX_CSS,SITE_NAV_CSS,renderUxNavigation,renderSiteNavigation} from './ux-navigation.mjs';
+import {categoryOf,record,renderCatalogue,SEARCH_PATH} from './generate-search.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
 const standaloneRoutes=['/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/'];
@@ -53,6 +54,24 @@ assert.ok(families.info>=19&&families.mag>=35,'Generated pages must not disappea
 assert.equal(sitemapRoutes.length,1+uxRoutes.length+standaloneRoutes.length+families.info+families.mag,'All sitemap pages covered by UX contract');
 await readFile(siteNavCss.slice(1));
 console.log('UX generated navigation contract: '+JSON.stringify(families)+'; '+uxLinks.length+' destinations on every generated page.');
+const catalogue=await readFile('magazine/ricerca/index.html','utf8');
+const records=[];
+for(const route of sitemapRoutes.filter(categoryOf)){
+ const r=record(route,await readFile(route.slice(1)+'index.html','utf8'));
+ if(r)records.push(r);
+}
+assert.ok(records.length>=58,'Public catalogue should include at least the existing resources');
+assert.equal(new Set(records.map(r=>r.route)).size,records.length,'No duplicate results');
+assert.equal(catalogue,renderCatalogue(records,await readFile('scripts/search-template.html','utf8')),'Catalogue stale or incomplete');
+assert.ok(catalogue.includes('name="robots" content="noindex,follow"'));
+assert.ok(!sitemapRoutes.includes(SEARCH_PATH),'Internal search must stay outside sitemap');
+for(const route of ['/soci/','/soci/il-libro-presente/','/chi-siamo/persona/','/tessere/','/segreteria/registro-soci/','/area-docenti/','/guida-candidature/','/editor/','/assets/test.pdf','/api/','/seo/','//evil.test/','/magazine/ricerca/'])assert.equal(categoryOf(route),null,'Private or excluded route '+route);
+assert.equal(record('/magazine/prova/','<head><meta content="noindex,follow" name="robots"></head>'),null);
+assert.equal(record('/magazine/prova/','<head><meta name="googlebot" content="none"></head>'),null);
+assert.ok(renderCatalogue([{route:'/magazine/prova/',category:'magazine',title:'<script>alert(1)</script>',description:'& test'}],'<!-- SEARCH_COUNT --><!-- SEARCH_RESULTS -->').includes('&lt;script&gt;'));
+for(const path of ['index.html','formazione/index.html','servizi/index.html','magazine/index.html'])assert.ok((await readFile(path,'utf8')).includes('href="'+SEARCH_PATH+'"'),'Search entry point '+path);
+console.log('Agorà Search: '+records.length+' unique public resources, exact catalogue, noindex, private route exclusions and escaping passed.');
+
 
 if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
  console.log('Browser QA: opt-in locally via AGORA_BROWSER_QA=1; mandatory in GitHub Actions.');
@@ -61,7 +80,7 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set(['/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const routes=new Set([SEARCH_PATH,'/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
@@ -206,6 +225,27 @@ try{
   assert.equal(await ev('document.querySelectorAll('+JSON.stringify(selector)+').length'),1);
  }
  console.log('Library viewport measurements: '+JSON.stringify(widths));
+
+ await view(390);await navigate(SEARCH_PATH,'!document.getElementById("search-controls").hidden');
+ await checkLayout('Public search catalogue');
+ assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),records.length);
+ await choose('category','servizi');
+ const services=records.filter(r=>r.category==='servizi').length;
+ assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),services);
+ await ev('document.getElementById("query").value="CONSULÉNZA FILOSOFICA";document.getElementById("query").dispatchEvent(new Event("input",{bubbles:true}));true');
+ assert.equal(await ev('document.querySelector(".search-card:not([hidden]) h2 a").getAttribute("href")'),'/servizi/consulenza-filosofica/');
+ await ev('document.getElementById("query").value="zzzznessunrisultato";document.getElementById("query").dispatchEvent(new Event("input",{bubbles:true}));true');
+ assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),0);
+ assert.equal(await ev('document.getElementById("empty").hidden'),false);
+ await click('reset');
+ assert.equal(await ev('document.activeElement.id'),'query');
+ assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),records.length);
+ await cdp('Emulation.setScriptExecutionDisabled',{value:true});
+ await navigate(SEARCH_PATH,'!!document.getElementById("results")');
+ assert.equal(await ev('document.getElementById("search-controls").hidden'),true,'No JS: controls hidden');
+ assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),records.length,'No JS: catalogue remains visible');
+ await cdp('Emulation.setScriptExecutionDisabled',{value:false});
+ console.log('Search browser QA: responsive, category, accents, multi-word title rank, empty, reset, focus and no-JS catalogue passed.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
