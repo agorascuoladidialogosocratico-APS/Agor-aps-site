@@ -1,0 +1,39 @@
+{
+  "status": "proposal_not_applied",
+  "source": "assets/sections.css, assets/cinematic-system.css, assets/magazine.css, formazione inline CSS",
+  "color": {
+    "ink": "#302b25",
+    "paper": "#fffaf5",
+    "ivory": "#f8f0e6",
+    "brand": "#b85628",
+    "brandText": "#874017",
+    "olive": "#526247",
+    "sage": "#d7e2da",
+    "line": "#d9d4c3"
+  },
+  "font": {
+    "heading": "Newsreader, Georgia, serif",
+    "body": "DM Sans, Arial, sans-serif"
+  },
+  "space": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "section": 64
+  },
+  "radius": {
+    "small": 4,
+    "medium": 8,
+    "large": 12
+  },
+  "target": {
+    "primary": 44,
+    "minWCAG": 24
+  },
+  "motion": {
+    "reduced": "respect prefers-reduced-motion"
+  },
+  "notes": "Palette existing; contrast combinations, typography, focus and spacing require browser validation. Not loaded by site."
+}

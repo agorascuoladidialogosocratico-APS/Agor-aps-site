@@ -1,0 +1,220 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    1,
+    12
+  ],
+  "rows": [
+    {
+      "path": "/",
+      "sha": "af20cb815f241bc8138d9326e17dec2f0ed3eee0",
+      "template": "home",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/tirocini/",
+        "/partecipa/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/formazione/",
+      "sha": "7fc4ae019ec7395691796b7f26ef225b2acbdb6c",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/magazine/",
+        "/dialogo-socratico/",
+        "/tirocini/",
+        "/partecipa/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/formazione/generatore-domande-socratiche/",
+      "sha": "fcbda6eb37b1a38f2b781a21463f985d63e5869b",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/formazione/palestra-pensiero-critico/",
+      "sha": "ee4414161f78a723ea36af025146d92d25d59922",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/formazione/il-libro-presente/",
+      "sha": "c24507c5212bbb3d37338cdb8c7afd024d13cf9a",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [],
+      "inline": true,
+      "form": true
+    },
+    {
+      "path": "/progetti/agora-libera/",
+      "sha": "db0755ec33426e8060e1ec7dc7722b5122bca9cd",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/progetti/",
+        "/contatti/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/progetti/agoghe-megara/",
+      "sha": "9979d73a6ecfb3648068f0cd801dad0ee31e810c",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/contatti/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/servizi/",
+      "sha": "536e0a8e2d5066cd86339773453716931f178f14",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/servizi/",
+        "/servizi/consulenza-filosofica/",
+        "/servizi/coaching-orientativo/",
+        "/servizi/formazione-facilitazione/",
+        "/servizi/progettazione-europea/",
+        "/contatti/",
+        "/privacy/",
+        "/accessibilita/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/servizi/consulenza-filosofica/",
+      "sha": "f242aac2212f5deca4a0b83050f8717f7c8849f2",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/servizi/",
+        "/servizi/consulenza-filosofica/",
+        "/servizi/coaching-orientativo/",
+        "/servizi/formazione-facilitazione/",
+        "/servizi/progettazione-europea/",
+        "/contatti/",
+        "/privacy/",
+        "/accessibilita/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/servizi/coaching-orientativo/",
+      "sha": "b8ca434b42249e6b880ba283d2dcc399b4f21b40",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/servizi/",
+        "/servizi/consulenza-filosofica/",
+        "/servizi/coaching-orientativo/",
+        "/servizi/formazione-facilitazione/",
+        "/servizi/progettazione-europea/",
+        "/contatti/",
+        "/privacy/",
+        "/accessibilita/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/servizi/formazione-facilitazione/",
+      "sha": "9c1287373e652c00e96f36ded32a56e908f7bb90",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/servizi/",
+        "/servizi/consulenza-filosofica/",
+        "/servizi/coaching-orientativo/",
+        "/servizi/formazione-facilitazione/",
+        "/servizi/progettazione-europea/",
+        "/contatti/",
+        "/privacy/",
+        "/accessibilita/"
+      ],
+      "inline": true,
+      "form": false
+    },
+    {
+      "path": "/servizi/progettazione-europea/",
+      "sha": "33377b87c42ff78b3e4e9bb26c34f94a75735ff9",
+      "template": "standalone",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/servizi/",
+        "/servizi/consulenza-filosofica/",
+        "/servizi/coaching-orientativo/",
+        "/servizi/formazione-facilitazione/",
+        "/servizi/progettazione-europea/",
+        "/contatti/",
+        "/privacy/",
+        "/accessibilita/"
+      ],
+      "inline": true,
+      "form": false
+    }
+  ]
+}

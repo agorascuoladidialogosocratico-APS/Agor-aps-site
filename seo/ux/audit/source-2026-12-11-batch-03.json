@@ -1,0 +1,257 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    25,
+    36
+  ],
+  "rows": [
+    {
+      "path": "/tirocini/",
+      "sha": "63bccfac95ef79778f3721db6bc6018f51090e9b",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/volontariato-esc/",
+      "sha": "3b5ee116cf96ca1b3335f077387bc729529b5b1c",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/partecipa/",
+      "sha": "c96c9762782f9af2cdebcb025b17b6082b07c3d4",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/contatti/",
+      "sha": "447d3c86570bd15ceb67ab98c8516d3afe1ecf04",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": true
+    },
+    {
+      "path": "/trasparenza/",
+      "sha": "1000345c890f44f20e30fbc1d5915207bb06cbff",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/privacy/",
+      "sha": "c1f7f711831199c3faf2562edc6d21f5c48f8070",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/accessibilita/",
+      "sha": "717688880d134a2f7834f141796dcb8600ebd527",
+      "template": "institutional",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/chi-siamo/",
+        "/progetti/",
+        "/tirocini/",
+        "/volontariato-esc/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/",
+      "sha": "9a8b2c245217eae8ac10913bcf5b264b2062ee1f",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/criteri-editoriali/",
+      "sha": "5a48b07a478d77607824debc7e4f3a3f7247c30f",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/sostienici/",
+      "sha": "afe86dfabc993c8d1cb49007071c477aa27f1770",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/platone-lachete-coraggio/",
+      "sha": "cea6b4c7150ddc97379e1a224bbd69637da291bf",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/platone-alcibiade-cura-di-se/",
+      "sha": "94dcb06e96e2d97544c8b7e4226f405e9c9c1a05",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    }
+  ]
+}

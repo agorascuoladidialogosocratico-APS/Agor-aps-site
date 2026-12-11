@@ -24,13 +24,31 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const origin='http://127.0.0.1:'+server.address().port;
 const profile=await mkdtemp(join(tmpdir(),'agora-browser-'));
-const proc=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--no-default-browser-check','--remote-debugging-address=127.0.0.1','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe']});
-proc.stderr.resume();
+const proc=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--no-default-browser-check','--remote-debugging-address=127.0.0.1','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','pipe','pipe']});
+// Keep bounded diagnostics and accept Chrome's listening announcement as a
+// fallback if the isolated profile's DevToolsActivePort file is delayed.
+let startupLog='', startupError;
+for(const stream of [proc.stdout,proc.stderr]){
+ stream.setEncoding('utf8');
+ stream.on('data',chunk=>{startupLog=(startupLog+chunk).slice(-4096);});
+}
+proc.once('error',error=>{startupError=error;});
+const startupFailure=message=>Error(message+(startupLog.trim()?'\nChrome output:\n'+startupLog.trim():''));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitFor(fn,why){for(let i=0;i<100;i++){try{const v=await fn();if(v)return v;}catch{}await sleep(100);}throw Error('Timeout: '+why);}
 let ws;
 try{
- const port=await waitFor(async()=>Number((await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0]),'Chrome DevTools');
+ const startupDeadline=Date.now()+30000;
+ let port;
+ while(!port&&Date.now()<startupDeadline){
+  if(startupError)throw startupFailure('Chrome failed to launch: '+startupError.message);
+  if(proc.exitCode!==null||proc.signalCode!==null)throw startupFailure('Chrome exited before DevTools: '+(proc.signalCode??proc.exitCode));
+  const portFile=await readFile(join(profile,'DevToolsActivePort'),'utf8').catch(error=>{if(error.code!=='ENOENT')throw error;return '';});
+  const candidate=Number(portFile.split('\n')[0]||startupLog.match(/DevTools listening on ws:\/\/127\.0\.0\.1:(\d+)\//)?.[1]);
+  if(Number.isInteger(candidate)&&candidate>0&&candidate<=65535)port=candidate;
+  else await sleep(100);
+ }
+ if(!port)throw startupFailure('Timeout: Chrome DevTools after 30 seconds');
  const target=await waitFor(async()=>{const v=await fetch('http://127.0.0.1:'+port+'/json/list').then(r=>r.json());return v.find(t=>t.type==='page');},'Chrome page');
  ws=new WebSocket(target.webSocketDebuggerUrl);
  await new Promise((ok,fail)=>{ws.addEventListener('open',ok,{once:true});ws.addEventListener('error',fail,{once:true});});

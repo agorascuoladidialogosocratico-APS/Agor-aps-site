@@ -1,0 +1,130 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    61,
+    66
+  ],
+  "rows": [
+    {
+      "path": "/magazine/archivio-filosofi-per-errore/",
+      "sha": "0475ba99345406e0d764f9571d768ef91ab9adb3",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-vedere-la-realta-davanti-agli-occhi/",
+      "sha": "16c919323eb7177a08fdb70fdf6ce04648827afa",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-soffrire-e-creare/",
+      "sha": "6cb860c070b3611500c82823e2c4f21a64b8e74c",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-atomi-vuoto-e-crisiprogettuali/",
+      "sha": "a2dd0f6dc1da2da1a2d7c0abe21e4caa8cd6f695",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-abolire-la-scrittura/",
+      "sha": "f129b0b28080d4c8a901c7dc902a02383fecc88f",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-il-reale-colpevole/",
+      "sha": "ad7dc3ec8e9dca74ac2e3a7088d84a21fd0bfe0e",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    }
+  ]
+}
