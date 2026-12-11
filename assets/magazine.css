@@ -118,3 +118,16 @@
 .mag-archive-source p{font:400 13px/1.7 var(--ag-sans);color:#53665e;margin:8px 0 12px}
 .mag-archive-source a{font:750 12px/1.45 var(--ag-sans);color:#8f4828}
 @media(max-width:520px){.mag-archive-source{margin:28px 0 0;padding:18px}}
+
+/* Agorà Discover: text-first recommendations, no extra imagery or scripts. */
+.agora-discover .discover-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;list-style:none;padding:0;margin:20px 0}
+.agora-discover .discover-card{min-width:0;padding:20px;border:1px solid #d6c6ae;border-top:3px solid #526247;background:#fffaf5;color:#302b25;overflow-wrap:anywhere;border-radius:6px}
+.agora-discover .discover-label{font:700 .75rem/1.5 var(--ag-sans,system-ui,sans-serif);color:#874017;letter-spacing:.04em}
+.agora-discover .discover-card h3{font:500 1.5rem/1.2 var(--ag-serif,Georgia,serif);margin:10px 0}
+.agora-discover .discover-card h3 a,.agora-discover .discover-library{display:inline-flex;align-items:center;min-height:44px;color:#302b25!important;text-decoration:underline!important;text-underline-offset:4px}
+.agora-discover .discover-card p{font-size:.875rem;line-height:1.55;margin:6px 0}
+.agora-discover .discover-subtitle{margin:28px 0 8px}
+.agora-discover .discover-library{background:#d7e2da;padding:8px 14px;border:1px solid #526247;border-radius:5px;font-weight:700}
+.agora-discover a:focus-visible{outline:3px solid #874017!important;outline-offset:3px}
+html.a11y-high-contrast .agora-discover .discover-card,html.a11y-high-contrast .agora-discover .discover-library{background:#fff!important;color:#302921!important;border-color:#302921!important}
+@media print{.agora-discover{display:none!important}}
