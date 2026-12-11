@@ -71,12 +71,12 @@ try{
  console.log('Practice: case selection, five steps, feedback, completion, back and restart passed.');
  await view(390);await navigate('/formazione/','!!document.querySelector("#risorse-didattiche")');
  // The library is older than the interactive tools; record overflow without hiding a regression.
- const widths=[];for(const width of [320,375,390,768,1280]){await view(width);widths.push(await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})'));}
+ await checkLayout('Library');
  for(const href of ['/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/']){
   const selector='#risorse-didattiche a[href="'+href+'"]';
   assert.equal(await ev('document.querySelectorAll('+JSON.stringify(selector)+').length'),1);
  }
- console.log('Library viewport measurements: '+JSON.stringify(widths));
+ console.log('Library: required resource links and responsive layout passed.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
