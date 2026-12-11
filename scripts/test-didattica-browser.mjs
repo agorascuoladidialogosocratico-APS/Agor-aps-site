@@ -329,10 +329,14 @@ try{
    assert.equal(v.card,'8px',route+' card radius');
   }
   await view(390);
-  await ev('document.querySelector('+JSON.stringify(control)+').focus();true');
-  await ev('document.querySelector('+JSON.stringify(control)+').matches(":focus-visible")');
-  // Explicit check for focus appearance on native text controls.
-  if(control.startsWith('#'))assert.equal(await ev('getComputedStyle(document.querySelector('+JSON.stringify(control)+')).outlineStyle'),'solid');
+  // Test focus in an explicitly focused headless tab, with the control in view.
+  if(control.startsWith('#')){
+   await cdp('Emulation.setFocusEmulationEnabled',{enabled:true});
+   const selector=JSON.stringify(control);
+   await ev('(()=>{const e=document.querySelector('+selector+');e.scrollIntoView({block:"center",behavior:"instant"});e.focus({preventScroll:true});return true})()');
+   const focused=await ev('(()=>{const e=document.querySelector('+selector+');return {active:document.activeElement===e,activeId:document.activeElement?.id,visible:e.matches(":focus-visible"),outline:getComputedStyle(e).outlineStyle,inert:!!e.closest("[inert]"),disabled:e.disabled}})()');
+   assert.ok(focused.active&&focused.outline==="solid",route+' focus state '+JSON.stringify(focused));
+  }
   if(route==='/contatti/'){
    assert.equal(await ev('document.querySelector("#agora-contact-form").getAttribute("action")'),'/api/contact');
    await ev('document.getElementById("contact-name").setAttribute("aria-invalid","true");true');
