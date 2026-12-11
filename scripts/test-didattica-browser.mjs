@@ -8,6 +8,7 @@ import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
 import {UX_LINKS,UX_CSS,SITE_NAV_CSS,renderUxNavigation,renderSiteNavigation} from './ux-navigation.mjs';
 import {categoryOf,record,renderCatalogue,SEARCH_PATH} from './generate-search.mjs';
+import {recommend,recommendResources,renderDiscover,RESOURCE_RULES} from './discover.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
 const standaloneRoutes=['/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/'];
@@ -71,6 +72,33 @@ assert.equal(record('/magazine/prova/','<head><meta name="googlebot" content="no
 assert.ok(renderCatalogue([{route:'/magazine/prova/',category:'magazine',title:'<script>alert(1)</script>',description:'& test'}],'<!-- SEARCH_COUNT --><!-- SEARCH_RESULTS -->').includes('&lt;script&gt;'));
 for(const path of ['index.html','formazione/index.html','servizi/index.html','magazine/index.html'])assert.ok((await readFile(path,'utf8')).includes('href="'+SEARCH_PATH+'"'),'Search entry point '+path);
 console.log('Agorà Search: '+records.length+' unique public resources, exact catalogue, noindex, private route exclusions and escaping passed.');
+const discoverPosts=[];
+for(const route of sitemapRoutes.filter(r=>/^\/magazine\/[a-z0-9-]+\/$/.test(r)&&r!=='/magazine/criteri-editoriali/')){
+ const slug=route.split('/')[2],p=JSON.parse(await readFile('content/magazine/'+slug+'.json','utf8'));
+ assert.equal(p.published,true);
+ discoverPosts.push({...p,slug,url:route,date:String(p.date).slice(0,10)});
+}
+const publicRoutes=new Set(sitemapRoutes);
+for(const r of RESOURCE_RULES)assert.ok(publicRoutes.has(r.url),'Discover resource not in sitemap '+r.url);
+let readingLinks=0,practicalLinks=0,withoutRelated=0;
+for(const p of discoverPosts){
+ const related=recommend(p,discoverPosts),resources=recommendResources(p);
+ assert.ok(related.length<=3&&resources.length<=2);
+ assert.ok(related.every(x=>x.shared.length&&x.score>0&&x.post.slug!==p.slug&&publicRoutes.has(x.post.url)));
+ const links=[...related.map(x=>x.post.url),...resources.map(x=>x.url)];
+ assert.equal(new Set(links).size,links.length);
+ const html=await readFile(p.url.slice(1)+'index.html','utf8');
+ assert.equal((html.match(/class="mag-section agora-discover"/g)||[]).length,1);
+ assert.ok(html.includes(renderDiscover(p,discoverPosts)),p.slug+' generated recommendations mismatch');
+ readingLinks+=related.length;practicalLinks+=resources.length;if(!related.length)withoutRelated++;
+}
+const sample={slug:'sample',topics:['CAFÉ','pensiero critico']};
+assert.equal(recommend(sample,[{slug:'other',url:'/magazine/other/',date:'2026-01-01',topics:['cafe']}]).length,1);
+assert.deepEqual(recommend(sample,[{slug:'unrelated',url:'/magazine/unrelated/',date:'2026-01-01',topics:['poesia']}]),[]);
+assert.equal(recommendResources(sample)[0].url,'/formazione/palestra-pensiero-critico/');
+assert.ok(renderDiscover({slug:'empty',topics:[]},[]).includes('Non ci sono ancora letture'));
+console.log('Discover: '+discoverPosts.length+' article sections, '+readingLinks+' related reading links, '+practicalLinks+' practical links, '+withoutRelated+' without common topics; no duplicates/self-links.');
+
 
 
 if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
@@ -80,7 +108,7 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set([SEARCH_PATH,'/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const routes=new Set(['/magazine/platone-lachete-coraggio/','/magazine/inclusione-non-basta-invitare-bisogna-rendere-possibile/',SEARCH_PATH,'/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
@@ -246,6 +274,24 @@ try{
  assert.equal(await ev('document.querySelectorAll(".search-card:not([hidden])").length'),records.length,'No JS: catalogue remains visible');
  await cdp('Emulation.setScriptExecutionDisabled',{value:false});
  console.log('Search browser QA: responsive, category, accents, multi-word title rank, empty, reset, focus and no-JS catalogue passed.');
+
+ await view(390);await navigate('/magazine/platone-lachete-coraggio/','!!document.querySelector(".agora-discover")');
+ for(const width of [320,375,390,768,1280]){
+  await view(width);
+  const layout=await ev('(()=>{const n=document.querySelector(".agora-discover"),r=n.getBoundingClientRect();return {width:innerWidth,l:r.left,r:r.right,links:Array.from(n.querySelectorAll("a")).map(a=>{const b=a.getBoundingClientRect();return {w:b.width,h:b.height,l:b.left,r:b.right}})}})()');
+  assert.ok(layout.l>=-1&&layout.r<=layout.width+1,'Discover overflow '+width+': '+JSON.stringify(layout));
+  assert.ok(layout.links.every(x=>x.h>=43.5&&x.l>=-1&&x.r<=layout.width+1),'Discover targets '+width+': '+JSON.stringify(layout));
+ }
+ await view(390);
+ assert.equal(await ev('document.querySelectorAll(".discover-reason").length'),recommend(discoverPosts.find(p=>p.slug==="platone-lachete-coraggio"),discoverPosts).length);
+ await cdp('Emulation.setEmulatedMedia',{media:'print'});
+ assert.equal(await ev('getComputedStyle(document.querySelector(".agora-discover")).display'),'none');
+ await cdp('Emulation.setEmulatedMedia',{media:'screen'});
+ await navigate('/magazine/inclusione-non-basta-invitare-bisogna-rendere-possibile/','!!document.querySelector(".agora-discover")');
+ assert.ok(await ev('document.querySelector(".agora-discover").textContent.includes("Non ci sono ancora letture")'));
+ await ev('document.querySelector(".discover-library").click();true');
+ await waitFor(async()=>await ev('location.pathname==="/magazine/ricerca/"&&document.readyState==="complete"'),'Discover to library');
+ console.log('Discover browser QA: 5 viewports, link targets, print, honest empty state and library navigation passed.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
