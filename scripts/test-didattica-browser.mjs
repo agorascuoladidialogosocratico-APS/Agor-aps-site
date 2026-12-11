@@ -6,18 +6,20 @@ import {createServer} from 'node:http';
 import {readFile,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
+import {UX_LINKS,UX_CSS,renderUxNavigation} from './ux-navigation.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
-const uxLinks=['/','/formazione/','/dialogo-socratico/','/progetti/','/magazine/','/tirocini/','/partecipa/','/contatti/'];
-const uxCss='/assets/agora-ux-navigation.css';
+const uxLinks=UX_LINKS.map(([href])=>href);
+const uxCss=UX_CSS.split('?')[0];
 // Test the common markup even on local runs without Chrome.
 for(const route of uxRoutes){
  const html=await readFile(route.slice(1)+'index.html','utf8');
  const nav=html.match(/<nav class="agora-ux-nav" aria-label="Navigazione principale">([\s\S]*?)<\/nav>/);
  assert.ok(nav,'Common navigation missing: '+route);
+ assert.equal(nav[0],renderUxNavigation(route),route+' shared renderer contract');
  assert.deepEqual([...nav[1].matchAll(/href="([^"]+)"/g)].map(m=>m[1]),uxLinks,route+' navigation contract');
  assert.equal((nav[1].match(/aria-current="page"/g)||[]).length,route==='/formazione/'?1:0);
- assert.ok(html.includes('href="'+uxCss+'?v=1"'),route+' navigation stylesheet');
+ assert.ok(html.includes('href="'+UX_CSS+'"'),route+' navigation stylesheet');
  assert.ok(html.includes('href="#contenuto"'),route+' skip link');
 }
 for(const route of uxLinks)await readFile(route.slice(1)+'index.html');
