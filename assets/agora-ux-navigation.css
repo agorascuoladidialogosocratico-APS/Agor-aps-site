@@ -1,0 +1,99 @@
+/* Agorà UX 1 — shared, progressively enhanced navigation.
+   Scoped to opted-in headers. No runtime JS, fonts or external requests. */
+.agora-ux-header {
+  --ux-ink: #302b25;
+  --ux-paper: #faf5ea;
+  --ux-clay: #874017;
+  --ux-olive: #526247;
+  --ux-sage: #d7e2da;
+  --ux-line: #d6c6ae;
+  --ux-space: 8px;
+  --ux-target: 44px;
+  background: var(--ux-paper);
+  color: var(--ux-ink);
+  border-bottom: 1px solid var(--ux-line);
+  padding-block: 0;
+  position: static;
+  backdrop-filter: none;
+}
+.agora-ux-header > .agora-ux-shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ux-space) 24px;
+  min-height: 0;
+  padding-block: 12px;
+}
+.agora-ux-header > .agora-ux-shell > :first-child {
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--ux-target);
+  overflow-wrap: anywhere;
+}
+.agora-ux-header > .agora-ux-shell > :first-child img {
+  flex: 0 0 auto;
+}
+.agora-ux-header .agora-ux-nav {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 4px;
+  margin: 0;
+  padding: 5px 0 0;
+  border-top: 1px solid var(--ux-line);
+  font: 650 0.875rem/1.35 system-ui, -apple-system, sans-serif;
+}
+.agora-ux-header .agora-ux-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--ux-target);
+  min-width: var(--ux-target);
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--ux-ink);
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+.agora-ux-header .agora-ux-nav a:hover {
+  background: var(--ux-sage);
+  text-decoration: underline;
+}
+.agora-ux-header .agora-ux-nav a[aria-current="page"],
+.agora-ux-header .agora-ux-nav a[data-section="current"] {
+  border-color: var(--ux-olive);
+  background: var(--ux-sage);
+  color: var(--ux-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.agora-ux-header .agora-ux-nav a:focus-visible,
+.agora-ux-header > .agora-ux-shell > a:focus-visible {
+  outline: 3px solid var(--ux-clay);
+  outline-offset: 2px;
+}
+@media (min-width: 1120px) {
+  .agora-ux-header .agora-ux-nav { flex: 0 1 auto; border-top: 0; padding: 0; }
+}
+@media (max-width: 600px) {
+  .agora-ux-header > .agora-ux-shell { gap: 6px; padding-block: 9px; }
+  .agora-ux-header .agora-ux-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+  .agora-ux-header .agora-ux-nav a { min-width: 0; padding-inline: 5px; }
+}
+@media (forced-colors: active) {
+  .agora-ux-header .agora-ux-nav a:focus-visible { outline-color: Highlight; }
+  .agora-ux-header .agora-ux-nav a[aria-current="page"],
+  .agora-ux-header .agora-ux-nav a[data-section="current"] { border-color: CanvasText; }
+}
+@media print {
+  .agora-ux-header .agora-ux-nav { display: none !important; }
+}
