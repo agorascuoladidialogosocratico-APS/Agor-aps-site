@@ -1,0 +1,250 @@
+{
+  "snapshot": "492f641c874eb7d62c854b874910497faa88e0d0",
+  "scope": "static source only",
+  "range": [
+    49,
+    60
+  ],
+  "rows": [
+    {
+      "path": "/magazine/archivio-aristotele-e-la-filosofia-del-tempo/",
+      "sha": "6925e2045df25dc528c7df5fcc7c48b0917212c8",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-herman-hesse-autore-filosofico-che-spiega-loriente-con-la-narrazione/",
+      "sha": "42116ef3e047d977d4ab93091e9a2fc442afe5b0",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-cosi-parlo-zarathustra-di-friedrich-nietzsche-e-la-filosofia-delleterno-ritorno/",
+      "sha": "d26bdd4e6f3c54bf2790abd2c1a10d956e7ecef6",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-come-studiare-la-filosofia-puo-salvarti-la-vita/",
+      "sha": "67dc748882b06eaf3ba2c548bb7353c2eaccf8a2",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-la-filosofia-e-consulenza-filosofica/",
+      "sha": "a471c073a34a9355ca5448161d9d7e679a8e8ecf",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-la-guerra-in-ucraina-cause-e-conseguenze/",
+      "sha": "a0e564efdf453d9005145db8f0ae87db8c2e3a14",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-per-amare-il-prossimo-e-richiesto-essere-cristiani/",
+      "sha": "2bd4a457d72364ef1efdf63d5716048453abe006",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-komi-cant-communicate-ma-cio-non-significa-che-non-voglia-farlo/",
+      "sha": "66f49bcfa2aa2341494805edfd26aaf6e769a54e",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-la-maggiore-ispirazione/",
+      "sha": "8a41441ed8cfc6905bad3df4004cb203e0bda82f",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-ll-ruolo-degli-intellettuali-nella-societa-odierna/",
+      "sha": "efceb4cf0bfac211e5766da63f4989bd307c652a",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-poesia-del-felice/",
+      "sha": "c015b2201da49628d8c696961d3bb08555d4d23b",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    },
+    {
+      "path": "/magazine/archivio-costante-istante-silvano/",
+      "sha": "002cf79f4b76a55caf87f7b0f0706a620458ddaf",
+      "template": "magazine",
+      "h1": 1,
+      "main": true,
+      "skip": true,
+      "viewport": true,
+      "nav": [
+        "/",
+        "/chi-siamo/",
+        "/progetti/",
+        "/magazine/",
+        "/partecipa/",
+        "/sostienici/",
+        "/contatti/"
+      ],
+      "inline": false,
+      "form": false
+    }
+  ]
+}
