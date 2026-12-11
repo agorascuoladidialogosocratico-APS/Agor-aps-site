@@ -3,6 +3,7 @@ import {dirname,basename} from 'node:path';
 import {renderSiteNavigation,SITE_NAV_CSS} from './ux-navigation.mjs';
 import {generateSearch} from './generate-search.mjs';
 import {renderDiscover} from './discover.mjs';
+import {applyDesignEngine} from './apply-design-engine.mjs';
 const base='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
 const mail='agora.scuoladidialogosocratico@gmail.com';
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -169,3 +170,4 @@ writeFileSync('sitemap.xml',sitemap.replace('</urlset>',extra+'</urlset>'));
 console.log('Agorà Magazine: '+posts.length+' articolo/i, pagina Sostienici e RSS generati.');
 
 generateSearch();
+applyDesignEngine();

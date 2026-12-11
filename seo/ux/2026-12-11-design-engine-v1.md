@@ -1,0 +1,8 @@
+# UX6 — Design Engine 1.0
+11/12/2026. Segue UX5 PR85 (merge 75c83255500330b281e84642c1e14c4964f2bf20, push CI success).
+## Scope
+66 pagine interne: 65 URL della sitemap più /magazine/ricerca/. Home esclusa per preservare bundle e impianto cinematografico. Solo aggiunta del link CSS negli HTML; nessuna modifica a contenuti, form action, JavaScript funzionali, permalink, canonical o sitemap. Nessun accesso alle aree riservate. Foglio assets/agora-design-engine.css: token semantici, CTA principali/secondarie/approfondimento, raggi condivisi per schede e pannelli, campi pubblici nominati, focus, stato aria-invalid, disabled, contrasto elevato, forced colors e reduced motion. Regole screen per preservare stampa e PDF. Nessuna libreria, font, richiesta esterna o asset importato. Il registro applicativo scripts/apply-design-engine.mjs viene eseguito dopo generazione Magazine e Search; idempotente, permette la rigenerazione dei nuovi contenuti pubblici.
+## Gate
+Contratto statico: esatto link su 66 pagine, applicazione idempotente, esclusione home e percorsi privati, nessun asset importato. Browser 6 campioni x 5 viewport (formazione, servizi, AGORÀ LIBERA, contatti, Magazine e ricerca), controllo CSS caricato, raggi 6/8px, target, focus, invalid e alto contrasto sui campi; non invia moduli. Regressioni precedenti incluse. Risultato CI da verificare prima del merge. Non è certificazione WCAG o collaudo visuale completo.
+## Prossimo
+Verifica CSS e HTML pubblici e resa visiva; estensione mirata alla tipografia di lettura e alle aree non ancora integrate. Dashboard riservate solo con dati fittizi e senza alterare autenticazione. Nessuna modifica infrastruttura, workflow o Buffer; nessun costo aggiuntivo.
