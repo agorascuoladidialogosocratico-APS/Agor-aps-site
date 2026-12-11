@@ -1,0 +1,103 @@
+/* Agorà UX 2 — dark cinematic navigation; only opted-in public headers.
+   Native anchors, visible full menu, no new JS, preserve editor link. */
+:is(.info-page,.mag-body).cinema-system :is(.info-header,.mag-header) {
+  background:#3b3d2f;
+}
+:is(.info-page,.mag-body).cinema-system :is(.info-header-inner,.mag-header-inner) {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px 18px;
+  padding:12px clamp(14px,3vw,46px);
+}
+:is(.info-page,.mag-body).cinema-system :is(.info-brand,.mag-brand) {
+  min-width:0;
+  max-width:100%;
+  min-height:44px;
+  overflow-wrap:anywhere;
+}
+:is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] {
+  display:flex;
+  flex:1 1 100%;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  align-items:stretch;
+  gap:5px;
+  width:100%;
+  min-width:0;
+  overflow:visible;
+  white-space:normal;
+  margin:0;
+  padding:5px 0 0;
+  border-top:1px solid #a69b83;
+}
+:is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a {
+  display:flex;
+  flex:0 1 auto;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  min-width:44px;
+  padding:7px 10px;
+  border:1px solid transparent;
+  border-radius:6px;
+  font:650 .875rem/1.35 var(--sans,system-ui,sans-serif);
+  white-space:normal;
+  text-align:center;
+  overflow-wrap:anywhere;
+  color:#fffaf2!important;
+  text-decoration:none!important;
+}
+:is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:is(:hover,[aria-current="page"],[data-section="current"]) {
+  background:#f0c88c!important;
+  color:#3b3d2f!important;
+  border-color:#f0c88c;
+  text-decoration:underline!important;
+  text-underline-offset:3px;
+}
+:is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:focus-visible {
+  outline:3px solid #fffaf2!important;
+  outline-offset:1px!important;
+  background:#526247!important;
+  color:#fffaf2!important;
+}
+@media(min-width:1200px){
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] {
+    flex:1 1 680px;width:auto;border-top:0;justify-content:flex-start;
+  }
+}
+@media(max-width:1199px){
+  :is(.info-page,.mag-body).cinema-system :is(.info-header,.mag-header) {position:static;}
+}
+@media(max-width:600px){
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a {
+    min-width:0;padding-inline:5px;
+  }
+}
+@media(min-width:1200px){
+  :is(.info-page,.mag-body).cinema-system * {scroll-margin-top:185px;}
+}
+html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system :is(.info-header,.mag-header){
+  background:#fff!important;color:#302921!important;
+}
+html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system :is(.info-brand,.mag-brand,.mag-editor-link),
+html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a {
+  color:#302921!important;transition:none!important;
+}
+html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:is(:hover,[aria-current="page"],[data-section="current"]){
+  background:#fff!important;border-color:#302921;text-decoration:underline!important;
+}
+html.a11y-high-contrast :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:focus-visible{
+  background:#fff!important;color:#302921!important;outline-color:#302921!important;
+}
+@media(forced-colors:active){
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:focus-visible {outline-color:Highlight!important;}
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] a:is([aria-current="page"],[data-section="current"]){border-color:CanvasText;}
+}
+@media print{
+  :is(.info-page,.mag-body).cinema-system nav[data-ux-nav="v2"] {display:none!important;}
+}

@@ -6,11 +6,13 @@ import {createServer} from 'node:http';
 import {readFile,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
-import {UX_LINKS,UX_CSS,renderUxNavigation} from './ux-navigation.mjs';
+import {UX_LINKS,UX_CSS,SITE_NAV_CSS,renderUxNavigation,renderSiteNavigation} from './ux-navigation.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
 const uxLinks=UX_LINKS.map(([href])=>href);
 const uxCss=UX_CSS.split('?')[0];
+const siteNavCss=SITE_NAV_CSS.split('?')[0];
+const siteSample=['/chi-siamo/','/contatti/','/magazine/','/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/','/sostienici/'];
 // Test the common markup even on local runs without Chrome.
 for(const route of uxRoutes){
  const html=await readFile(route.slice(1)+'index.html','utf8');
@@ -26,7 +28,21 @@ for(const route of uxRoutes){
 }
 for(const route of uxLinks)await readFile(route.slice(1)+'index.html');
 await readFile(uxCss.slice(1));
-console.log('UX navigation: 4 pages, 8 ordered real routes, static markup and stylesheet passed.');
+console.log('UX navigation: 4 formation pages, '+uxLinks.length+' ordered real routes, static markup and stylesheet passed.');
+const sitemap=await readFile('sitemap.xml','utf8');
+const sitemapRoutes=[...sitemap.matchAll(/<loc>https:\/\/agora-scuoladidialogosocraticoecittadinanzattiva\.site([^<]+)<\/loc>/g)].map(m=>m[1]);
+const families={info:0,mag:0};
+for(const route of sitemapRoutes){
+ const html=await readFile(route.slice(1)+'index.html','utf8');
+ const family=html.includes('class="info-page cinema-system"')?'info':html.includes('class="mag-body cinema-system"')?'mag':null;
+ if(!family)continue;
+ families[family]++;
+ assert.ok(html.includes(renderSiteNavigation(route,family)),route+' shared generated navigation');
+ assert.ok(html.includes('href="'+SITE_NAV_CSS+'"'),route+' stylesheet');
+}
+assert.ok(families.info>=19&&families.mag>=35,'Generated pages must not disappear');
+await readFile(siteNavCss.slice(1));
+console.log('UX generated navigation contract: '+JSON.stringify(families)+'; '+uxLinks.length+' destinations on every generated page.');
 
 if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
  console.log('Browser QA: opt-in locally via AGORA_BROWSER_QA=1; mandatory in GitHub Actions.');
@@ -35,11 +51,11 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set([...uxRoutes,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp'};
+const routes=new Set([...uxRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
- if(!routes.has(path)){res.writeHead(404).end();return;}
+ if(!routes.has(path)&&!/^\/assets\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_.-]+\.(?:css|js|png|webp|svg|jpe?g|gif|woff2)$/.test(path)){res.writeHead(404).end();return;}
  try{const file=join(root,path.slice(1)+(path.endsWith('/')?'index.html':''));const data=await readFile(file);res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','Cache-Control':'no-store'}).end(data);}
  catch{res.writeHead(404).end();}
 });
@@ -60,7 +76,7 @@ try{
  ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);if(p){clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(Error(m.error.message)):p.resolve(m.result);}}else if(m.method==='Runtime.exceptionThrown'){errors.push(m.params.exceptionDetails.text+' '+(m.params.exceptionDetails.exception?.description||''));}});
  const cdp=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;const timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout '+method));},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}));});
  const ev=async expression=>{const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value;};
- await cdp('Page.enable');await cdp('Runtime.enable');
+ await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Network.enable');await cdp('Network.setBlockedURLs',{urls:['https://*']});
  const navigate=async(path,ready)=>{await cdp('Page.navigate',{url:origin+path});await waitFor(async()=>await ev('location.pathname==='+JSON.stringify(path)+' && document.readyState==="complete" && ('+ready+')'),path);await ev('document.fonts.ready.then(()=>true)');};
  const click=id=>ev('document.getElementById('+JSON.stringify(id)+').click();true');
  const choose=(id,value)=>ev('(()=>{let e=document.getElementById('+JSON.stringify(id)+');e.value='+JSON.stringify(value)+';e.dispatchEvent(new Event("change",{bubbles:true}));return true;})()');
@@ -76,7 +92,7 @@ try{
   for(const width of [320,375,390,768,1280]){
    await view(width);
    const layout=await ev('(()=>{const links=Array.from(document.querySelectorAll(".agora-ux-nav a"));return {width:innerWidth,scroll:document.documentElement.scrollWidth,targets:links.map(a=>{const r=a.getBoundingClientRect();return {w:r.width,h:r.height,l:r.left,r:r.right}})}})()');
-   assert.equal(layout.targets.length,8);
+   assert.equal(layout.targets.length,uxLinks.length);
    assert.ok(layout.scroll<=layout.width+1,route+' overflow at '+width+': '+JSON.stringify(layout));
    assert.ok(layout.targets.every(t=>t.w>=43.5&&t.h>=43.5&&t.l>=-1&&t.r<=layout.width+1),route+' touch targets at '+width+': '+JSON.stringify(layout));
   }
@@ -84,7 +100,7 @@ try{
   await ev('document.querySelector(".agora-ux-nav a").focus();true');
   await cdp('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
   await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
-  assert.equal(await ev('document.activeElement.getAttribute("href")'),'/formazione/',route+' keyboard order');
+  assert.equal(await ev('document.activeElement.getAttribute("href")'),'/chi-siamo/',route+' keyboard order');
   assert.equal(await ev('document.activeElement.matches(":focus-visible")&&getComputedStyle(document.activeElement).outlineStyle==="solid"'),true,route+' focus indicator');
   await cdp('Emulation.setEmulatedMedia',{media:'print'});
   assert.equal(await ev('getComputedStyle(document.querySelector(".agora-ux-nav")).display'),'none',route+' no navigation in print');
@@ -93,6 +109,38 @@ try{
  await ev('document.querySelector(".agora-ux-nav a[href=\'/formazione/\']").click();true');
  await waitFor(async()=>await ev('location.pathname==="/formazione/"&&document.readyState==="complete"'),'book to formation link');
  console.log('UX navigation: 4 templates × 5 viewports, real CSS, 44px targets, keyboard focus, print and return to formation passed.');
+
+ // Test the generated cinematic headers on representative institution,
+ // magazine landing, article and support templates. Only public assets served.
+ for(const route of siteSample){
+  await view(390);
+  await navigate(route,'!!document.querySelector("nav[data-ux-nav]")');
+  assert.equal(await ev('Array.from(document.styleSheets).some(s=>s.href&&new URL(s.href).pathname==="/assets/agora-ux-site-nav.css"&&s.cssRules.length>0)'),true,route+' site navigation CSS loaded');
+  for(const width of [320,375,390,768,1280]){
+   await view(width);
+   const layout=await ev('(()=>{const n=document.querySelector("nav[data-ux-nav]"),r=n.getBoundingClientRect();return {width:innerWidth,scroll:document.documentElement.scrollWidth,navLeft:r.left,navRight:r.right,targets:Array.from(n.querySelectorAll("a")).map(a=>{const r=a.getBoundingClientRect();return {w:r.width,h:r.height,l:r.left,r:r.right}})}})()');
+   assert.equal(layout.targets.length,uxLinks.length);
+   assert.ok(layout.navLeft>=-1&&layout.navRight<=layout.width+1,route+' nav overflow '+width+': '+JSON.stringify(layout));
+   assert.ok(layout.targets.every(t=>t.w>=43.5&&t.h>=43.5&&t.l>=-1&&t.r<=layout.width+1),route+' nav target '+width+': '+JSON.stringify(layout));
+   console.log('Site UX '+route+' '+width+'px page scrollWidth='+layout.scroll);
+  }
+  await view(390);
+  await ev('document.querySelector("nav[data-ux-nav] a").focus();true');
+  await cdp('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
+  await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,nativeVirtualKeyCode:9});
+  assert.equal(await ev('document.activeElement.getAttribute("href")'),'/chi-siamo/',route+' keyboard order');
+  assert.equal(await ev('document.activeElement.matches(":focus-visible")&&getComputedStyle(document.activeElement).outlineStyle==="solid"'),true,route+' focus');
+  if(route==='/chi-siamo/'){
+   await ev('document.documentElement.classList.add("a11y-high-contrast");true');
+   assert.equal(await ev('getComputedStyle(document.querySelector("nav[data-ux-nav] a")).color'),'rgb(48, 41, 33)');
+   assert.equal(await ev('getComputedStyle(document.querySelector(".info-header")).backgroundColor'),'rgb(255, 255, 255)');
+   await ev('document.documentElement.classList.remove("a11y-high-contrast");true');
+  }
+  await cdp('Emulation.setEmulatedMedia',{media:'print'});
+  assert.equal(await ev('getComputedStyle(document.querySelector("nav[data-ux-nav]")).display'),'none',route+' no nav in print');
+  await cdp('Emulation.setEmulatedMedia',{media:'screen'});
+ }
+ console.log('UX cinematic navigation: 5 templates × 5 viewports, target sizes, Tab, contrast mode and print passed.');
  await view(390);
  await navigate('/formazione/generatore-domande-socratiche/','!document.getElementById("theme").disabled');
  await checkLayout('Generator');
