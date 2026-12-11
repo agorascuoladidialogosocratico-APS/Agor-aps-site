@@ -111,3 +111,5 @@ P0: QA browser reale e richiesta Google manuale. P2: valutare title Palestra pi�
 ## QA Chromium didattica
 - 10/12/2026 — QA Chromium reale su sorgenti: PR74 merge 579a533, CI 48534419331 e 48534566657 success, log letti. Primo run errore selettore test, corretto. 5 viewport senza overflow per generatore, Palestra e biblioteca, 2 link, PDF generatore 2 pagine, navigazione interattiva e nessuna eccezione JS non gestita. Test permanenti npm test in CI; non verifica live o CWV. Automazione attiva, prossimo ciclo 11/12 ore 08. Nessuna modifica alle pagine/IndexNow. Report seo/reports/2026-12-10-didattica-browser-qa.md.
 P0 residuo: indicizzazione Google, QA browser pubblico e CWV; P1: accessibilità e prova su dispositivi reali.
+
+- 11/12/2026 — Sprint 02: verificare CI branch seo/didattica-supervisione-2026-12-11; prima del merge verificare che il deploy non coinvolga regressioni registro soci. Richiesta scansione manuale GSC per formazione, generatore, Palestra, articolo. Nessun reinvio IndexNow senza deploy. CWV da misurare con alternativa gratuita; Lighthouse OpenSEO non disponibile per crediti.
