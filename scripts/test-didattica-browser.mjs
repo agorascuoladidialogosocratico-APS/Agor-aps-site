@@ -9,6 +9,7 @@ import {join,resolve,extname} from 'node:path';
 import {UX_LINKS,UX_CSS,SITE_NAV_CSS,renderUxNavigation,renderSiteNavigation} from './ux-navigation.mjs';
 import {categoryOf,record,renderCatalogue,SEARCH_PATH} from './generate-search.mjs';
 import {recommend,recommendResources,renderDiscover,RESOURCE_RULES} from './discover.mjs';
+import {ENGINE_HREF,ENGINE_LINK,publicEngineRoutes,attachEngine} from './apply-design-engine.mjs';
 
 const uxRoutes=['/formazione/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/formazione/il-libro-presente/'];
 const standaloneRoutes=['/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/'];
@@ -63,7 +64,7 @@ for(const route of sitemapRoutes.filter(categoryOf)){
 }
 assert.ok(records.length>=58,'Public catalogue should include at least the existing resources');
 assert.equal(new Set(records.map(r=>r.route)).size,records.length,'No duplicate results');
-assert.equal(catalogue,renderCatalogue(records,await readFile('scripts/search-template.html','utf8')),'Catalogue stale or incomplete');
+assert.equal(catalogue,attachEngine(renderCatalogue(records,await readFile('scripts/search-template.html','utf8'))),'Catalogue stale or incomplete');
 assert.ok(catalogue.includes('name="robots" content="noindex,follow"'));
 assert.ok(!sitemapRoutes.includes(SEARCH_PATH),'Internal search must stay outside sitemap');
 for(const route of ['/soci/','/soci/il-libro-presente/','/chi-siamo/persona/','/tessere/','/segreteria/registro-soci/','/area-docenti/','/guida-candidature/','/editor/','/assets/test.pdf','/api/','/seo/','//evil.test/','/magazine/ricerca/'])assert.equal(categoryOf(route),null,'Private or excluded route '+route);
@@ -98,6 +99,21 @@ assert.deepEqual(recommend(sample,[{slug:'unrelated',url:'/magazine/unrelated/',
 assert.equal(recommendResources(sample)[0].url,'/formazione/palestra-pensiero-critico/');
 assert.ok(renderDiscover({slug:'empty',topics:[]},[]).includes('Non ci sono ancora letture'));
 console.log('Discover: '+discoverPosts.length+' article sections, '+readingLinks+' related reading links, '+practicalLinks+' practical links, '+withoutRelated+' without common topics; no duplicates/self-links.');
+const engineRoutes=publicEngineRoutes(sitemap);
+assert.equal(engineRoutes.length,sitemapRoutes.length,'65 internal sitemap pages plus search');
+assert.ok(!engineRoutes.includes('/'));
+assert.ok(!home.includes(ENGINE_HREF),'Home retains existing single stylesheet');
+for(const route of engineRoutes){
+ const html=await readFile(route.slice(1)+'index.html','utf8');
+ assert.equal(html.split(ENGINE_LINK).length-1,1,route+' exact shared stylesheet');
+ assert.equal(attachEngine(html),html,route+' idempotence');
+}
+const fakeSitemap=['/soci/','/tessere/','/area-docenti/','/guida-candidature/','/segreteria/registro-soci/','/api/'].map(p=>'<loc>https://agora-scuoladidialogosocraticoecittadinanzattiva.site'+p+'</loc>').join('');
+assert.deepEqual(publicEngineRoutes(fakeSitemap),[SEARCH_PATH]);
+const engineCss=await readFile(ENGINE_HREF.split('?')[0].slice(1),'utf8');
+assert.ok(!/@import|url\(/i.test(engineCss),'No new dependency or asset chain');
+console.log('Design Engine: '+engineRoutes.length+' public internal pages, one link each, idempotent, home and private routes excluded.');
+
 
 
 
@@ -292,6 +308,41 @@ try{
  await ev('document.querySelector(".discover-library").click();true');
  await waitFor(async()=>await ev('location.pathname==="/magazine/ricerca/"&&document.readyState==="complete"'),'Discover to library');
  console.log('Discover browser QA: 5 viewports, link targets, print, honest empty state and library navigation passed.');
+
+ const engineSamples=[
+  ['/formazione/','main a.button','main .track'],
+  ['/servizi/','main a.btn','main .card'],
+  ['/progetti/agora-libera/','main a.lib-cta','main .lib-card'],
+  ['/contatti/','#contact-name','.contact-form'],
+  ['/magazine/','main .mag-action','main .mag-card'],
+  [SEARCH_PATH,'#query','.search-card']
+ ];
+ for(const [route,control,card] of engineSamples){
+  await view(390);await navigate(route,'!!document.querySelector('+JSON.stringify(control)+')');
+  assert.equal(await ev('Array.from(document.styleSheets).some(s=>s.href&&new URL(s.href).pathname==="/assets/agora-design-engine.css"&&s.cssRules.length>0)'),true,route+' engine CSS loaded');
+  const selectors=JSON.stringify([control,card]);
+  for(const width of [320,375,390,768,1280]){
+   await view(width);
+   const v=await ev('(()=>{const [a,b]='+selectors+'.map(s=>document.querySelector(s));const r=a.getBoundingClientRect();return {width:innerWidth,l:r.left,r:r.right,h:r.height,control:getComputedStyle(a).borderRadius,card:getComputedStyle(b).borderRadius}})()');
+   assert.ok(v.l>=-1&&v.r<=v.width+1&&v.h>=43.5,route+' design target '+width+' '+JSON.stringify(v));
+   assert.equal(v.control,'6px',route+' control radius');
+   assert.equal(v.card,'8px',route+' card radius');
+  }
+  await view(390);
+  await ev('document.querySelector('+JSON.stringify(control)+').focus();true');
+  await ev('document.querySelector('+JSON.stringify(control)+').matches(":focus-visible")');
+  // Explicit check for focus appearance on native text controls.
+  if(control.startsWith('#'))assert.equal(await ev('getComputedStyle(document.querySelector('+JSON.stringify(control)+')).outlineStyle'),'solid');
+  if(route==='/contatti/'){
+   assert.equal(await ev('document.querySelector("#agora-contact-form").getAttribute("action")'),'/api/contact');
+   await ev('document.getElementById("contact-name").setAttribute("aria-invalid","true");true');
+   assert.equal(await ev('getComputedStyle(document.getElementById("contact-name")).borderTopColor'),'rgb(161, 50, 36)');
+   await ev('document.getElementById("contact-name").removeAttribute("aria-invalid");document.documentElement.classList.add("a11y-high-contrast");true');
+   assert.equal(await ev('getComputedStyle(document.getElementById("contact-name")).backgroundColor'),'rgb(255, 255, 255)');
+   await ev('document.documentElement.classList.remove("a11y-high-contrast");true');
+  }
+ }
+ console.log('Design Engine browser QA: 6 samples × 5 viewports, shared controls/cards, focus, invalid and high contrast states passed; no form submission.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
