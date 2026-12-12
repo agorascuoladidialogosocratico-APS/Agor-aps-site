@@ -372,6 +372,15 @@ try{
  await ev('document.querySelector(".agora-cookie-close").click();true');
  assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),true);
  console.log('Cookie filosofici browser QA: default, local choice, navigation persistence, reopen/focus, 5 viewports, print, close passed.');
+ await navigate('/','!!document.querySelector(".eu-credit-logos")');
+ assert.deepEqual(await ev('Array.from(document.querySelectorAll(".eu-credit-logos img"),n=>n.getAttribute("src"))'),['/assets/agora_icon.png','/assets/odisseo/finanziato-ue.png','/assets/istituzionali/logo-aig-positivo.png']);
+ for(const width of [320,375,390,768,1280]){
+  await view(width);
+  assert.equal(await ev('(()=>{const r=document.querySelector(".eu-credit-logos").getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&Array.from(document.querySelectorAll(".eu-credit-logos img")).every(n=>{const b=n.getBoundingClientRect();return b.left>=-1&&b.right<=innerWidth+1})})()'),true,'Funding credit fits '+width);
+ }
+ await ev('document.querySelector(".eu-credit-logos").scrollIntoView();true');
+ await waitFor(async()=>await ev('Array.from(document.querySelectorAll(".eu-credit-logos img")).every(n=>n.complete&&n.naturalWidth>0)'),'All three local logos loaded');
+ console.log('Funding logos QA: original site identity, EU and official AIG local PNGs, 5 viewports.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
