@@ -347,6 +347,31 @@ try{
   }
  }
  console.log('Design Engine browser QA: 6 samples × 5 viewports, shared controls/cards, focus, invalid and high contrast states passed; no form submission.');
+
+ // Privacy notice: real Chromium, no network consent or personal data collected.
+ await view(390);await navigate('/formazione/','!!document.getElementById("agora-cookie-notice")');
+ await ev('localStorage.removeItem("agora-privacy-notice-v1");true');
+ await navigate('/formazione/','!!document.getElementById("agora-cookie-notice")');
+ assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),false);
+ assert.equal(await ev('localStorage.getItem("agora-privacy-notice-v1")'),null);
+ for(const width of [320,375,390,768,1280]){
+  await view(width);
+  assert.equal(await ev('(()=>{const r=document.getElementById("agora-cookie-notice").getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1})()'),true,'Privacy notice fits '+width);
+ }
+ await ev('document.getElementById("agora-cookie-necessary").click();true');
+ assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),true);
+ assert.equal(await ev('JSON.parse(localStorage.getItem("agora-privacy-notice-v1")).choice'),'necessary');
+ await navigate('/magazine/','!!document.getElementById("agora-cookie-notice")');
+ assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),true);
+ await ev('document.querySelector(".agora-cookie-settings").click();true');
+ assert.equal(await ev('document.activeElement.id'),'agora-cookie-necessary');
+ assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),false);
+ await cdp('Emulation.setEmulatedMedia',{media:'print'});
+ assert.equal(await ev('getComputedStyle(document.getElementById("agora-cookie-notice")).display'),'none');
+ await cdp('Emulation.setEmulatedMedia',{media:'screen'});
+ await ev('document.querySelector(".agora-cookie-close").click();true');
+ assert.equal(await ev('document.getElementById("agora-cookie-notice").hidden'),true);
+ console.log('Cookie filosofici browser QA: default, local choice, navigation persistence, reopen/focus, 5 viewports, print, close passed.');
  assert.deepEqual(errors,[],'Unhandled JS errors');console.log('Browser QA passed.');
 }finally{
  if(ws)ws.close();proc.kill();await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true,maxRetries:4,retryDelay:200}).catch(()=>{});
