@@ -734,9 +734,33 @@
     "ci_status": "success",
     "public_html": 68,
     "optional_trackers_added": 0,
-    "public_deploy_verified": false,
+    "public_deploy_verified": true,
     "browser_source_qa": true,
     "report": "seo/reports/2026-12-12-cookie-filosofici.md",
-    "next": "Verify public policy, JS and browser network, hosting/analytics configuration; no IndexNow until verified; reconcile PR88"
+    "next": "Verify PR92 post CI, exact public footer/notice/episode and browser network/hosting; complete and adopt accountability records and provider terms; AIG written authorization before logo; reconcile PR88",
+    "verification_level": "aggregate_http_policy_and_asset_not_runtime",
+    "gdpr_pr91": {
+      "merge": "a85a1e841db11e967c63de4b020c1ec0acf705be",
+      "ci": [
+        49032938855,
+        49033054422
+      ],
+      "status": "merged_ci_success"
+    },
+    "gdpr_pr92": {
+      "merge": "b0dacf8c545bc00b19bec155d3247932fe8b91fb",
+      "ci": [
+        49033280728,
+        49033459117
+      ],
+      "status": "merged_pre_ci_success_post_pending"
+    },
+    "privacy_live": {
+      "words": 1239,
+      "audit": "e90120d4-ab17-40a5-a94b-cf7a286068ea",
+      "exact_pr92_verified": false
+    },
+    "eu_credit": "project_specific_footer_source_merged_AIG_logo_pending_permission",
+    "gdpr_report": "seo/reports/2026-12-12-gdpr-trasparenza-ue.md"
   }
 }
