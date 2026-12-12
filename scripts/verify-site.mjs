@@ -130,8 +130,13 @@ for(const image of originalImages){
 for(const pathname of publicPaths){
  if(pathname==='/')continue;
  const page=read(pathname.slice(1)+'index.html');
- assert(page.includes('class="info-hero visual-cover'),'Copertina fotografica mancante: '+pathname);
- assert(page.includes('class="visual-cover-photo"'),'Fotografia di apertura mancante: '+pathname);
+ if(pathname==='/progetti/odisseo-philosophorum/'){
+  assert(page.includes('class="od-hero"'),'Testata accessibile del videopodcast mancante: '+pathname);
+  assert(page.includes('class="od-cover"')&&page.includes('odisseo-philosophorum-cover.jpg'),'Copertina originale mancante: '+pathname);
+ }else{
+  assert(page.includes('class="info-hero visual-cover'),'Copertina fotografica mancante: '+pathname);
+  assert(page.includes('class="visual-cover-photo"'),'Fotografia di apertura mancante: '+pathname);
+ }
  assert(page.includes('alt="'),'Testo alternativo della foto mancante: '+pathname);
  assert(page.includes('/assets/visual-story.css'),'Stile visivo assente: '+pathname);
  assert(page.includes('/assets/whatsapp-chat.js'),'Widget WhatsApp assente: '+pathname);

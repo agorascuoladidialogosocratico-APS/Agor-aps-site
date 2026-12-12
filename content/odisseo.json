@@ -1,0 +1,120 @@
+{
+  "title": "Odisseo Philosophorum",
+  "tagline": "Attraversare il mondo. Interrogare la realtà.",
+  "credit": "Logo di Odisseo Philosophorum disegnato dalla partecipante Giada Mantini.",
+  "grant": "2026-1-IT03-KA155-YOU-000400338",
+  "disclaimer": "Finanziato dall'Unione europea. Le opinioni espresse appartengono tuttavia al solo o ai soli autori e non riflettono necessariamente le opinioni dell'Unione europea o dell'Agenzia Italiana per la Gioventù. Né l'Unione europea né l'amministrazione erogatrice possono esserne ritenute responsabili.",
+  "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+  "coverAlt": "Copertina di Odisseo Philosophorum: due figure in dialogo tra mare, architetture e raggi di sole.",
+  "coverWidth": 1400,
+  "coverHeight": 1400,
+  "emblem": "/assets/odisseo/finanziato-ue.png",
+  "feed": "https://anchor.fm/s/11816bc64/podcast/rss",
+  "episodes": [
+    {
+      "number": 1,
+      "slug": "partire-senza-volare",
+      "status": "pubblicata",
+      "title": "Partire senza volare",
+      "publishedAt": "2026-12-12T12:48:55Z",
+      "durationSeconds": 576,
+      "summary": "Il viaggio comincia a Catania, il 30 settembre 2026. La scelta di partire senza prendere un aereo apre una domanda: che cosa accade quando diamo tempo alle distanze, alle attese e agli incontri?",
+      "detail": "Sul treno, un dialogo con Sergio porta Gioele Pio Fragale a riflettere su cosa significhi viaggiare insieme e osservare le cose dal punto di vista dell’altro.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, prima puntata Partire senza volare.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "YouTube",
+      "spotifyVideoId": "43BEpoKylicoaf2ol9nsl9",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/embed/episode/43BEpoKylicoaf2ol9nsl9/video"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=mAKg-TFtnCo"
+        }
+      ],
+      "audio": [
+        {
+          "name": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/partire-senza-volare/id6846441144?i=1000807145112"
+        },
+        {
+          "name": "Pocket Casts",
+          "url": "https://pocketcasts.com/podcast/odisseo-philosophorum/bebe3820-d858-013f-067c-02ffe0ac0703/partire-senza-volare/15044391-bd03-4b2c-b7d7-54cd4786d072"
+        },
+        {
+          "name": "Deezer",
+          "url": "https://www.deezer.com/us/show/1003874192",
+          "note": "pagina del podcast"
+        }
+      ],
+      "transcript": "/assets/odisseo/partire-senza-volare-it.vtt",
+      "credits": [
+        "Con Gioele Pio Fragale e le voci originali delle persone incontrate.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ],
+      "photoCredits": [
+        {
+          "title": "Catania, piazza del Duomo.jpg",
+          "author": "Cayambe",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Catania,_piazza_del_Duomo.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "title": "Stazione di Catania Centrale 2024d.jpg",
+          "author": "Antony-22",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stazione_di_Catania_Centrale_2024d.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "title": "Stretto di Messina dal traghetto.jpg",
+          "author": "Chiaramodica",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stretto_di_Messina_dal_traghetto.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "title": "Piazza Maggiore -- Bologna --.jpg",
+          "author": "Vanni Lazzari",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Piazza_Maggiore_--_Bologna_--.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "title": "Altes Rathaus Göttingen 2019 ESE.jpg",
+          "author": "Hans G. Oberlack",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_G%C3%B6ttingen_2019_ESE.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "title": "Göttingen, der Gänseliesel-Brunnen.jpg",
+          "author": "Dguendel",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen,_der_G%C3%A4nseliesel-Brunnen.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "title": "Port of Patras - panoramio.jpg",
+          "author": "Michael Paraskevas",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Port_of_Patras_-_panoramio.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "title": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg",
+          "author": "A.Savin",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "description": "La prima puntata di Odisseo Philosophorum: da Catania in treno, un dialogo sul viaggio e sul punto di vista dell’altro. Video e trascrizione."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import {attachCookieNotice,assertNoUnmanagedTracking,assertNoticeOnce} from './c
 export const ENGINE_HREF='/assets/agora-design-engine.css?v=1';
 export const ENGINE_LINK='<link rel="stylesheet" href="'+ENGINE_HREF+'">';
 const ROOT='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
-const ALLOWED=/^\/(?:formazione|progetti|servizi|magazine|chi-siamo)(?:\/[a-z0-9-]+)?\/$|^\/(?:dialogo-socratico|tirocini|volontariato-esc|partecipa|contatti|trasparenza|privacy|accessibilita|sostienici)\/$/;
+const ALLOWED=/^\/progetti\/odisseo-philosophorum\/puntate\/[0-9]+-[a-z0-9-]+\/$|^\/(?:formazione|progetti|servizi|magazine|chi-siamo)(?:\/[a-z0-9-]+)?\/$|^\/(?:dialogo-socratico|tirocini|volontariato-esc|partecipa|contatti|trasparenza|privacy|accessibilita|sostienici)\/$/;
 export function publicEngineRoutes(xml){
  const routes=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).filter(x=>x.startsWith(ROOT+'/')).map(x=>x.slice(ROOT.length)).filter(x=>ALLOWED.test(x));
  return [...new Set([...routes,'/magazine/ricerca/'])];

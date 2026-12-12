@@ -2,7 +2,9 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {dirname} from 'node:path';
 import {renderSiteNavigation,SITE_NAV_CSS} from './ux-navigation.mjs';
 import {buildPeopleSection,buildPeopleProfilePages} from './people-pages.mjs';
-const keys=["association","method","projects","opportunities","contact","transparency","governance","home","whatsapp","identity"];
+import {attachEngine} from './apply-design-engine.mjs';
+import {buildOdisseo, ODISSEO_PATH} from './odisseo-pages.mjs';
+const keys=["association","method","projects","opportunities","contact","transparency","governance","home","whatsapp","identity","odisseo"];
 const D=Object.fromEntries(keys.map(key=>[key,JSON.parse(readFileSync('content/'+key+'.json','utf8'))]));
 const buildPages=function buildPages(D){
  const e=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
@@ -39,7 +41,7 @@ const buildPages=function buildPages(D){
   '/dialogo-socratico/':'Dialogo socratico in Sicilia: metodo e laboratori',
   '/progetti/':'Progetti Erasmus+ e cittadinanza',
   '/progetti/soda-labs/':'SODA-LABS: dialogo per la democrazia',
-  '/progetti/odisseo-philosophorum/':'Odisseo Philosophorum: DiscoverEU',
+  '/progetti/odisseo-philosophorum/':'Odisseo Philosophorum: progetto e videopodcast',
   '/tirocini/':'Tirocini universitari con Agorà',
   '/volontariato-esc/':'Volontariato ESC con Agorà',
   '/partecipa/':'Come partecipare ad Agorà',
@@ -48,10 +50,11 @@ const buildPages=function buildPages(D){
   '/privacy/':'Privacy e protezione dei dati',
   '/accessibilita/':'Accessibilità del sito Agorà'
  };
- const p=(path,title,desc,eyebrow,body)=>{
+ const p=(path,title,desc,eyebrow,body,options={})=>{
    const canonical=base+path;
    const leadPhoto=photographs[photoForPath[path]??(path.startsWith('/chi-siamo/')?2:0)];
    const theme=visualThemes[path]||'community';
+   const artwork=options.cover?{src:options.cover,alt:options.coverAlt,width:options.width,height:options.height}:leadPhoto;
    const heroVisual='<figure class="visual-cover-photo">'+picture(leadPhoto,false).replace('<img ','<img data-cinema-depth="0.10" ')+'<figcaption><span class="visual-photo-count">AGORÀ / VISIONI</span><span>'+e(leadPhoto.label)+'</span></figcaption></figure>';
 
    const sceneByTheme={
@@ -83,6 +86,7 @@ const buildPages=function buildPages(D){
    const seoTitle=(path==='/chi-siamo/gioele-pio-fragale/'?'Gioele Pio Fragale – Filosofo e formatore':pageSeoTitles[path]||title)+' | Agorà APS';
    const bc=[{'@type':'ListItem',position:1,name:'Agorà APS',item:base+'/'}];
    if(path.startsWith('/progetti/')&&path!=='/progetti/')bc.push({'@type':'ListItem',position:2,name:'Progetti',item:base+'/progetti/'});
+   if(options.episode)bc.push({'@type':'ListItem',position:3,name:'Odisseo Philosophorum',item:base+ODISSEO_PATH});
    if(isPerson)bc.push({'@type':'ListItem',position:2,name:'Chi siamo',item:base+'/chi-siamo/'});
    bc.push({'@type':'ListItem',position:bc.length+1,name:title,item:canonical});
    const schema=JSON.stringify({'@context':'https://schema.org','@graph':[
@@ -90,8 +94,10 @@ const buildPages=function buildPages(D){
     {'@type':'WebSite','@id':siteId,name:'Agorà APS',url:base+'/',inLanguage:'it-IT',publisher:{'@id':orgId}},
     {'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:bc},
     {'@type':isPerson?'ProfilePage':'WebPage','@id':canonical+'#pagina',url:canonical,name:title,description:desc,inLanguage:'it-IT',...(isPerson?{mainEntity:{'@id':canonical+'#persona'}}:{}),
-     isPartOf:{'@id':siteId},breadcrumb:{'@id':canonical+'#breadcrumb'},primaryImageOfPage:{'@type':'ImageObject',url:base+leadPhoto.src}}
+     isPartOf:{'@id':siteId},breadcrumb:{'@id':canonical+'#breadcrumb'},primaryImageOfPage:{'@type':'ImageObject',url:base+artwork.src}},
+    ...(options.schema||[])
    ]}).replace(/</g,'\\u003c');
+   const odisseoHero=options.odisseo?`<header class="od-hero"><div><p class="eyebrow">${e(eyebrow)}</p><h1>${e(title)}</h1><p class="od-tagline">${e(options.tagline)}</p>${options.heroMeta||''}<p class="lead">${e(desc)}</p><a class="od-action" href="${e(options.cta[0])}">${e(options.cta[1])} <span aria-hidden="true">↓</span></a></div><figure class="od-cover"><img src="${e(artwork.src)}" alt="${e(artwork.alt)}" width="${artwork.width}" height="${artwork.height}" decoding="async" fetchpriority="high"><figcaption>${e(options.credit)}</figcaption></figure></header>`:'';
    return `<!doctype html>
 <html lang="it"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -100,17 +106,17 @@ const buildPages=function buildPages(D){
 <title>${e(seoTitle)}</title><meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${canonical}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Agorà APS"><meta property="og:locale" content="it_IT"><meta property="og:title" content="${e(seoTitle)}"><meta property="og:description" content="${e(desc)}"><meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${base}${leadPhoto.src}"><meta property="og:image:alt" content="${e(leadPhoto.alt)}"><meta property="og:image:width" content="1300"><meta property="og:image:height" content="731">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(seoTitle)}"><meta name="twitter:description" content="${e(desc)}"><meta name="twitter:image" content="${base}${leadPhoto.src}">
+<meta property="og:image" content="${base}${artwork.src}"><meta property="og:image:alt" content="${e(artwork.alt)}"><meta property="og:image:width" content="${artwork.width||1300}"><meta property="og:image:height" content="${artwork.height||731}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(seoTitle)}"><meta name="twitter:description" content="${e(desc)}"><meta name="twitter:image" content="${base}${artwork.src}">
 <link rel="icon" type="image/png" href="/assets/agora_icon.png">
 <link rel="alternate" type="application/rss+xml" title="Agorà Magazine" href="/magazine/rss.xml">
 <link rel="stylesheet" href="/assets/sections.css?v=20261111"><link rel="stylesheet" href="/assets/people.css?v=20261122"><link rel="stylesheet" href="/assets/accessibility.css?v=20261111"><link rel="stylesheet" href="/assets/experience.css?v=20261111"><link rel="stylesheet" href="/assets/visual-story.css?v=20261111"><link rel="stylesheet" href="/assets/site-polish.css?v=20261112"><link rel="stylesheet" href="/assets/whatsapp-chat.css?v=20261112"><link rel="stylesheet" href="/assets/cinematic-system.css?v=20261113"><link rel="stylesheet" href="${SITE_NAV_CSS}">
 <script type="application/ld+json">${schema}</script><script defer src="/assets/a11y.js?v=20261111"></script><script defer src="/assets/experience.js?v=20261111"></script><script defer src="/assets/contact-form.js?v=20261111"></script><script defer src="/assets/whatsapp-chat.js?v=20261112"></script><script defer src="/assets/cinematic-system.js?v=20261113"></script>
-</head><body class="info-page cinema-system">
+${options.odisseo?'<link rel="stylesheet" href="/assets/odisseo/odisseo.css?v=2"><script defer src="/assets/odisseo/odisseo.js?v=2"></script>':''}</head><body class="info-page cinema-system">
 <a class="skip-link" href="#contenuto">Salta al contenuto</a>
 <header class="info-header"><div class="info-header-inner"><a class="info-brand" href="/" aria-label="Agorà APS, torna all'inizio"><img alt="" src="/assets/agora_icon.png" width="48" height="48"><span>Agorà APS<small>Scuola di Dialogo Socratico</small></span></a>${renderSiteNavigation(path,"info")}</div></header>
-<main class="info-main" id="contenuto"><nav class="info-breadcrumbs" aria-label="Percorso di navigazione"><a href="/">Home</a> / <span aria-current="page">${e(eyebrow)}</span></nav>
-<header class="info-hero visual-cover theme-${theme}"><div class="visual-cover-copy"><p class="eyebrow">${e(eyebrow)}</p><span class="visual-cover-number" aria-hidden="true">AG / 2026</span><h1>${e(title)}</h1><p class="lead">${e(desc)}</p><a class="visual-cover-explore" href="#approfondisci">Scopri di più <span aria-hidden="true">↘</span></a></div>${heroVisual}${sceneVisual}<span class="visual-cover-decor" aria-hidden="true">✳</span></header><div id="approfondisci" class="visual-story-body">${stagedBody}</div>${interlude}${visualGallery}</main>
+<main class="info-main" id="contenuto"><nav class="info-breadcrumbs${options.odisseo?' od-breadcrumbs':''}" aria-label="Percorso di navigazione"><a href="/">Home</a> / ${options.odisseo?'<a href="/progetti/">Progetti</a> / ':''}${options.back?'<a href="'+e(options.back)+'">Odisseo Philosophorum</a> / ':''}<span aria-current="page">${e(options.odisseo?title:eyebrow)}</span></nav>
+${odisseoHero||`<header class="info-hero visual-cover theme-${theme}"><div class="visual-cover-copy"><p class="eyebrow">${e(eyebrow)}</p><span class="visual-cover-number" aria-hidden="true">AG / 2026</span><h1>${e(title)}</h1><p class="lead">${e(desc)}</p><a class="visual-cover-explore" href="#approfondisci">Scopri di più <span aria-hidden="true">↘</span></a></div>${heroVisual}${sceneVisual}<span class="visual-cover-decor" aria-hidden="true">✳</span></header>`}<div id="approfondisci" class="visual-story-body">${options.odisseo?body:stagedBody}</div>${options.odisseo?'':interlude}${visualGallery}</main>
 <footer class="info-footer"><div class="info-footer-inner"><span>© 2026 Agorà APS</span><nav class="info-footer-links" aria-label="Informazioni e documenti"><a href="/magazine/">Magazine</a><a href="/sostienici/">Sostienici</a><a href="/trasparenza/">Trasparenza</a><a href="/privacy/">Privacy</a><a href="/accessibilita/">Accessibilità</a><a href="${runts}" rel="noopener noreferrer" target="_blank">RUNTS</a></nav><div class="accessibility-tools" aria-label="Preferenze di lettura"><button type="button" data-a11y="text" aria-pressed="false">A+ Testo</button><button type="button" data-a11y="contrast" aria-pressed="false">Contrasto</button></div></div></footer></body></html>\n`;
  };
  const A=D.association,M=D.method,P=D.projects,O=D.opportunities,C=D.contact,G=D.governance,W=D.whatsapp;
@@ -146,14 +152,13 @@ const buildPages=function buildPages(D){
  <section class="info-section"><h2>Perché il dialogo può sostenere la resilienza democratica</h2><p>Una democrazia ha bisogno non solo di regole, ma anche di persone capaci di confrontarsi, motivare le proprie scelte e riconoscere l'esistenza di opinioni diverse. Il dialogo socratico propone un esercizio di domande, ascolto e analisi delle ragioni: si parte da un'esperienza concreta e si prova a comprendere che cosa significhino termini come rispetto, partecipazione e responsabilità.</p><p>Il titolo completo del progetto, <em>Socratic Dialogue Labs for Democratic Resilience</em>, esprime questa direzione di lavoro. Non implica che attività, strumenti o risultati specifici siano già stati realizzati. Le informazioni aggiornate su eventi, partecipanti e materiali saranno pubblicate solo quando saranno disponibili elementi verificabili.</p></section>
  <section class="info-section"><h2>Un esempio di metodo, non un calendario annunciato</h2><p>Un possibile laboratorio può partire da una domanda come «Che cosa rende equa una decisione presa da un gruppo?». Attraverso esempi e controesempi i partecipanti possono esplorare criteri diversi, imparando a formulare obiezioni senza trasformare il confronto in contrapposizione personale. È un esempio illustrativo di <a href="/dialogo-socratico/">dialogo socratico</a>, non la descrizione di una sessione già svolta nel progetto.</p><p>Per conoscere lo stato delle attività, eventuali bandi o opportunità di collaborazione è preferibile chiedere all'associazione la documentazione aggiornata. Il programma Erasmus+ e le sue azioni sono consultabili sul <a href="https://erasmus-plus.ec.europa.eu/" target="_blank" rel="noopener noreferrer">portale ufficiale della Commissione europea</a>.</p><p>Per approfondire come passare da un bisogno educativo a obiettivi e indicatori, consulta la <a href="/servizi/progettazione-europea/">scheda di lavoro per la progettazione sociale ed europea</a>. È una risorsa formativa distinta dalle attività di SODA-LABS, non un risultato del progetto.</p></section>
  <section class="info-section"><a class="info-btn" href="${mailto("Informazioni SODA-LABS")}">Chiedi informazioni su SODA-LABS</a></section>`);
- pages["progetti/odisseo-philosophorum/index.html"]=p("/progetti/odisseo-philosophorum/","Odisseo Philosophorum – DiscoverEU Inclusione",
- "Viaggio filosofico-politico di Agorà APS per cinque giovani: mobilità europea, cittadinanza attiva e apprendimento non formale.","Erasmus+ KA155-YOU",`
+ Object.assign(pages,buildOdisseo({data:D.odisseo,e,base,renderPage:p,institutional:`
  <section class="info-section"><h2>Un viaggio che diventa formazione</h2><p>${e(P.featured.description)}</p><p>${e(P.journey.description)}</p>
  <dl><dt><strong>Codice progetto</strong></dt><dd>2026-1-IT03-KA155-YOU-000400338</dd><dt><strong>Periodo previsto</strong></dt><dd>30 settembre – 11 ottobre 2026</dd><dt><strong>Gruppo previsto</strong></dt><dd>Cinque giovani e due educatori accompagnatori</dd></dl>
  <p>La selezione risulta conclusa. Per informazioni sugli esiti e sugli eventuali atti accessibili, contatta Agorà; la riservatezza dei candidati viene tutelata.</p></section>
  <section class="info-section"><h2>Che cos'è DiscoverEU Inclusione?</h2><p>DiscoverEU Inclusione è un'azione Erasmus+ pensata per rendere più accessibili le esperienze di mobilità e di esplorazione europea ai giovani con minori opportunità. Un viaggio non è soltanto uno spostamento geografico: può diventare occasione per confrontare realtà culturali, conoscere luoghi e osservare differenti modalità di partecipazione civica.</p><p>Nel progetto Odisseo Philosophorum il tema del viaggio si intreccia con una prospettiva filosofico-politica. L'idea educativa è interrogare sul campo concetti come appartenenza, democrazia e cittadinanza, favorendo un apprendimento non formale attraverso l'esperienza.</p></section>
  <section class="info-section"><h2>Documenti e stato delle attività</h2><p>Il codice progetto e il periodo riportati sopra identificano la programmazione comunicata dall'associazione. Le date previste non costituiscono, da sole, prova che tutte le tappe siano state realizzate o che i risultati siano stati già diffusi. Per informazioni su esiti, report e materiali eventualmente pubblicabili occorre contattare Agorà.</p><p>L'associazione tutela la riservatezza dei giovani partecipanti e dei candidati: documentare il progetto non richiede pubblicare dati personali. Informazioni generali sul programma sono disponibili nel <a href="https://youth.europa.eu/discovereu_en" target="_blank" rel="noopener noreferrer">portale europeo DiscoverEU</a>.</p></section>
- <section class="info-section"><a class="info-btn" href="${mailto("Informazioni Odisseo Philosophorum")}">Contatta l'associazione</a></section>`);
+ <section class="info-section"><a class="info-btn" href="${mailto("Informazioni Odisseo Philosophorum")}">Contatta l'associazione</a></section>`}));
  pages["tirocini/index.html"]=p("/tirocini/","Tirocini universitari presso Agorà APS",
  "Percorsi di tirocinio, formazione e progettazione culturale con Agorà APS: atenei convenzionati, stato delle pratiche e modalità di accesso.","Tirocini e formazione",`
  <section class="info-section"><h2>Dallo studio all'esperienza</h2><p>${e(O.university.description)}</p>
@@ -220,19 +225,24 @@ const buildPages=function buildPages(D){
 const pages=buildPages(D);
 const site='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
 const previousDates=new Map();
+const previousOrder=[];
 try {
   const prior=readFileSync('sitemap.xml','utf8');
   for(const entry of prior.matchAll(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)){
     const date=entry[0].match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
+    previousOrder.push(entry[1]);
     if(date)previousDates.set(entry[1],date);
   }
 }catch(error){if(error.code!=='ENOENT')throw error;}
 const today=new Date().toISOString().slice(0,10);
-for(const [path,html] of Object.entries(pages)){
+for(const [path,raw] of Object.entries(pages)){
+  const html=attachEngine(raw);
   let previous;try{previous=readFileSync(path,'utf8')}catch(error){if(error.code!=='ENOENT')throw error;}
   if(previous!==html){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,html);previousDates.set(site+'/'+path.replace(/index\.html$/,''),today);}
 }
 const urls=[...new Set(['/','/formazione/','/formazione/il-libro-presente/','/formazione/generatore-domande-socratiche/','/formazione/palestra-pensiero-critico/','/progetti/agora-libera/','/progetti/agoghe-megara/','/servizi/','/servizi/consulenza-filosofica/','/servizi/coaching-orientativo/','/servizi/formazione-facilitazione/','/servizi/progettazione-europea/',...Object.keys(pages).map(path=>'/'+path.replace(/index\.html$/,''))])];
+const byPreviousOrder=new Map(previousOrder.map((url,i)=>[url,i]));
+urls.sort((a,b)=>(byPreviousOrder.get(site+a)??Infinity)-(byPreviousOrder.get(site+b)??Infinity)||0);
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(path=>'  <url><loc>'+site+path+'</loc>'+(previousDates.has(site+path)?'<lastmod>'+previousDates.get(site+path)+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n';
 writeFileSync('sitemap.xml',xml);
 console.log('Agorà: generate '+Object.keys(pages).length+' pagine autonome e sitemap.');
