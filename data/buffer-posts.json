@@ -458,6 +458,31 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-11T03:07:06.075Z"
       }
+    },
+    "che-cosa-significa-essere-cittadini-oggi": {
+      "facebook": {
+        "id": "6b1cb9c8e4127730e13a0971",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-12T03:04:45.885Z"
+      },
+      "instagram": {
+        "id": "6b1cb9ceeb81417f37e7c45a",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-12T03:04:56.603Z"
+      }
+    },
+    "che-cosa-significa-essere-cittadini-oggi-storia": {
+      "instagram": {
+        "id": "6b1cb9d9f30f22d706a22468",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-12T03:05:06.795Z"
+      }
     }
   }
 }
