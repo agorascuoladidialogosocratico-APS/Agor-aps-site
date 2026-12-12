@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
-    "sitemap_urls": 64,
-    "source": "GSC via OpenSEO 09/12/2026, nuova ispezione integrale 64/64",
+    "sitemap_urls": 66,
+    "source": "GSC via OpenSEO 12/12/2026, 66/66 sitemap sorgente",
     "services_public": 5,
-    "services_google_indexed": 0,
+    "services_google_indexed": 1,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "GSC rilevato non indicizzato al 09/12; HTTP 200 audit precedente",
+    "editorial_pilot_status": "GSC rilevato non indicizzato al 12/12; HTTP 200 audit storico 10/12",
     "backlinks_acquired_confirmed": 0,
-    "google_indexed": 30,
-    "google_discovered_not_indexed": 24,
-    "google_unknown": 10,
+    "google_indexed": 32,
+    "google_discovered_not_indexed": 29,
+    "google_unknown": 5,
     "gsc_final": {
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "clicks": 10,
-      "impressions": 45,
-      "ctr": 0.2222222222222222,
-      "previous_clicks": 5,
-      "previous_impressions": 44,
-      "previous_ctr": 0.11363636363636363
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "clicks": 9,
+      "impressions": 35,
+      "ctr": 0.2571428571428571,
+      "previous_clicks": 8,
+      "previous_impressions": 47,
+      "previous_ctr": 0.1702127659574468
     },
-    "sitemap_source_current_urls": 64
+    "sitemap_source_current_urls": 66
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -644,5 +644,22 @@
         "public_browser_verified": false
       }
     }
+  },
+  "cycle_2026_12_12": {
+    "report": "seo/reports/2026-12-12-supervisione-didattica.md",
+    "index": {
+      "total": 66,
+      "indexed": 32,
+      "discovered_not_indexed": 29,
+      "unknown": 5,
+      "services_indexed": 1
+    },
+    "generator": "discordant_discovered_once_unknown_twice",
+    "practice": "indexed",
+    "public_live_verified": false,
+    "ux_pr": 86,
+    "ux_ci": 48877447230,
+    "ux_ci_status": "success",
+    "next": "QA pubblico post-PR86, richiesta manuale Google per priorità non indicizzate; nessun altro sprint"
   }
 }
