@@ -654,20 +654,20 @@
       "unknown": 5,
       "services_indexed": 1
     },
-    "generator": "discordant_discovered_once_unknown_twice",
+    "generator": "discovered_not_indexed_latest_targeted_check_prior_discordance",
     "practice": "indexed",
     "public_live_verified": false,
     "ux_pr": 86,
     "ux_ci": 48877447230,
     "ux_ci_status": "success",
-    "next": "Verificare deploy PR87 e ancore Metodo, QA browser pubblico e CWV, richiesta Google manuale; nessun altro sprint",
+    "next": "Richiesta Google manuale per formazione/generatore/pilota e Metodo; QA browser pubblico e CWV; nessun reinvio IndexNow senza modifica, nessun altro sprint",
     "didactic_links": {
       "pr": 87,
       "head": "4ba0245d0fe92c52d93863fe417cce782134ebfb",
       "ci": 48951764918,
-      "status": "merged_ci_success_public_deploy_pending",
+      "status": "merged_ci_success_public_aggregate_verified_indexnow_submitted",
       "report": "seo/reports/2026-12-12-didattica-link-metodo.md",
-      "public_deploy_verified": false,
+      "public_deploy_verified": true,
       "merge": "ce416c6a40b14b1537c6a4ebf6848d61b81519bb",
       "ci_status": "success",
       "post_merge_ci": 48952987694,
@@ -678,9 +678,14 @@
         "links": 25
       },
       "after": {
-        "words": 1020,
-        "links": 25
-      }
+        "words": 1048,
+        "links": 27
+      },
+      "exact_live_anchors_verified": false,
+      "live_audit": "42fd183d-51b2-4c03-9dc4-c75734cb55e5",
+      "indexnow_submitted": 1,
+      "indexnow_skipped": 0,
+      "live_report": "seo/reports/2026-12-12-didattica-pr87-live.md"
     },
     "didactic_public_crawl": {
       "html": 7,
@@ -689,6 +694,13 @@
       "browser_public": false,
       "report": "seo/reports/2026-12-12-didattica-pr87-merge.md",
       "audit": "289d99f0-c1a2-447e-8dee-5d0621c85b53"
+    },
+    "targeted_gsc": {
+      "method": "indexed_last_crawl_2026-11-30",
+      "practice": "indexed",
+      "training": "discovered_not_indexed",
+      "generator": "discovered_not_indexed",
+      "pilot": "discovered_not_indexed"
     }
   }
 }
