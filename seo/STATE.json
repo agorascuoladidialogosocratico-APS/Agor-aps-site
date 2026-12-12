@@ -702,5 +702,25 @@
       "generator": "discovered_not_indexed",
       "pilot": "discovered_not_indexed"
     }
+  },
+  "citation_program": {
+    "date": "2026-12-12",
+    "standard": "seo/citation-standard.md",
+    "status": "standard_saved_pilot_draft",
+    "scope": "all public factual claims progressively; didactics first",
+    "sample_pages": 6,
+    "total_sitemap": 66,
+    "claim_coverage": null,
+    "pr": 88,
+    "head": "ec3316c0cfedf7dfcfb5578c3363ac049da7ab1e",
+    "ci": [
+      {
+        "id": 48960115525,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "report": "seo/reports/2026-12-12-fonti-didattica.md",
+    "next": "Validate PR88, then claim-level audit and public editorial criteria; preserve all constraints"
   }
 }
