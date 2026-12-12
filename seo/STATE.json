@@ -722,5 +722,21 @@
     ],
     "report": "seo/reports/2026-12-12-fonti-didattica.md",
     "next": "Validate PR88, then claim-level audit and public editorial criteria; preserve all constraints"
+  },
+  "privacy_program": {
+    "date": "2026-12-12",
+    "pr": 89,
+    "merge": "a942c1663c467778f73d2b4bc8ed1089d730951c",
+    "ci": [
+      48961246592,
+      48961363437
+    ],
+    "ci_status": "success",
+    "public_html": 68,
+    "optional_trackers_added": 0,
+    "public_deploy_verified": false,
+    "browser_source_qa": true,
+    "report": "seo/reports/2026-12-12-cookie-filosofici.md",
+    "next": "Verify public policy, JS and browser network, hosting/analytics configuration; no IndexNow until verified; reconcile PR88"
   }
 }
