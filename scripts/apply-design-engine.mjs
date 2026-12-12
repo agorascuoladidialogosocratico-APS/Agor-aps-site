@@ -2,7 +2,7 @@
 // Homepage intentionally excluded: existing single CSS bundle and book layout.
 import {readFileSync,writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
-import {attachCookieNotice,assertNoUnmanagedTracking} from './cookie-notice.mjs';
+import {attachCookieNotice,assertNoUnmanagedTracking,assertNoticeOnce} from './cookie-notice.mjs';
 export const ENGINE_HREF='/assets/agora-design-engine.css?v=1';
 export const ENGINE_LINK='<link rel="stylesheet" href="'+ENGINE_HREF+'">';
 const ROOT='https://agora-scuoladidialogosocraticoecittadinanzattiva.site';
@@ -20,11 +20,11 @@ export function applyDesignEngine(){
  const routes=publicEngineRoutes(readFileSync('sitemap.xml','utf8'));
  for(const route of routes){
   const path=route.slice(1)+'index.html',before=readFileSync(path,'utf8'),after=attachEngine(before);
-  assertNoUnmanagedTracking(after,path);
+  assertNoticeOnce(after,path);
   if(after!==before)writeFileSync(path,after);
  }
  for(const path of ['index.html','assets/risorse/laboratorio-socratico-kit-45-minuti/index.html']){
-  const before=readFileSync(path,'utf8'),after=attachCookieNotice(before);assertNoUnmanagedTracking(after,path);if(after!==before)writeFileSync(path,after);
+  const before=readFileSync(path,'utf8'),after=attachCookieNotice(before);assertNoticeOnce(after,path);if(after!==before)writeFileSync(path,after);
  }
  console.log('Agorà Design Engine: '+routes.length+' public internal pages; homepage bundle unchanged.');
  return routes;
