@@ -660,6 +660,14 @@
     "ux_pr": 86,
     "ux_ci": 48877447230,
     "ux_ci_status": "success",
-    "next": "QA pubblico post-PR86, richiesta manuale Google per priorità non indicizzate; nessun altro sprint"
+    "next": "QA pubblico post-PR86, richiesta manuale Google per priorità non indicizzate; nessun altro sprint",
+    "didactic_links": {
+      "pr": 87,
+      "head": "4ba0245d0fe92c52d93863fe417cce782134ebfb",
+      "ci": 48951764918,
+      "status": "draft_ci_in_progress_diff_verified",
+      "report": "seo/reports/2026-12-12-didattica-link-metodo.md",
+      "public_deploy_verified": false
+    }
   }
 }
