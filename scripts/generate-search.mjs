@@ -6,6 +6,7 @@ export const SEARCH_PATH='/magazine/ricerca/';
 const institution=new Set(['/chi-siamo/','/dialogo-socratico/','/tirocini/','/volontariato-esc/','/partecipa/','/contatti/','/trasparenza/','/privacy/','/accessibilita/','/sostienici/']);
 export const categories=Object.freeze({formazione:'Formazione e metodo',magazine:'Magazine',progetti:'Progetti e opportunità',servizi:'Servizi e collaborazioni',associazione:'Associazione e informazioni'});
 export function categoryOf(route){
+ if(/^\/progetti\/odisseo-philosophorum\/puntate\/[0-9]+-[a-z0-9-]+\/$/.test(route))return 'progetti';
  if(route===SEARCH_PATH||!/^\/[a-z0-9-]+\/(?:[a-z0-9-]+\/)?$/.test(route))return null;
  const root=route.split('/')[1];
  if(root==='formazione'||root==='magazine'||root==='progetti'||root==='servizi')return root;

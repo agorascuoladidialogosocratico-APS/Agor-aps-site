@@ -30,7 +30,9 @@ for(const path of institution){
  assert.ok(html.includes('/assets/cinematic-system.css?v='),'CSS missing on '+path);
  assert.ok(html.includes('/assets/cinematic-system.js?v='),'JS missing on '+path);
  assert.ok(html.includes('class="info-nav"'),'Navigation missing on '+path);
- assert.ok(html.includes('class="cinema-scene-art"'),'Layered scenery missing on '+path);
+ if(path==='progetti/odisseo-philosophorum'){
+  assert.ok(html.includes('class="od-cover"')&&html.includes('id="puntate"'),'Cover and episode archive required on '+path);
+ }else assert.ok(html.includes('class="cinema-scene-art"'),'Layered scenery missing on '+path);
  assert.ok(html.includes('id="approfondisci"'),'Original deep link must survive on '+path);
  assert.equal((html.match(/<h1\b/g)||[]).length,1,'Single real H1 required on '+path);
  for(const url of ['/chi-siamo/','/progetti/','/magazine/','/partecipa/','/contatti/']){
@@ -48,4 +50,4 @@ for(const file of ['magazine/index.html','magazine/criteri-editoriali/index.html
 assert.ok(read('magazine/index.html').includes('class="cinema-scene-art"'),'Magazine landing needs scenic art');
 for(const path of ['assets/cinematic-system.js','scripts/generate-pages.mjs','scripts/generate-magazine.mjs'])
  execFileSync(process.execPath,['--check',path],{stdio:'pipe'});
-console.log('Cinematic sitewide: 2 home bridges, 12 institution scenes, Magazine, preserved menus, progressive depth and accessible reduced-motion confirmed.');
+console.log('Cinematic sitewide: 2 home bridges, institutional scenes, podcast archive, Magazine, preserved menus, progressive depth and accessible reduced-motion confirmed.');

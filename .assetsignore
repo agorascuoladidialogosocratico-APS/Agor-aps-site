@@ -41,3 +41,6 @@ EMAIL-BIDIREZIONALE.md
 # Internal SEO operating state, not public website content
 seo/
 .agents/
+
+# Odisseo episode source can contain unpublished editorial drafts.
+content/odisseo.json
