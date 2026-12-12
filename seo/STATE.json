@@ -737,7 +737,7 @@
     "public_deploy_verified": true,
     "browser_source_qa": true,
     "report": "seo/reports/2026-12-12-cookie-filosofici.md",
-    "next": "Verify PR92 post CI, exact public footer/notice/episode and browser network/hosting; complete and adopt accountability records and provider terms; AIG written authorization before logo; reconcile PR88",
+    "next": "Verify exact public homepage footer and browser network/hosting; complete GDPR accountability and provider terms; archive authorization copy; reconcile PR88; no IndexNow until exact publication verified",
     "verification_level": "aggregate_http_policy_and_asset_not_runtime",
     "gdpr_pr91": {
       "merge": "a85a1e841db11e967c63de4b020c1ec0acf705be",
@@ -753,14 +753,28 @@
         49033280728,
         49033459117
       ],
-      "status": "merged_pre_ci_success_post_pending"
+      "status": "merged_ci_success"
     },
     "privacy_live": {
       "words": 1239,
       "audit": "e90120d4-ab17-40a5-a94b-cf7a286068ea",
       "exact_pr92_verified": false
     },
-    "eu_credit": "project_specific_footer_source_merged_AIG_logo_pending_permission",
-    "gdpr_report": "seo/reports/2026-12-12-gdpr-trasparenza-ue.md"
+    "eu_credit": "project_specific_footer_main_merged_AIG_authorization_user_confirmed_copy_unverified_asset_live",
+    "gdpr_report": "seo/reports/2026-12-12-gdpr-trasparenza-ue.md",
+    "footer_pr93": {
+      "merge": "d4cf5b1b8c73953aaaddf901fbcbc8bd988a7a87",
+      "ci": [
+        49042377194,
+        49042766749
+      ],
+      "ci_status": "success",
+      "browser_source_qa": true,
+      "logo_asset_http": 200,
+      "logo_audit": "822854ca-90ac-4948-b77c-1feb3aa2703b",
+      "homepage_exact_live_verified": false,
+      "authorization_document_verified": false,
+      "report": "seo/reports/2026-12-13-footer-aig.md"
+    }
   }
 }
