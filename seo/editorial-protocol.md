@@ -20,3 +20,6 @@ Avvio: 2026-12-02. Il titolare si occupa della digitalizzazione; questa pipeline
 7. Solo dopo conferma pubblica inviare nuovo URL via IndexNow; verificare Google Search Console separatamente. Preparare testi social e non cambiare stato di invio Buffer senza evidenze. Registrare tutto nel log e coda, incluse verifiche mancanti. Nessuna API o spesa nuova senza consenso.
 ## Regole di qualità
 Google: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content e https://developers.google.com/search/docs/essentials/spam-policies. Pubblicare per utilità reale, non per manipolare ranking; citare fonti in contesto e non confondere link in uscita con backlink. Valutare visite qualificate, impressioni, CTR, link acquisiti, richieste e citazioni verificate senza inventare metriche.
+
+## Standard di citazione — 12/12/2026
+Applicare [seo/citation-standard.md](citation-standard.md) a tutte le affermazioni fattuali sostanziali delle pagine pubbliche, progressivamente, didattica prima. Fonti direttamente consultate, link contestuali, attribuzione bibliografica, distinzione fra fatti, interpretazioni e proposte, evidenze istituzionali per attività effettive. Nessuna citazione artificiosa o promessa di ranking; nessuna modifica a vincoli e accessi. Outreach separato, solo collaborazioni autentiche.
