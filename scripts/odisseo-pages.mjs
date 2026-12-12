@@ -102,15 +102,10 @@ export function buildOdisseo({data, e, base, renderPage, institutional}) {
     pages[route.slice(1)+'index.html']=renderPage(route,ep.title,ep.description,'Puntata '+episodeNo(ep)+' · '+title,`
     <div class="od-layout">
       <section id="video" class="info-section od-watch" aria-labelledby="od-watch"><h2 id="od-watch">Guarda la puntata</h2>
-        ${mobileVideo?`<p>Apri il video completo su ${e(mobileVideo.name)}. Sui telefoni il video si guarda sulla piattaforma, senza un player incorporato nella pagina.</p>
+        ${mobileVideo?`<p>Apri il video completo su ${e(mobileVideo.name)}. Il video si guarda sulla piattaforma, senza un player incorporato nella pagina.</p>
         <p><a class="od-action" data-od-video-link href="${e(mobileVideo.url)}">Guarda su ${e(mobileVideo.name)} <span aria-hidden="true">↗</span></a></p>`:''}
-        <div class="od-player-shell" data-od-shell>
-          <div class="od-player" data-od-player data-embed="${e(embed)}" data-title="Video Spotify: ${e(ep.title)}" hidden>
-            <p data-od-player-note>Il player incorporato si collega a Spotify solo quando lo carichi. Il video non parte in automatico.</p>
-            <button type="button" class="od-action" data-od-activate>Carica il player Spotify</button>
-          </div>
-          ${videoLinks.length?`<div class="od-wide-video"><h3>Altre opzioni video</h3>${platforms(videoLinks)}</div>`:''}
-        </div>
+        <p>La riproduzione avviene sulla piattaforma esterna scelta. Non carichiamo il player incorporato: prima di proseguire consulta l’<a href="https://www.spotify.com/it/legal/privacy-policy/">informativa di Spotify</a> o quella del servizio prescelto.</p>
+        ${videoLinks.length?`<div class="od-wide-video"><h3>Altre opzioni video</h3>${platforms(videoLinks)}</div>`:''}
         <h3>Ascolta solo l’audio</h3>${platforms(ep.audio)}
       </section>
       <section class="info-section" aria-labelledby="od-syn"><h2 id="od-syn">Di cosa parla</h2><p>${e(ep.summary)}</p><p>${e(ep.detail)}</p></section>

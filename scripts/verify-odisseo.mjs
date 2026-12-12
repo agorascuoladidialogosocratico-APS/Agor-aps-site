@@ -20,7 +20,8 @@ for(const ep of releases){
  assert.ok(page.includes('datetime="'+ep.publishedAt+'"'));
  assert.match(page, /"@type":"PodcastEpisode"/);
  assert.match(page, /"@type":"VideoObject"/);
- assert.doesNotMatch(page, /<iframe/i);
+ assert.doesNotMatch(page, /<iframe|data-od-player|data-od-activate/i);
+ assert.ok(page.includes("informativa di Spotify"));
  assert.ok(page.includes('/assets/agora-cookie.js?v='));
  assert.ok(page.includes('href="'+ep.transcript+'" download'));
 }
