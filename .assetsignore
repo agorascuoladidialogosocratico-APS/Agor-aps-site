@@ -44,3 +44,7 @@ seo/
 
 # Odisseo episode source can contain unpublished editorial drafts.
 content/odisseo.json
+
+# Coding-agent instructions are not public assets.
+AGENTS.md
+**/.agents/**

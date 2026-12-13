@@ -23,9 +23,11 @@
   root.classList.add('js');
 
   function setIndex(open, focusButton = false) {
+    // Restore focus before hiding its current container (keyboard and CMS updates).
+    const restoreFocus = !open && (focusButton || index.contains(document.activeElement));
+    if (restoreFocus) indexButton.focus({preventScroll: true});
     index.classList.toggle('is-open', open);
     indexButton.setAttribute('aria-expanded', String(open));
-    if (focusButton) indexButton.focus();
   }
   indexButton.addEventListener('click', () => setIndex(indexButton.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('click', event => {
