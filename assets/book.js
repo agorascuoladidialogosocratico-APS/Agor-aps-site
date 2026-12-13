@@ -137,9 +137,11 @@
     if (target.id !== page.id) target.scrollIntoView({block:'nearest',behavior:'instant'});
   });
   document.addEventListener('keydown', event => {
+    if (event.defaultPrevented || event.isComposing) return;
     if (event.key === 'Escape') { if(indexButton.getAttribute('aria-expanded') === 'true')setIndex(false, true); return; }
     if (indexButton.getAttribute('aria-expanded') === 'true' || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (event.target.closest('input,textarea,select,button,a,summary,[contenteditable="true"]')) return;
+    const target = event.target;
+    if (target?.isContentEditable || target?.closest?.('input,textarea,select,button,a,summary,[role="textbox"],[role="combobox"],[role="slider"],[role="spinbutton"],[role="listbox"],[role="tab"],[role="menuitem"],[role="grid"],audio[controls],video[controls]')) return;
     if (event.key === 'ArrowRight' && current < pages.length - 1) {event.preventDefault();go(current + 1);}
     if (event.key === 'ArrowLeft' && current > 0) {event.preventDefault();go(current - 1);}
   });
