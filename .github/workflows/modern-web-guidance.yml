@@ -1,0 +1,72 @@
+name: Modern Web Guidance audit
+
+on:
+  pull_request:
+    paths:
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - '**.mjs'
+      - '.github/workflows/modern-web-guidance.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '25 6 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mwg-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare tracked frontend source
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, shutil, subprocess
+          dest = pathlib.Path(os.environ['RUNNER_TEMP']) / 'mwg-source'
+          dest.mkdir(parents=True, exist_ok=True)
+          excluded = {'.github', '.agents', '.openai', 'node_modules', 'scripts', 'src', 'migrations', 'qa', 'seo'}
+          count = 0
+          for name in subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0'):
+              if not name:
+                  continue
+              p = pathlib.Path(name)
+              if set(p.parts) & excluded or p.suffix.lower() not in {'.html', '.css', '.js', '.mjs'} or p.name == 'agora-home.css' or p.name.endswith('.min.js'):
+                  continue
+              if not p.is_file() or p.is_symlink():
+                  continue
+              target = dest / p
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(p, target)
+              count += 1
+          print(f'Frontend files included: {count}')
+          if not count:
+              raise SystemExit('No frontend source files found')
+          PY
+      - name: Run official legacy scan
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/mwg-report"
+          cd "$RUNNER_TEMP"
+          npx --yes modern-web-guidance@1.0.4 legacy-scan mwg-source --json > mwg-report/legacy-scan.json
+          python3 -m json.tool mwg-report/legacy-scan.json > /dev/null
+      - name: Upload scan report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: modern-web-guidance-report
+          path: ${{ runner.temp }}/mwg-report/legacy-scan.json
+          if-no-files-found: warn
+          retention-days: 14
