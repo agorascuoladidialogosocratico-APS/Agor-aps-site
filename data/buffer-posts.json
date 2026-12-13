@@ -483,6 +483,31 @@
         "channelId": "6af5173962b70b94b0001ce9",
         "at": "2026-12-12T03:05:06.795Z"
       }
+    },
+    "viaggiare-non-basta-cambiare-sguardo-filosofia": {
+      "facebook": {
+        "id": "6b1dfa66cc218f1d977a6403",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5165b62b70b94b00015eb",
+        "at": "2026-12-13T01:52:43.792Z"
+      },
+      "instagram": {
+        "id": "6b1dfa6c74fb133409267fb2",
+        "mode": "now",
+        "status": "sending",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-13T01:52:54.531Z"
+      }
+    },
+    "viaggiare-non-basta-cambiare-sguardo-filosofia-storia": {
+      "instagram": {
+        "id": "6b1dfa7757640054284dc711",
+        "mode": "now",
+        "status": "sent",
+        "channelId": "6af5173962b70b94b0001ce9",
+        "at": "2026-12-13T01:53:03.569Z"
+      }
     }
   }
 }
