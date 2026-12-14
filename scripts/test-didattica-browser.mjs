@@ -43,9 +43,22 @@ assert.deepEqual(homeCards,homeTargets,'Eight homepage pathways');
 console.log('UX navigation: 11 standalone pages, '+uxLinks.length+' ordered real routes, and eight homepage pathways passed.');
 const sitemap=await readFile('sitemap.xml','utf8');
 const sitemapRoutes=[...sitemap.matchAll(/<loc>https:\/\/agora-scuoladidialogosocraticoecittadinanzattiva\.site([^<]+)<\/loc>/g)].map(m=>m[1]);
-const families={info:0,mag:0};
+const families={info:0,mag:0,sassolini:0};
+const sassoliniBase='/progetti/odisseo-philosophorum/sette-sassolini/';
+const sassoliniRoutes=sitemapRoutes.filter(route=>route.startsWith(sassoliniBase));
+const handbookPages=['','01-partire/','02-muoversi/','03-parole/','04-partecipare/','05-guardare/','06-quattro-carte/','07-restituire/'];
+assert.deepEqual(new Set(sassoliniRoutes),new Set(handbookPages.map(x=>sassoliniBase+x)));
 for(const route of sitemapRoutes){
  const html=await readFile(route.slice(1)+'index.html','utf8');
+ if(route.startsWith(sassoliniBase)){
+  families.sassolini++;
+  assert.ok(html.includes('rel="canonical" href="https://agora-scuoladidialogosocraticoecittadinanzattiva.site'+route+'"'));
+  assert.ok(html.includes("connect-src 'none'")&&html.includes("form-action 'none'"));
+  assert.ok(html.includes('id="contenuto"')&&html.includes('/assets/odisseo/sassolini-guide.css'));
+  assert.ok(!/<(?:iframe|form)\b/i.test(html));
+  if(route!==sassoliniBase)assert.ok(html.includes('id="carta"')&&html.includes('data-question'));
+  continue;
+ }
  const family=html.includes('class="info-page cinema-system"')?'info':html.includes('class="mag-body cinema-system"')?'mag':null;
  if(!family)continue;
  families[family]++;
@@ -53,7 +66,7 @@ for(const route of sitemapRoutes){
  assert.ok(html.includes('href="'+SITE_NAV_CSS+'"'),route+' stylesheet');
 }
 assert.ok(families.info>=19&&families.mag>=35,'Generated pages must not disappear');
-assert.equal(sitemapRoutes.length,1+uxRoutes.length+standaloneRoutes.length+families.info+families.mag,'All sitemap pages covered by UX contract');
+assert.equal(sitemapRoutes.length,1+uxRoutes.length+standaloneRoutes.length+families.info+families.mag+families.sassolini,'All sitemap pages covered by UX contract');
 await readFile(siteNavCss.slice(1));
 console.log('UX generated navigation contract: '+JSON.stringify(families)+'; '+uxLinks.length+' destinations on every generated page.');
 const catalogue=await readFile('magazine/ricerca/index.html','utf8');
@@ -100,7 +113,7 @@ assert.equal(recommendResources(sample)[0].url,'/formazione/palestra-pensiero-cr
 assert.ok(renderDiscover({slug:'empty',topics:[]},[]).includes('Non ci sono ancora letture'));
 console.log('Discover: '+discoverPosts.length+' article sections, '+readingLinks+' related reading links, '+practicalLinks+' practical links, '+withoutRelated+' without common topics; no duplicates/self-links.');
 const engineRoutes=publicEngineRoutes(sitemap);
-assert.equal(engineRoutes.length,sitemapRoutes.length,'65 internal sitemap pages plus search');
+assert.equal(engineRoutes.length,sitemapRoutes.length-families.sassolini,'Shared engine covers the site except isolated, no-tracking handbook routes');
 assert.ok(!engineRoutes.includes('/'));
 assert.ok(!home.includes(ENGINE_HREF),'Home retains existing single stylesheet');
 for(const route of engineRoutes){
