@@ -79,6 +79,7 @@ export function buildOdisseo({data, e, base, renderPage, institutional}) {
       <section id="puntate" class="info-section od-archive" aria-labelledby="od-archive"><h2 id="od-archive">Archivio delle puntate</h2>
       ${published.length?`<ol>${published.map(ep=>`<li><article><h3><a href="${pathFor(ep)}">${e(ep.title)}</a></h3>${meta(ep)}<p>${e(ep.summary)}</p></article></li>`).join('')}</ol>`:'<p>Non ci sono ancora puntate pubblicate.</p>'}
       <p><a href="${e(feed)}">Segui il podcast tramite feed RSS (audio)</a></p></section>
+      <section class="info-section" aria-labelledby="od-sassolini"><p class="eyebrow">Il manuale interattivo</p><h2 id="od-sassolini">Sette sassolini nella scarpa</h2><p>Sette prove tra viaggio, parole e partecipazione. Da fare online oppure su carta, senza account.</p><p><a class="od-action" href="${ODISSEO_PATH}sette-sassolini/">Apri le sette tappe <span aria-hidden="true">→</span></a></p></section>
       ${institutional.trim()}
       ${funding()}
     </div>`, {
