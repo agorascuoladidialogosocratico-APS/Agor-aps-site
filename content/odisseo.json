@@ -115,6 +115,44 @@
         }
       ],
       "description": "La prima puntata di Odisseo Philosophorum: da Catania in treno, un dialogo sul viaggio e sul punto di vista dell’altro. Video e trascrizione."
+    },
+    {
+      "number": 2,
+      "slug": "le-parole-e-le-etichette",
+      "status": "pubblicata",
+      "title": "Le parole e le etichette",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "durationSeconds": 1539,
+      "summary": "Che cosa cambia quando una parola attraversa una lingua? A Gottinga, Gioele Pio Fragale incontra Stefan Klingner per parlare delle etichette della filosofia e di quello che accade quando traduciamo.",
+      "detail": "La conversazione passa per «Evocare», una poesia letta in italiano, inglese e tedesco. La stessa parola può richiamare cose diverse a chi parla e a chi ascolta: tradurre è anche un modo per accorgersene.",
+      "description": "A Gottinga, Gioele Pio Fragale dialoga con Stefan Klingner sulle etichette della filosofia e sulla traduzione. Video integrale e sottotitoli italiani.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina di Odisseo Philosophorum: due figure in dialogo tra mare, architetture e raggi di sole.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "4SFQULjWxLoEWm5CftAfFw",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/4SFQULjWxLoEWm5CftAfFw"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=y4l__ulT8TY"
+        }
+      ],
+      "audio": [
+        {
+          "name": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/it/podcast/le-parole-e-le-etichette/id6846441144?i=1000807390190"
+        }
+      ],
+      "transcript": "/assets/odisseo/le-parole-e-le-etichette-it.vtt",
+      "credits": [
+        "Con Gioele Pio Fragale e Stefan Klingner.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
