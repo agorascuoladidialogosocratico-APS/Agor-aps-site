@@ -130,6 +130,17 @@ console.log('Design Engine: '+engineRoutes.length+' public internal pages, one l
 
 
 
+const travelGame='/progetti/odisseo-philosophorum/gioco/';
+const travelHtml=await readFile(travelGame.slice(1)+'index.html','utf8');
+assert.ok(travelHtml.includes("connect-src 'none'")&&travelHtml.includes("form-action 'none'"));
+assert.ok(!/<(?:iframe|form)\b/i.test(travelHtml));
+assert.ok(travelHtml.includes('value="it"')&&travelHtml.includes('value="en"')&&travelHtml.includes('value="de"'));
+for(const ext of ['viaggio.css','viaggio.js','rotte.js']) await readFile(travelGame.slice(1)+ext);
+for(const parent of ['progetti/odisseo-philosophorum/index.html','progetti/odisseo-philosophorum/sette-sassolini/index.html']) {
+ const html=await readFile(parent,'utf8');
+ assert.ok(html.includes('href="'+travelGame+'"')||html.includes('href="../gioco/"'),parent+' links to game');
+}
+
 if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
  console.log('Browser QA: opt-in locally via AGORA_BROWSER_QA=1; mandatory in GitHub Actions.');
  process.exit(0);
@@ -137,7 +148,7 @@ if(process.env.GITHUB_ACTIONS!=='true'&&process.env.AGORA_BROWSER_QA!=='1'){
 const chrome=[process.env.CHROME_BIN,'google-chrome','chromium','chromium-browser'].filter(Boolean).find(x=>spawnSync(x,['--version'],{stdio:'ignore'}).status===0);
 assert.ok(chrome,'Chromium or Chrome required for browser QA');
 const root=resolve('.');
-const routes=new Set(['/magazine/platone-lachete-coraggio/','/magazine/inclusione-non-basta-invitare-bisogna-rendere-possibile/',SEARCH_PATH,'/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
+const routes=new Set([travelGame,...['viaggio.css','viaggio.js','rotte.js'].map(x=>travelGame+x),'/magazine/platone-lachete-coraggio/','/magazine/inclusione-non-basta-invitare-bisogna-rendere-possibile/',SEARCH_PATH,'/','/chi-siamo/',...uxRoutes,...standaloneRoutes,...siteSample,siteNavCss,uxCss,'/assets/socratic-generator-v2.js','/assets/critical-thinking-v1.js','/assets/agora_icon.png','/assets/agora_dialogo.webp','/assets/fonts/newsreader.woff2','/assets/fonts/dm-sans.woff2']);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.woff2':'font/woff2','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 const server=createServer(async(req,res)=>{
  const path=new URL(req.url,'http://127.0.0.1').pathname;
@@ -168,6 +179,39 @@ try{
  const choose=(id,value)=>ev('(()=>{let e=document.getElementById('+JSON.stringify(id)+');e.value='+JSON.stringify(value)+';e.dispatchEvent(new Event("change",{bubbles:true}));return true;})()');
  const view=width=>cdp('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
  const checkLayout=async(label)=>{for(const width of [320,375,390,768,1280]){await view(width);const layout=await ev('({width:innerWidth,scroll:document.documentElement.scrollWidth})');assert.ok(layout.scroll<=layout.width+1,label+' overflow at '+width+': '+JSON.stringify(layout));}console.log(label+': no horizontal overflow at 320/375/390/768/1280 px');};
+
+ await view(390);
+ await navigate(travelGame,'!document.getElementById("locale").hidden');
+ await checkLayout('Odisseo travel game start');
+ await click('forward');
+ assert.equal(await ev('document.activeElement.id'),'titolo');
+ assert.equal(await ev('document.getElementById("forward").disabled'),true);
+ await ev('document.querySelector(".choice").focus();true');
+ await cdp('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
+ await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
+ assert.equal(await ev('document.querySelector(".choice").getAttribute("aria-pressed")'),'true');
+ await choose('lang','en');
+ assert.equal(await ev('document.documentElement.lang'),'en');
+ assert.equal(await ev('document.getElementById("titolo").textContent'),'Leaving the harbour');
+ assert.equal(await ev('document.querySelector(".choice").getAttribute("aria-pressed")'),'true');
+ await choose('lang','de');
+ assert.equal(await ev('document.documentElement.lang'),'de');
+ for(let i=0;i<7;i++){
+  await ev('document.querySelector(".choice:last-child").click();true');
+  assert.equal(await ev('document.getElementById("result").hidden'),false);
+  await click('forward');
+ }
+ assert.equal(await ev('document.getElementById("titolo").textContent'),'Das Tagebuch von Ithaka');
+ assert.equal(await ev('document.querySelectorAll("#journal li").length'),7);
+ assert.equal(await ev('Array.from(document.querySelectorAll("#tokens li")).reduce((n,li)=>n+Number(li.textContent.split(": ")[1]),0)'),7);
+ await checkLayout('Odisseo travel game journal');
+ await click('back');await click('back');
+ await ev('document.querySelector(".choice").click();true');await click('forward');
+ assert.equal(await ev('document.getElementById("forward").disabled'),true);
+ await ev('document.querySelector(".choice").click();true');await click('forward');await click('forward');
+ assert.equal(await ev('document.querySelectorAll("#journal li").length'),0);
+ assert.equal(await ev('document.getElementById("titolo").textContent'),'Europa ohne Flugzeug');
+ console.log('Odisseo travel game: three languages, seven scenes, feedback, journal, keyboard, revision and restart passed.');
 
  // Shared navigation uses native anchors (no JS dependence). Test the actual
  // stylesheet, target sizes, layout and focus across four separate templates.
