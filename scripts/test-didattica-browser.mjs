@@ -56,7 +56,17 @@ for(const route of sitemapRoutes){
   assert.ok(html.includes("connect-src 'none'")&&html.includes("form-action 'none'"));
   assert.ok(html.includes('id="contenuto"')&&html.includes('/assets/odisseo/sassolini-guide.css'));
   assert.ok(!/<(?:iframe|form)\b/i.test(html));
-  if(route!==sassoliniBase)assert.ok(html.includes('id="carta"')&&html.includes('data-question'));
+  if(route!==sassoliniBase) {
+   assert.ok(html.includes('id="carta"'),route+' printable anchor');
+   if(route===sassoliniBase+'bussola-del-viaggio/')assert.ok(html.includes('data-question'));
+   else {
+    assert.ok(html.includes('data-play')&&html.includes('/assets/odisseo/sassolini-scene.js'),route+' progressive interaction');
+    assert.equal([...html.matchAll(/data-scene="[0-3]"/g)].length,4,route+' four steps');
+    assert.equal([...html.matchAll(/data-reveal="[01]"/g)].length,2,route+' two perspectives');
+    for(const action of ['data-end="keep"','data-end="change"','data-restart','<noscript>','class="play-archive"'])assert.ok(html.includes(action),route+' '+action);
+    assert.ok(!html.includes('data-question'),route+' no legacy quiz controls');
+   }
+  }
   continue;
  }
  const family=html.includes('class="info-page cinema-system"')?'info':html.includes('class="mag-body cinema-system"')?'mag':null;
