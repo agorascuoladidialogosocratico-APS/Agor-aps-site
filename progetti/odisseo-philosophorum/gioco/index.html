@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gioca a Europa senza volare: sette tappe a bivi ispirate al viaggio europeo di Odisseo Philosophorum, in italiano, inglese e tedesco.">
+<meta name="theme-color" content="#183638">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<link rel="canonical" href="https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/odisseo-philosophorum/gioco/">
+<title>Europa senza volare | Odisseo Philosophorum</title>
+<link rel="stylesheet" href="./viaggio.css?v=1">
+<script defer src="./rotte.js?v=1"></script>
+<script defer src="./viaggio.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#titolo" id="skip">Vai al gioco</a>
+<div class="shell">
+<header class="top">
+<a class="brand" href="../">Odisseo<br> <span>Philosophorum</span></a>
+<div class="locale" id="locale" hidden><label class="sr" id="langLabel" for="lang">Lingua</label><select id="lang"><option value="it" lang="it">Italiano</option><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option></select></div>
+</header>
+<main>
+<div class="grid">
+<aside class="atlas" id="atlas" aria-labelledby="atlTitle">
+<div class="print"><img src="/assets/odisseo/odisseo-philosophorum-cover.jpg" width="1400" height="1400" fetchpriority="high" id="art" alt="Illustrazione originale di Odisseo Philosophorum"><span class="atlas-caption" id="atlTitle">Quaderno di rotta</span></div>
+<ol class="cities" id="cities">
+<li>Catania</li><li>Göttingen</li><li id="athens">Atene</li><li id="ithaca">Itaca <span>· simbolica</span></li>
+</ol>
+</aside>
+<section class="paper" aria-labelledby="titolo">
+<div class="band"><span id="flag">Avventura narrativa</span><span id="coords" aria-hidden="true">37.50° N</span></div>
+<h1 tabindex="-1" id="titolo">Europa senza volare</h1>
+<p class="intro" id="story">Da Catania a Gottinga e Atene. Sette decisioni per attraversare l’Europa e tornare con qualcosa da condividere.</p>
+<ol hidden class="steps" id="steps"></ol>
+<div id="choices"></div>
+<div class="result" id="result" hidden><p class="stamp" id="stamp"></p><p id="effect"></p></div>
+<section id="mission" hidden aria-labelledby="missionTitle"><h2 id="missionTitle"></h2><p id="missionText"></p><ul id="tokens" class="tokens"></ul></section>
+<div class="actions" id="actions" hidden><button type="button" class="secondary" id="back" hidden></button><button type="button" class="primary" id="forward"></button></div>
+<details id="log" hidden><summary id="logTitle">Diario delle scelte</summary><ol id="journal"></ol></details>
+<p class="note" id="note">Scenari immaginari ispirati al progetto reale. Itaca è una tappa simbolica.</p>
+<noscript><p>Attiva JavaScript per giocare. Puoi comunque aprire <a href="../sette-sassolini/">gli esercizi del manuale</a>.</p></noscript>
+</section>
+</div>
+</main>
+<footer>
+<nav aria-label="Odisseo Philosophorum"><a href="../" id="project">Il progetto e il videopodcast</a><a href="../sette-sassolini/" id="guide">Gli esercizi del manuale</a></nav>
+<p lang="it">Logo di Odisseo Philosophorum disegnato dalla partecipante Giada Mantini.</p>
+<p>Erasmus+ · DiscoverEU Inclusione · 2026-1-IT03-KA155-YOU-000400338</p>
+<div class="marks"><img src="/assets/odisseo/finanziato-ue.png" alt="Finanziato dall’Unione europea" width="1200" height="255" loading="lazy"><img src="/assets/logo_agora_badge.png" alt="Agorà APS" loading="lazy"><img src="/assets/istituzionali/logo-aig-positivo.png" alt="Agenzia Italiana per la Gioventù" loading="lazy"></div>
+<p lang="it">Finanziato dall’Unione europea. Le opinioni espresse appartengono tuttavia al solo o ai soli autori e non riflettono necessariamente le opinioni dell’Unione europea o dell’Agenzia Italiana per la Gioventù. Né l’Unione europea né l’amministrazione erogatrice possono esserne ritenute responsabili.</p>
+</footer>
+</div>
+</body>
+</html>

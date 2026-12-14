@@ -80,6 +80,7 @@ export function buildOdisseo({data, e, base, renderPage, institutional}) {
       ${published.length?`<ol>${published.map(ep=>`<li><article><h3><a href="${pathFor(ep)}">${e(ep.title)}</a></h3>${meta(ep)}<p>${e(ep.summary)}</p></article></li>`).join('')}</ol>`:'<p>Non ci sono ancora puntate pubblicate.</p>'}
       <p><a href="${e(feed)}">Segui il podcast tramite feed RSS (audio)</a></p></section>
       <section class="info-section" aria-labelledby="od-sassolini"><p class="eyebrow">Il manuale interattivo</p><h2 id="od-sassolini">Sette sassolini nella scarpa</h2><p>Sette prove tra viaggio, parole e partecipazione. Da fare online oppure su carta, senza account.</p><p><a class="od-action" href="${ODISSEO_PATH}sette-sassolini/">Apri le sette tappe <span aria-hidden="true">→</span></a></p></section>
+      <section class="info-section" aria-labelledby="od-gioco"><p class="eyebrow">Avventura narrativa · IT / EN / DE</p><h2 id="od-gioco">Europa senza volare</h2><p>Sette decisioni, da Catania a Göttingen e Atene. Gioca nel browser e scopri che cosa riporti nel tuo diario di viaggio.</p><p><a class="od-action" href="${ODISSEO_PATH}gioco/">Gioca a Europa senza volare <span aria-hidden="true">→</span></a></p></section>
       ${institutional.trim()}
       ${funding()}
     </div>`, {
