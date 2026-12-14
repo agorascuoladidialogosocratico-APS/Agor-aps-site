@@ -46,7 +46,7 @@ const sitemapRoutes=[...sitemap.matchAll(/<loc>https:\/\/agora-scuoladidialogoso
 const families={info:0,mag:0,sassolini:0};
 const sassoliniBase='/progetti/odisseo-philosophorum/sette-sassolini/';
 const sassoliniRoutes=sitemapRoutes.filter(route=>route.startsWith(sassoliniBase));
-const handbookPages=['','01-partire/','02-muoversi/','03-parole/','04-partecipare/','05-guardare/','06-quattro-carte/','07-restituire/'];
+const handbookPages=['','01-partire/','02-muoversi/','03-parole/','04-partecipare/','05-guardare/','06-quattro-carte/','07-restituire/','bussola-del-viaggio/'];
 assert.deepEqual(new Set(sassoliniRoutes),new Set(handbookPages.map(x=>sassoliniBase+x)));
 for(const route of sitemapRoutes){
  const html=await readFile(route.slice(1)+'index.html','utf8');
