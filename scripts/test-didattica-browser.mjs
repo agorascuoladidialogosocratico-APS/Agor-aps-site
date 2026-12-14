@@ -187,8 +187,8 @@ try{
  assert.equal(await ev('document.activeElement.id'),'titolo');
  assert.equal(await ev('document.getElementById("forward").disabled'),true);
  await ev('document.querySelector(".choice").focus();true');
- await cdp('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
- await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
+ await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',text:' ',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+ await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
  assert.equal(await ev('document.querySelector(".choice").getAttribute("aria-pressed")'),'true');
  await choose('lang','en');
  assert.equal(await ev('document.documentElement.lang'),'en');
