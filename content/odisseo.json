@@ -153,6 +153,44 @@
         "Con Gioele Pio Fragale e Stefan Klingner.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 3,
+      "slug": "il-viaggio-cambia-una-persona",
+      "status": "pubblicata",
+      "title": "Il viaggio cambia una persona?",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "durationSeconds": 1067,
+      "summary": "Per le strade di Gottinga, la stessa domanda passa da una persona all’altra: viaggiare ci cambia?",
+      "detail": "Sei conversazioni raccontano come si impara incontrando gli altri, che cosa significa sentirsi stranieri e perché la meta, a volte, non è la parte più importante.",
+      "description": "Sei conversazioni per le strade di Gottinga sul viaggio, l’incontro e il sentirsi stranieri. Video integrale e sottotitoli italiani.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina di Odisseo Philosophorum: due figure in dialogo tra mare, architetture e raggi di sole.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "4NBYpx7SDS9OU6Nt9Ch91i",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/4NBYpx7SDS9OU6Nt9Ch91i"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=7S2LsJHA7wE"
+        }
+      ],
+      "audio": [
+        {
+          "name": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/it/podcast/il-viaggio-cambia-una-persona/id6846441144?i=1000807599135"
+        }
+      ],
+      "transcript": "/assets/odisseo/il-viaggio-cambia-una-persona-it.vtt",
+      "credits": [
+        "Con Gioele Pio Fragale, le partecipanti al progetto e le voci incontrate nelle strade di Gottinga.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
