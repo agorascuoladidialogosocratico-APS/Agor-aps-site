@@ -789,7 +789,7 @@
     "ci_result": "success",
     "main_verified": true,
     "push_ci": 49743805827,
-    "push_status": "in_progress_last_checked",
+    "push_status": "success",
     "live_verified": false,
     "indexnow": "not_submitted",
     "sitemap_source_unique_urls": 79,
@@ -806,6 +806,6 @@
         "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/"
       ]
     },
-    "next": "Confirm post-merge CI and exact public HTML; Google manual crawl requests for generator/pilot; no new sprint"
+    "next": "Verify exact public HTML after successful CI; Google manual crawl requests for generator/pilot; no new sprint"
   }
 }
