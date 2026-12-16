@@ -89,3 +89,6 @@
 
 
 Aggiornamento 16/12: push CI 49743805827 conclusa con successo. Nuovo tentativo di apertura pubblica di /formazione/ non riuscito attraverso lo strumento web: deploy esatto e IndexNow restano in attesa di verifica.
+
+
+- 16/12/2026 — censimento 79 URL e PR106 live: 79/79 risposte GSC, 8 richieste, 0 errori; 39 indicizzati, 30 rilevati, 10 sconosciuti. Copertura 49,37%; 39 canonical Google coincidenti. Formazione e Palestra indicizzate; generatore discordante rilevato/sconosciuto, pilota rilevato. Servizi 1/5 indicizzati. PR106 pubblicazione testuale e tre link verificati tramite estrazione pubblica TinyFish, non QA interattivo. IndexNow solo /formazione/: 1 submitted, 0 skipped. Sitemap XML pubblica, richiesta scansione Google, browser QA e CWV ancora pendenti. Nessuna nuova modifica applicativa, nessun social/email/acquisto. Report seo/reports/2026-12-16-indicizzazione-pr106-live.md.
