@@ -706,7 +706,7 @@
   "citation_program": {
     "date": "2026-12-12",
     "standard": "seo/citation-standard.md",
-    "status": "pilot_merged_main_verified_public_pending",
+    "status": "pilot_merged_public_text_and_links_verified",
     "scope": "all public factual claims progressively; didactics first",
     "sample_pages": 6,
     "total_sitemap": 66,
@@ -790,8 +790,8 @@
     "main_verified": true,
     "push_ci": 49743805827,
     "push_status": "success",
-    "live_verified": false,
-    "indexnow": "not_submitted",
+    "live_verified": true,
+    "indexnow": "submitted_1_skipped_0",
     "sitemap_source_unique_urls": 79,
     "gsc_targeted": {
       "date": "2026-12-16",
@@ -806,6 +806,32 @@
         "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/"
       ]
     },
-    "next": "Verify exact public HTML after successful CI; Google manual crawl requests for generator/pilot; no new sprint"
+    "next": "Google manual crawl requests for generator/pilot; public XML, interactive QA and CWV pending",
+    "live_verification_scope": "public text and exact three outbound links via TinyFish; not interactive browser QA"
+  },
+  "cycle_2026_12_16_index_census": {
+    "report": "seo/reports/2026-12-16-indicizzazione-pr106-live.md",
+    "date": "2026-12-16",
+    "source": "Google Search Console via OpenSEO, source sitemap",
+    "sitemap_urls": 79,
+    "inspected": 79,
+    "errors": 0,
+    "requests": 8,
+    "indexed": 39,
+    "discovered_not_indexed": 30,
+    "unknown": 10,
+    "matching_google_canonicals": 39,
+    "services_indexed": 1,
+    "services_total": 5,
+    "generator": "discordant_discovered_or_unknown_both_not_indexed",
+    "public_sitemap_xml_verified": false,
+    "interactive_qa_verified": false,
+    "indexnow": {
+      "submitted": 1,
+      "skipped": 0,
+      "urls": [
+        "/formazione/"
+      ]
+    }
   }
 }
