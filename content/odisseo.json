@@ -191,6 +191,39 @@
         "Con Gioele Pio Fragale, le partecipanti al progetto e le voci incontrate nelle strade di Gottinga.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 4,
+      "slug": "larte-prima-delle-parole",
+      "status": "pubblicata",
+      "title": "L’arte prima delle parole",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "durationSeconds": 588,
+      "summary": "Ad Atene, alla Scuola di Belle Arti, una conversazione con Ioannis Melanitis parte da una domanda: che cosa può mostrarci un’opera prima che troviamo le parole per dirlo?",
+      "detail": "L’intervista attraversa il rapporto tra arte, immagini e potere. All’Acropoli, Gioele Pio Fragale riprende la domanda davanti alle Cariatidi: vedere di più significa anche capire di più?",
+      "description": "Ad Atene, dialogo con Ioannis Melanitis sul rapporto tra arte, immagini e potere, e una riflessione davanti alle Cariatidi. Video e sottotitoli italiani.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, quarta puntata L’arte prima delle parole.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "0ruxpgyXAKdbrOjCdLmLfA",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/0ruxpgyXAKdbrOjCdLmLfA"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=Df24rYn1TXo"
+        }
+      ],
+      "audio": [],
+      "transcript": "/assets/odisseo/larte-prima-delle-parole-it.vtt",
+      "credits": [
+        "Con Gioele Pio Fragale, Sofia Raiti e Ioannis Melanitis.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
