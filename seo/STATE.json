@@ -847,9 +847,9 @@
     "main_verified": true,
     "static_examples_added": 3,
     "source_extracts_verified": 6,
-    "live_verified": false,
-    "live_status": "previous_version",
-    "indexnow": "not_submitted",
+    "live_verified": true,
+    "live_status": "public_examples_3_of_3_and_link_verified",
+    "indexnow": "submitted_1_skipped_0",
     "public_sitemap_url_list": {
       "source": 79,
       "live": 79,
@@ -857,6 +857,26 @@
       "extra": 0,
       "raw_xml_verified": false
     },
-    "next": "Confirm new generator public content before IndexNow; manual GSC crawl request; interactive QA and CWV pending"
+    "next": "Manual Google crawl request and interactive QA/CWV"
+  },
+  "cycle_2026_12_16_pr108": {
+    "report": "seo/reports/2026-12-16-didattica-pr108.md",
+    "pr": 108,
+    "merge": "95fa66824fe529077ff518a376f3de85a448d659",
+    "cms_output_commit": "ced9f196821f7ebc0e5c23a15f9360fdf8b63dbe",
+    "ci": [
+      49752173273,
+      49752294190,
+      49752292938
+    ],
+    "ci_status": "success",
+    "source_verified": true,
+    "html_verified": true,
+    "sitemap_lastmod_verified": true,
+    "rss_article_present": true,
+    "public_article_updated": false,
+    "public_cover_verified": false,
+    "indexnow": "not_submitted",
+    "next": "Confirm new public article and cover before IndexNow; manual Google crawl and QA/CWV pending"
   }
 }
