@@ -833,5 +833,30 @@
         "/formazione/"
       ]
     }
+  },
+  "cycle_2026_12_16_pr107": {
+    "report": "seo/reports/2026-12-16-didattica-pr107.md",
+    "pr": 107,
+    "merge": "7ad65660bca94b3ab9a90712c7c6237f2b1289be",
+    "ci": [
+      49747052609,
+      49747052442,
+      49747151215
+    ],
+    "ci_status": "success",
+    "main_verified": true,
+    "static_examples_added": 3,
+    "source_extracts_verified": 6,
+    "live_verified": false,
+    "live_status": "previous_version",
+    "indexnow": "not_submitted",
+    "public_sitemap_url_list": {
+      "source": 79,
+      "live": 79,
+      "missing": 0,
+      "extra": 0,
+      "raw_xml_verified": false
+    },
+    "next": "Confirm new generator public content before IndexNow; manual GSC crawl request; interactive QA and CWV pending"
   }
 }
