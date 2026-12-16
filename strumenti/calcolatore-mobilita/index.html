@@ -12,7 +12,7 @@ const defaults=[['Alloggio e colazione','Accommodation and breakfast','pn',40,1]
 const modes={fixed:['Forfait','Fixed'],person:['A persona','Per person'],day:['Al giorno','Per day'],night:['A notte','Per night'],pd:['Persona/giorno','Person/day'],pn:['Persona/notte','Person/night']};
 let lang='it',items=[];const tr=(a,b)=>lang==='it'?a:b;const number=(v,max=1e9)=>Math.min(max,Math.max(0,Number(v)||0));const int=(v,min,max)=>Math.max(min,Math.floor(number(v,max)));const money=v=>v.toLocaleString(lang==='it'?'it-IT':'en-IE',{style:'currency',currency:'EUR'});const cents=v=>Math.round((v+Number.EPSILON)*100)/100;
 function params(){return {people:int($('people').value,1,10000),days:int($('days').value,1,365),nights:int($('nights').value,0,365),reserve:number($('reserve').value,100),budget:$('budget').value===''?null:number($('budget').value),notes:$('notes').value}}
-function factor(mode,p){return ({fixed:1,person:p.people,day:p.days,night:p.nights,pd:p.people*p.days,pn:p.people*p.nights})[mode]||1}
+function factor(mode,p){return ({fixed:1,person:p.people,day:p.days,night:p.nights,pd:p.people*p.days,pn:p.people*p.nights})[mode]??1}
 function amount(item,p){return cents(number(item.price)*number(item.qty)*factor(item.mode,p))}
 function snapshot(){return {version:1,lang,...params(),items}}
 function resetData(){items=defaults.map(([it,en,mode,price,qty])=>({it,en,mode,price,qty}));for(const [k,v] of Object.entries({people:8,days:10,nights:9,reserve:10,budget:'',notes:''}))$(k).value=v}
