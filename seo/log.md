@@ -86,3 +86,6 @@
 
 
 - 16/12/2026 — PR106 recuperata PR88 non integrabile sul main corrente: 3 fonti istituzionali/accademiche riaperte, modifica esclusivamente formazione/index.html e lastmod Formazione. CI 49743642514 e 49743642535 success, merge f10cc8e05b211b0e3d580554ea396039256c360a; main verificato. GSC 5 URL: formazione, palestra e metodo indicizzati, generatore e pilota rilevati non indicizzati; sitemap sorgente 79 univoci (non censimento Google). Push CI 49743805827 in corso all'ultima interrogazione, deploy pubblico non confermato; accesso web diretto fallito. Nessun IndexNow, costo, email o social. Report seo/reports/2026-12-16-didattica-pr106.md. P0: QA pubblico post-deploy, richiesta manuale Google generatore e pilota, censimento aggiornato. Non espandere sprint.
+
+
+Aggiornamento 16/12: push CI 49743805827 conclusa con successo. Nuovo tentativo di apertura pubblica di /formazione/ non riuscito attraverso lo strumento web: deploy esatto e IndexNow restano in attesa di verifica.
