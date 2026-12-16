@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
     "sitemap_urls": 66,
@@ -706,7 +706,7 @@
   "citation_program": {
     "date": "2026-12-12",
     "standard": "seo/citation-standard.md",
-    "status": "standard_saved_pilot_draft",
+    "status": "pilot_merged_main_verified_public_pending",
     "scope": "all public factual claims progressively; didactics first",
     "sample_pages": 6,
     "total_sitemap": 66,
@@ -721,7 +721,8 @@
       }
     ],
     "report": "seo/reports/2026-12-12-fonti-didattica.md",
-    "next": "Validate PR88, then claim-level audit and public editorial criteria; preserve all constraints"
+    "next": "Validate PR88, then claim-level audit and public editorial criteria; preserve all constraints",
+    "superseding_pr": 106
   },
   "privacy_program": {
     "date": "2026-12-12",
@@ -776,5 +777,35 @@
       "authorization_document_verified": false,
       "report": "seo/reports/2026-12-13-footer-aig.md"
     }
+  },
+  "cycle_2026_12_16_pr106": {
+    "report": "seo/reports/2026-12-16-didattica-pr106.md",
+    "pr": 106,
+    "merge": "f10cc8e05b211b0e3d580554ea396039256c360a",
+    "ci": [
+      49743642514,
+      49743642535
+    ],
+    "ci_result": "success",
+    "main_verified": true,
+    "push_ci": 49743805827,
+    "push_status": "in_progress_last_checked",
+    "live_verified": false,
+    "indexnow": "not_submitted",
+    "sitemap_source_unique_urls": 79,
+    "gsc_targeted": {
+      "date": "2026-12-16",
+      "inspected": 5,
+      "indexed": [
+        "/formazione/",
+        "/formazione/palestra-pensiero-critico/",
+        "/dialogo-socratico/"
+      ],
+      "discovered_not_indexed": [
+        "/formazione/generatore-domande-socratiche/",
+        "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/"
+      ]
+    },
+    "next": "Confirm post-merge CI and exact public HTML; Google manual crawl requests for generator/pilot; no new sprint"
   }
 }
