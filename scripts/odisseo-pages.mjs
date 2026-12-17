@@ -45,7 +45,7 @@ export function buildOdisseo({data, e, base, renderPage, institutional}) {
     if(entry.status !== 'pubblicata') continue;
     if(!Number.isFinite(Date.parse(entry.publishedAt)) || Date.parse(entry.publishedAt)>Date.now() || !Number.isInteger(entry.durationSeconds) || entry.durationSeconds<1)
       throw new Error('Dati pubblicazione non validi');
-    if(!sourceAsset.test(entry.cover) || !sourceAsset.test(entry.transcript) || !/^[A-Za-z0-9]{22}$/.test(entry.spotifyVideoId))
+    if(!sourceAsset.test(entry.cover) || !(sourceAsset.test(entry.transcript) || (entry.transcript === null && entry.transcriptStatus === 'non_disponibile')) || !/^[A-Za-z0-9]{22}$/.test(entry.spotifyVideoId))
       throw new Error('Media puntata non validi');
     checkExternal([...entry.video,...entry.audio]);
     if(entry.mobileVideo && !entry.video.some(link=>link.name===entry.mobileVideo && !new URL(link.url).pathname.startsWith('/embed/')))
@@ -111,7 +111,7 @@ export function buildOdisseo({data, e, base, renderPage, institutional}) {
         <h3>Ascolta solo l’audio</h3>${platforms(ep.audio)}
       </section>
       <section class="info-section" aria-labelledby="od-syn"><h2 id="od-syn">Di cosa parla</h2><p>${e(ep.summary)}</p><p>${e(ep.detail)}</p></section>
-      <section id="trascrizione" class="info-section" aria-labelledby="od-transcript"><h2 id="od-transcript">Trascrizione</h2>${transcriptMarkup(ep.transcript,e)}</section>
+      <section id="trascrizione" class="info-section" aria-labelledby="od-transcript"><h2 id="od-transcript">Trascrizione</h2>${ep.transcript ? transcriptMarkup(ep.transcript,e) : '<p>La trascrizione non è al momento disponibile.</p>'}</section>
       <section class="info-section" aria-labelledby="od-media"><h2 id="od-media">Crediti della puntata</h2><ul>${ep.credits.map(line=>`<li>${e(line)}</li>`).join('')}</ul>${photoCredits(ep.photoCredits)}</section>
       ${funding()}
       <p><a class="od-action od-action-outline" href="${ODISSEO_PATH}#puntate"><span aria-hidden="true">←</span> Torna all’archivio di Odisseo Philosophorum</a></p>

@@ -224,6 +224,36 @@
         "Con Gioele Pio Fragale, Sofia Raiti e Ioannis Melanitis.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 5,
+      "slug": "dove-e-nata-la-democrazia",
+      "status": "pubblicata",
+      "title": "Dove è nata la democrazia",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "durationSeconds": 762,
+      "summary": "Chi poteva prendere la parola nell’Agorà antica di Atene, e chi restava fuori?",
+      "detail": "Gioele Pio Fragale incontra Io Viktoratou per parlare di cittadinanza, diritto di voto e ostracismo. La conversazione, registrata in audio, fa emergere una domanda che riguarda anche il presente: che differenza c’è tra invitare qualcuno a parlare e ascoltarlo davvero?",
+      "description": "Ad Atene, una conversazione con Io Viktoratou su cittadinanza, diritto di voto e ostracismo. Quinta puntata di Odisseo Philosophorum.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, quinta puntata Dove è nata la democrazia.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "7yY3sxjaSL6aHgLz0vqJtt",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/7yY3sxjaSL6aHgLz0vqJtt"
+        }
+      ],
+      "audio": [],
+      "transcript": null,
+      "transcriptStatus": "non_disponibile",
+      "credits": [
+        "Con Gioele Pio Fragale e Io Viktoratou.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
