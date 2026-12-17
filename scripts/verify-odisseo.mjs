@@ -23,7 +23,12 @@ for(const ep of releases){
  assert.doesNotMatch(page, /<iframe|data-od-player|data-od-activate/i);
  assert.ok(page.includes("informativa di Spotify"));
  assert.ok(page.includes('/assets/agora-cookie.js?v='));
- assert.ok(page.includes('href="'+ep.transcript+'" download'));
+ if (ep.transcript) assert.ok(page.includes('href="'+ep.transcript+'" download'));
+ else {
+   assert.equal(ep.transcriptStatus,'non_disponibile');
+   assert.ok(page.includes('La trascrizione non è al momento disponibile.'));
+   assert.doesNotMatch(page,/href="null"|Apri la trascrizione integrale/);
+ }
 }
 const escape=s=>String(s).replaceAll('<','&lt;').replaceAll('>','&gt;');
 const make=(value)=>buildOdisseo({data:value,e:escape,base:'https://example.test',renderPage:(_,__,___,____,body)=>body,institutional:''});
