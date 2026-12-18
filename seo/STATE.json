@@ -931,13 +931,25 @@
     "ga4_qualified_contacts": null,
     "pr112": {
       "number": 112,
-      "status": "draft_unmerged",
+      "status": "draft_unmerged_ci_passed_live_qa_pending",
       "head_commit": "214d37912b3d9737dc3217c89d1cd3014f0e6dcc",
       "source_verified": true,
-      "build_verified": false,
+      "build_verified": true,
       "browser_no_js_verified": false,
       "deploy_verified": false,
-      "indexnow_submitted": false
+      "indexnow_submitted": false,
+      "ci_runs": [
+        {
+          "id": 50266885585,
+          "conclusion": "success",
+          "type": "static build, Cloudflare asset validation, JS syntax"
+        },
+        {
+          "id": 50266883013,
+          "conclusion": "success",
+          "type": "Modern Web Guidance source scan"
+        }
+      ]
     },
     "pending": [
       "PR112 CI e QA no-JS/mobile/stampa",
