@@ -51,3 +51,6 @@ CI della PR #112 all'ultima interrogazione: build `queued`, Modern Web Guidance 
 5. P1: conversioni GA4, baseline GEO, backlink in entrata veri, test browser; non assegnare valori zero a metriche mancanti.
 
 Stato: **audit e bozza PR reali; nessun deploy pubblico né variazione di indicizzazione attribuibile alla PR**. Costi aggiuntivi 0 €, nessun invio social/email, acquisto, modifica di autenticazione, account o infrastruttura.
+
+## Addendum CI PR #112 (18/12/2026)
+Riletti entrambi i run GitHub Actions sul commit `214d37912b3d9737dc3217c89d1cd3014f0e6dcc`: [Validate Agorà Studio build, run 50266885585](https://github.com/agorascuoladidialogosocratico-APS/Agor-aps-site/actions/runs/50266885585) **success** (install Wrangler, verifica build statica, validazione asset Cloudflare, sintassi JavaScript); [Modern Web Guidance audit, run 50266883013](https://github.com/agorascuoladidialogosocratico-APS/Agor-aps-site/actions/runs/50266883013) **success** (scansione legacy). Test strutturali sorgente 5/5 `<details>` e risposta modellata sui dati JS superati. **Restano pendenti** browser reale senza JavaScript, visuale mobile, stampa, XML pubblico, deploy post-merge; PR ancora draft e non unita. Nessun IndexNow.
