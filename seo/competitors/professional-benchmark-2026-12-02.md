@@ -36,3 +36,14 @@ Nessun ranking, volume o backlink concorrente misurato; sitemap diff non eseguit
 - https://www.filoedu.com/progetti-per-le-scuole/ — destinatari scolastici distinti e materiali consultabili.
 - https://euphorianet.it/guida-alleuroprogettazione/ — guide operative e risorse.
 Confronto qualitativo, nessuna posizione, volume o backlink concorrente misurato. PR #64: collegamento a materiali propri e indicazioni per formulare richieste informative; nessuna copia o promessa di risultato.
+
+## Riesame 18/12/2026 — confronto delle pagine consultate
+Le quattro pagine seguenti sono state aperte e lette il 18/12/2026. Non si tratta di un controllo delle posizioni organiche, del traffico, delle conversioni o dei backlink.
+| Ambito | Pagina pubblica letta | Prove, struttura e CTA osservate | Gap / azione controllata Agorà |
+|---|---|---|---|
+| Consulenza filosofica | https://associazionephronesis.com/chi-siamo/ | Perimetro professionale, codice deontologico della propria associazione, assenza di finalità terapeutiche | Dichiarare metodo e limiti con prove proprie; niente affiliazioni o riconoscimenti altrui |
+| Formazione/facilitazione | https://www.filoedu.com/corso-online/ | Destinatari docenti, obiettivi e programma, materiali scaricabili, modalità di attivazione, contatto | Differenziare con il proprio kit didattico originale, esempi guidati e valutazione delle attività; non copiare il corso né dichiarare programma/ore non approvati |
+| Coaching orientativo | https://www.jobstep.it/career-coaching/ | Segmenti per anzianità professionale, metodo in fasi, FAQ e CTA | Distinguere orientamento filosofico da coaching ICF e placement; CTA informativa solo con titolarità verificata |
+| Progettazione UE | https://euphorianet.it/il-nostro-metodo/ e https://euphorianet.it/formazione/ | Metodo operativo a fasi e corsi per destinatari, CTA esplicita | Presentare didattica su bisogni/criteri/partenariati con esempi verificabili; evitare servizi esterni remunerati di stesura Erasmus+ non consentiti |
+
+**Controlli quantitativi non effettuati:** ranking competitor, keyword volume, differenze di traffico e backlink entranti; nessun valore inferito. **Dati propri oggi:** 1/5 pagine servizi indicizzate da Google nel censimento completo di 82 URL; nessuna conversione misurabile in GA4. Priorità non è copiare offerte, ma rendere verificabili risorse ed evidenze esistenti e richiedere scansione manuale Google dove necessario.
