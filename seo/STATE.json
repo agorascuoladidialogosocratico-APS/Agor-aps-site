@@ -1,29 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
-    "sitemap_urls": 66,
-    "source": "GSC via OpenSEO 12/12/2026, 66/66 sitemap sorgente",
+    "sitemap_urls": 82,
+    "source": "GitHub main sitemap.xml + GSC via OpenSEO 18/12/2026, 82/82 URL ispezionati; XML pubblico non verificato",
     "services_public": 5,
     "services_google_indexed": 1,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
-    "editorial_pilot_status": "GSC rilevato non indicizzato al 12/12; HTTP 200 audit storico 10/12",
+    "editorial_pilot_status": "GSC rilevato non indicizzato al 18/12; HTML pubblico e copertina PR108 non confermati in questo ciclo",
     "backlinks_acquired_confirmed": 0,
-    "google_indexed": 32,
-    "google_discovered_not_indexed": 29,
-    "google_unknown": 5,
+    "google_indexed": 39,
+    "google_discovered_not_indexed": 26,
+    "google_unknown": 17,
     "gsc_final": {
-      "start": "2026-12-02",
-      "end": "2026-12-08",
-      "clicks": 9,
-      "impressions": 35,
-      "ctr": 0.2571428571428571,
-      "previous_clicks": 8,
-      "previous_impressions": 47,
-      "previous_ctr": 0.1702127659574468
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "clicks": 6,
+      "impressions": 77,
+      "ctr": 0.07792207792207792,
+      "previous_start": "2026-12-02",
+      "previous_end": "2026-12-08",
+      "previous_clicks": 9,
+      "previous_impressions": 35,
+      "previous_ctr": 0.2571428571428571
     },
-    "sitemap_source_current_urls": 66
+    "sitemap_source_current_urls": 82
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -76,7 +78,7 @@
     },
     {
       "priority": 0,
-      "task": "Richiedere manualmente scansione Google delle 12 priorità; 0/5 servizi indicizzati.",
+      "task": "Richiedere manualmente scansione Google delle 12 priorità; 1/5 servizi indicizzati al 18/12.",
       "status": "open"
     },
     {
@@ -878,5 +880,71 @@
     "public_cover_verified": false,
     "indexnow": "not_submitted",
     "next": "Confirm new public article and cover before IndexNow; manual Google crawl and QA/CWV pending"
+  },
+  "cycle_2026_12_18": {
+    "date": "2026-12-18",
+    "scope": "supervisione didattica sprint 02; SEO/GEO",
+    "head_checked": "0c17304e47691f3d866d88039899bab9e5ccd8f7",
+    "report": "seo/reports/2026-12-18-sprint02-gsc-palestra.md",
+    "sitemap_source_urls": 82,
+    "sitemap_public_xml_verified": false,
+    "gsc_index_census": {
+      "requested": 82,
+      "returned": 82,
+      "api_errors": 0,
+      "indexed": 39,
+      "discovered_not_indexed": 26,
+      "unknown_to_google": 17,
+      "google_canonical_mismatch_on_indexed": 0
+    },
+    "gsc_final": {
+      "current_start": "2026-12-09",
+      "current_end": "2026-12-15",
+      "clicks": 6,
+      "impressions": 77,
+      "previous_start": "2026-12-02",
+      "previous_end": "2026-12-08",
+      "previous_clicks": 9,
+      "previous_impressions": 35
+    },
+    "top_pages": {
+      "dialogo_socratico": {
+        "impressions": 23,
+        "clicks": 0,
+        "position": 14.7
+      },
+      "palestra": {
+        "impressions": 17,
+        "clicks": 0,
+        "position": 10.4
+      }
+    },
+    "gsc_generative_ai": {
+      "start": "2026-11-18",
+      "end": "2026-12-15",
+      "impressions": 99,
+      "clicks": 7,
+      "meaning": "GSC first-party classification; not external model citation tracking"
+    },
+    "external_model_geo_baseline": null,
+    "ga4_organic_key_event_rows": 0,
+    "ga4_qualified_contacts": null,
+    "pr112": {
+      "number": 112,
+      "status": "draft_unmerged",
+      "head_commit": "214d37912b3d9737dc3217c89d1cd3014f0e6dcc",
+      "source_verified": true,
+      "build_verified": false,
+      "browser_no_js_verified": false,
+      "deploy_verified": false,
+      "indexnow_submitted": false
+    },
+    "pending": [
+      "PR112 CI e QA no-JS/mobile/stampa",
+      "Richiesta scansione manuale GSC generatore e pilota",
+      "Sitemap XML pubblica, copertina e RSS del pilota",
+      "CWV reali, osservazioni IA indipendenti"
+    ],
+    "credits_purchased": 0
   }
 }
