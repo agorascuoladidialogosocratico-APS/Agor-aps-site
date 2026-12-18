@@ -254,6 +254,41 @@
         "Con Gioele Pio Fragale e Io Viktoratou.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 6,
+      "slug": "leuropa-vista-dal-mar-nero",
+      "status": "pubblicata",
+      "title": "L’Europa vista dal Mar Nero",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "durationSeconds": 1815,
+      "summary": "Come si coopera tra Paesi che non condividono tutti la stessa sponda?",
+      "detail": "In un incontro online con l’International Centre for Black Sea Studies, Odisseo Philosophorum apre il dialogo sulla cooperazione nella regione del Mar Nero. Dal racconto dei territori emergono le opportunità di partecipazione dei giovani nell’economia blu.",
+      "description": "Incontro con l’International Centre for Black Sea Studies sulla cooperazione nel Mar Nero e sulla partecipazione dei giovani nell’economia blu. Sesta puntata di Odisseo Philosophorum.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, sesta puntata L’Europa vista dal Mar Nero.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "67nCFxcFyLxr6oDYdubZo1",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/67nCFxcFyLxr6oDYdubZo1"
+        }
+      ],
+      "audio": [
+        {
+          "name": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/it/podcast/leuropa-vista-dal-mar-nero/id6846441144?i=1000808182576"
+        }
+      ],
+      "transcript": null,
+      "transcriptStatus": "non_disponibile",
+      "credits": [
+        "Con Gioele Pio Fragale e le voci dell’incontro con l’International Centre for Black Sea Studies.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
