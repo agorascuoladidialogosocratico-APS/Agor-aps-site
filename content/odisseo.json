@@ -289,6 +289,36 @@
         "Con Gioele Pio Fragale e le voci dell’incontro con l’International Centre for Black Sea Studies.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 7,
+      "slug": "lo-sport-come-bene-comune",
+      "status": "pubblicata",
+      "title": "Lo sport come bene comune",
+      "publishedAt": "2026-12-19T08:00:00Z",
+      "durationSeconds": 1828,
+      "summary": "Chi riesce davvero a fare sport in città?",
+      "detail": "Ad Atene, Gioele Pio Fragale dialoga con Roxani Bei, all’epoca presso OPANDA, sull’accesso agli impianti sportivi e sul ruolo dei giovani nelle decisioni cittadine. Tra palestre, parchi e piazze, la conversazione chiede che cosa renda uno spazio davvero accessibile a tutti.",
+      "description": "Ad Atene, un dialogo con Roxani Bei sull’accesso allo sport, gli spazi pubblici e l’inclusione. Settima puntata di Odisseo Philosophorum.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, settima puntata Lo sport come bene comune.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "0F8CjLCSWmhtgvP4ww5i8h",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/0F8CjLCSWmhtgvP4ww5i8h"
+        }
+      ],
+      "audio": [],
+      "transcript": null,
+      "transcriptStatus": "non_disponibile",
+      "credits": [
+        "Con Gioele Pio Fragale, Roxani Bei e le voci delle persone partecipanti.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
