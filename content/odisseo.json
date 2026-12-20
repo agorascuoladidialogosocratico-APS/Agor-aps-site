@@ -319,6 +319,36 @@
         "Con Gioele Pio Fragale, Roxani Bei e le voci delle persone partecipanti.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 8,
+      "slug": "aristotele-e-lintelligenza-artificiale",
+      "status": "pubblicata",
+      "title": "Aristotele e l’intelligenza artificiale",
+      "publishedAt": "2026-12-20T08:00:00Z",
+      "durationSeconds": 1114,
+      "summary": "Sapere che cosa è giusto significa anche saperlo fare?",
+      "detail": "Al Liceo di Aristotele, ad Atene, Gioele Pio Fragale ne parla con Doukas Kapantais, dell’Accademia di Atene. Dal divario tra sapere e agire, il dialogo passa a una domanda sulle macchine: interagire con il mondo basta per dire che pensano? Intervista in inglese con sottotitoli italiani.",
+      "description": "Al Liceo di Aristotele, un dialogo con Doukas Kapantais sul rapporto tra sapere, agire e intelligenza artificiale. Ottava puntata di Odisseo Philosophorum.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, ottava puntata Aristotele e l’intelligenza artificiale.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "4VwsL3AgMvwVlNoKnGi8nR",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/4VwsL3AgMvwVlNoKnGi8nR"
+        }
+      ],
+      "audio": [],
+      "transcript": null,
+      "transcriptStatus": "non_disponibile",
+      "credits": [
+        "Con Gioele Pio Fragale e Doukas Kapantais.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
