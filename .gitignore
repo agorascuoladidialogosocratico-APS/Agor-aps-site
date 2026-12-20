@@ -4,3 +4,7 @@ node_modules/
 .wrangler-check/
 *.log
 .DS_Store
+
+# PDF.js distributor assets are copied from the pinned npm package during build.
+/progetti/odisseo-philosophorum/sette-sassolini/leggi/vendor/
+/progetti/odisseo-philosophorum/sette-sassolini/leggi/pagine/
