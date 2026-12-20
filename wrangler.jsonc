@@ -21,6 +21,9 @@
   },
   "previews": {},
   "main": "src/worker.js",
+  "build": {
+    "command": "node scripts/build-book-reader.mjs"
+  },
   "send_email": [
     {
       "name": "CONTACT_EMAIL",
