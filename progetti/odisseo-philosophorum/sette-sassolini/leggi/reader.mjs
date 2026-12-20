@@ -1,7 +1,7 @@
 import {stages} from './stage-map.mjs';
 import {plates} from './plates.mjs';
-import {chunkSize} from './editions.mjs';
-import {makeBookSource} from './range-transport.mjs';
+import {firstOfSpread,spreadPath} from './editions.mjs';
+import {links} from './links.mjs';
 
 const $ = id => document.getElementById(id);
 const mobile = matchMedia('(max-width:760px)');
@@ -20,7 +20,8 @@ const readLocation = () => {
   return {lang:q.get('lang')==='en'?'en':'it',page:/^\d{1,3}$/.test(number)?Math.max(1,Math.min(276,Number(number))):1};
 };
 let {lang,page} = readLocation();
-let zoom = false, total = 276, revision = 0, currentLoad, currentSource, currentLocale, doc, resize, library;
+let zoom = false, total = 276, revision = 0, resize, library;
+const opened=new Map();
 let active = [];
 const t = () => msg[lang];
 const platesUI={
@@ -179,28 +180,33 @@ addEventListener('popstate',()=>{({lang,page}=readLocation());void render();});
 mobile.addEventListener('change',()=>{ if(mobile.matches) $('index').querySelector('details').open=false; void render();});
 if(mobile.matches) $('index').querySelector('details').open=false;
 
-async function pdf() {
-  const local=lang;
+async function pdfPageAt(language,number) {
+  const first=firstOfSpread(number), key=language+':'+first;
   library ??= import('./vendor/pdf.mjs');
   const pdfjs=await library;
-  if(local!==lang) return null;
-  if(currentLoad&&currentLocale===local) return Promise.race([currentLoad.promise,currentSource.failure]);
-  if(currentLoad) {
-    currentSource.range.abort();
-    void currentLoad.destroy().catch(()=>{});
+  let task=opened.get(key);
+  if(task) opened.delete(key);
+  else {
+    pdfjs.GlobalWorkerOptions.workerSrc=new URL('./vendor/pdf.worker.mjs',import.meta.url).href;
+    task=pdfjs.getDocument({url:new URL(spreadPath(language,number),import.meta.url).href,
+      disableRange:true,isEvalSupported:false,useSystemFonts:true,cMapPacked:true,
+      cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,
+      standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,
+      wasmUrl:new URL('./vendor/wasm/',import.meta.url).href});
   }
-  pdfjs.GlobalWorkerOptions.workerSrc=new URL('./vendor/pdf.worker.mjs',import.meta.url).href;
-  currentLocale=local;
-  currentSource=makeBookSource(pdfjs,local);
-  currentLoad=pdfjs.getDocument({range:currentSource.range,disableStream:true,disableAutoFetch:true,rangeChunkSize:chunkSize,isEvalSupported:false,useSystemFonts:true,cMapPacked:true,cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,wasmUrl:new URL('./vendor/wasm/',import.meta.url).href});
-  return Promise.race([currentLoad.promise,currentSource.failure]);
-}
-async function resolveDestination(doc,dest) {
-  const value=typeof dest==='string'?await doc.getDestination(dest):dest;
-  if(!Array.isArray(value)) return null;
-  const ref=value[0];
-  const i=Number.isInteger(ref)?ref:ref&&await doc.getPageIndex(ref);
-  return Number.isInteger(i)&&i>=0&&i<doc.numPages?i+1:null;
+  opened.set(key,task);
+  if(opened.size>6) {
+    const [old,obsolete]=opened.entries().next().value;
+    opened.delete(old);
+    void obsolete.destroy().catch(()=>{});
+  }
+  try {
+    const doc=await task.promise;
+    return await doc.getPage(number-first+1);
+  } catch(error) {
+    if(opened.get(key)===task)opened.delete(key);
+    throw error;
+  }
 }
 function safeExternal(raw,source) {
   try {
@@ -214,8 +220,8 @@ function safeExternal(raw,source) {
   } catch {return null;}
 }
 
-async function makeSheet(pdfDoc,number,width,version) {
-  const pdfPage=await pdfDoc.getPage(number);
+async function makeSheet(language,number,width,version) {
+  const pdfPage=await pdfPageAt(language,number);
   if(version!==revision) return null;
   const base=pdfPage.getViewport({scale:1});
   const logical=pdfPage.getViewport({scale:width/base.width});
@@ -229,16 +235,13 @@ async function makeSheet(pdfDoc,number,width,version) {
   sheet.append(canvas);
   const task=pdfPage.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport:pixels,annotationMode:0});
   active.push(task);
-  const [annotations]=await Promise.all([pdfPage.getAnnotations(),task.promise]);
+  await task.promise;
+  const annotations=links[language][number]||[];
   if(version!==revision) return null;
   const seen=new Set();
   for(const item of annotations) {
-    if(item.subtype!=='Link'||!item.rect) continue;
     const externalURL=item.url&&safeExternal(item.url,number);
-    let internalPage=null;
-    if(item.dest) {
-      try { internalPage=await resolveDestination(pdfDoc,item.dest); } catch {/* A single broken annotation must not break reading. */}
-    }
+    const internalPage=item.page;
     if(version!==revision) return null;
     if(!externalURL&&!internalPage) continue;
     const [a0,b0,c0,d0,e0,f0]=logical.transform;
@@ -270,10 +273,11 @@ async function makeSheet(pdfDoc,number,width,version) {
   return sheet;
 }
 async function renderReadingText(version=revision) {
-  if(!doc||$('read-text').hidden||$('text-pages').childElementCount) return;
+  if($('read-text').hidden||$('text-pages').childElementCount) return;
+  const language=lang;
   try {
     const sections=await Promise.all(pages().map(async number=>{
-      const pdfPage=await doc.getPage(number);
+      const pdfPage=await pdfPageAt(language,number);
       const data=await pdfPage.getTextContent();
       const part=document.createElement('section');
       const heading=document.createElement('h3');
@@ -311,15 +315,13 @@ async function render() {
   $('read-text').hidden=true;
   $('status').textContent=t().loading;
   try {
-    doc=await pdf();
-    if(version!==revision||!doc) return;
-    total=doc.numPages; page=Math.min(page,total); controls();
+    const language=lang;
     const visible=pages();
     const track=$('book');
     // Empty book is hidden: measure the reader column, whose width does not change.
     const extra=parseFloat(getComputedStyle(track).paddingLeft)*2+8;
     const width=Math.max(120,Math.floor((track.parentElement.clientWidth-extra)/visible.length));
-    const sheets=await Promise.race([Promise.all(visible.map(number=>makeSheet(doc,number,zoom?Math.max(720,width*1.35):width,version))),currentSource.failure]);
+    const sheets=await Promise.all(visible.map(number=>makeSheet(language,number,zoom?Math.max(720,width*1.35):width,version)));
     if(version!==revision) return;
     track.replaceChildren(...sheets.filter(Boolean));
     track.scrollTop=0; track.scrollLeft=0;

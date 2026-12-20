@@ -11,48 +11,43 @@ for (const dir of ['cmaps','standard_fonts','wasm']) {
   await cp(new URL(dir,source),new URL(dir,destination),{recursive:true});
 }
 
-import {open,rename,rm} from 'node:fs/promises';
+import {readFile,writeFile,rename,rm} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {createReadStream} from 'node:fs';
-import {chunkSize,chunkPath,downloadURL,editions} from '../progetti/odisseo-philosophorum/sette-sassolini/leggi/editions.mjs';
+import {PDFDocument,PDFName} from 'pdf-lib';
+import {spreadPath,downloadURL,editions} from '../progetti/odisseo-philosophorum/sette-sassolini/leggi/editions.mjs';
 const web = new URL('../progetti/odisseo-philosophorum/sette-sassolini/leggi/',import.meta.url);
-await Promise.all(Object.entries(editions).map(async ([lang,edition])=>{
-  const folder = new URL('./',new URL(chunkPath(lang,0),web));
-  const pending = new URL(folder.href.replace(/\/$/,'-partial/'));
-  const local = process.env[`ODISSEO_${lang.toUpperCase()}_PDF`];
+for(const [lang,edition] of Object.entries(editions)){
+  const folder=new URL('./',new URL(spreadPath(lang,1),web));
+  const pending=new URL(folder.href.replace(/\/$/,'-partial/'));
+  const local=process.env[`ODISSEO_${lang.toUpperCase()}_PDF`];
   await rm(pending,{force:true,recursive:true});
   await mkdir(pending,{recursive:true});
   try {
     let source;
-    if(local) source=createReadStream(local);
+    if(local) source=await readFile(local);
     else {
       const response=await fetch(downloadURL(lang),{signal:AbortSignal.timeout(120000)});
       if(!response.ok||!response.body) throw new Error(`Odisseo PDF ${lang}: HTTP ${response.status}`);
-      source=response.body;
+      source=Buffer.from(await response.arrayBuffer());
     }
-    const hash=createHash('sha256');
-    let index=0, size=0, used=0;
-    const block=Buffer.alloc(chunkSize);
-    const save=async()=>{
-      const file=await open(new URL(index+'.bin',pending),'w');
-      try{await file.writeFile(block.subarray(0,used));}finally{await file.close();}
-      index++; used=0;
-    };
-    for await(const input of source){
-      const bytes=Buffer.from(input);
-      hash.update(bytes); size+=bytes.length;
-      if(size>edition.size) throw new Error('Odisseo PDF: dimensione inattesa');
-      for(let offset=0;offset<bytes.length;){
-        const copy=Math.min(chunkSize-used,bytes.length-offset);
-        bytes.copy(block,used,offset,offset+copy);
-        offset+=copy; used+=copy;
-        if(used===chunkSize) await save();
-      }
+    if(source.length!==edition.size||createHash('sha256').update(source).digest('hex')!==edition.sha)
+      throw new Error(`Odisseo PDF ${lang}: copia non identica all’edizione approvata`);
+    const exact=await PDFDocument.load(source,{updateMetadata:false});
+    if(exact.getPageCount()!==276) throw new Error('Conteggio pagine inatteso');
+    // Keep source drawing instructions and resources; links use an exact global page manifest in the reader.
+    // Dropping annotations here avoids copying the rest of the original PDF through destinations.
+    for(const page of exact.getPages()) page.node.delete(PDFName.of('Annots'));
+    for(let i=0;i<276;){
+      const picks=i===0||i===275?[i]:[i,i+1];
+      const spread=await PDFDocument.create({updateMetadata:false});
+      for(const page of await spread.copyPages(exact,picks)) spread.addPage(page);
+      const data=await spread.save();
+      if(data.length>25*1024*1024)throw new Error('Doppia pagina oltre il limite di pubblicazione');
+      await writeFile(new URL((i+1)+'.pdf',pending),data);
+      i+=picks.length;
     }
-    if(used) await save();
-    if(size!==edition.size||hash.digest('hex')!==edition.sha) throw new Error(`Odisseo PDF ${lang}: copia non identica all’edizione approvata`);
     await rm(folder,{force:true,recursive:true});
     await rename(pending,folder);
-    console.log(`Odisseo: edizione ${lang}, ${index} blocchi statici verificati`);
+    console.log(`Odisseo: edizione ${lang}, 139 pagine e doppie pagine statiche, fonte verificata`);
   }catch(e){await rm(pending,{force:true,recursive:true});throw e;}
-}));
+}
