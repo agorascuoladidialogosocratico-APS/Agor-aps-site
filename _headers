@@ -34,3 +34,7 @@
 /magazine/rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600
+
+/progetti/odisseo-philosophorum/sette-sassolini/leggi/pagine/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex

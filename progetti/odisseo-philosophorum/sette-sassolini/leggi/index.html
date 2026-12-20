@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sfoglia gratis il manuale del viaggio Odisseo Philosophorum in italiano o in inglese.">
+<link rel="canonical" href="https://agora-scuoladidialogosocraticoecittadinanzattiva.site/progetti/odisseo-philosophorum/sette-sassolini/leggi/">
+<meta name="theme-color" content="#fbf6e8">
+<title>Sfoglia il manuale | Odisseo Philosophorum</title>
+<link rel="stylesheet" href="./reader.css">
+<script type="module" src="./reader.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#lettore">Vai al libro</a>
+<header class="wrap masthead">
+  <nav aria-label="Percorso"><a href="../">← Odisseo Philosophorum / Manuale</a></nav>
+  <p class="eyebrow">Odisseo Philosophorum · Agorà APS</p>
+  <h1 id="title">Sette sassolini nella scarpa</h1>
+  <p id="subtitle">Il manuale del viaggio, da sfogliare online.</p>
+  <nav class="language" id="languages" aria-label="Edizioni"><a href="?lang=it&amp;p=1" hreflang="it" lang="it">Italiano</a><a href="?lang=en&amp;p=1" hreflang="en" lang="en">English</a></nav>
+</header>
+<main class="wrap" id="lettore">
+  <div class="workspace">
+    <aside class="index" id="index" hidden>
+      <details open>
+        <summary id="index-label">Indice del viaggio</summary>
+        <nav id="chapters" aria-labelledby="index-label"></nav>
+      </details>
+      <details class="gallery" id="gallery">
+        <summary id="gallery-label">Tavole illustrate</summary>
+        <label id="plate-filter-label" for="plate-filter">Cerca per opera, artista o pagina</label>
+        <input id="plate-filter" type="search" autocomplete="off">
+        <p id="plate-count" aria-live="polite"></p>
+        <nav id="plate-index" aria-labelledby="gallery-label"></nav>
+      </details>
+      <p class="context" id="context" hidden><a id="activity"></a><br><span id="activity-note"></span></p>
+    </aside>
+    <section class="reader" aria-label="Lettore del manuale">
+      <div class="toolbar" id="toolbar" hidden>
+        <button id="prev" type="button" aria-label="Pagina precedente">←</button>
+        <form id="jump"><label id="jump-label" for="page">Pagina</label> <input id="page" type="number" min="1" max="276" value="1" required inputmode="numeric"> <button id="go" type="submit">Vai</button></form>
+        <button id="next" type="button" aria-label="Pagina successiva">→</button>
+        <button id="zoom" type="button" aria-pressed="false">Ingrandisci</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="return-row" id="return-row" hidden><button id="return" type="button">Torna alla pagina di partenza</button></p>
+      <nav class="plate-bridge" id="plate-bridge" hidden></nav>
+      <div class="book" id="book" tabindex="0" role="group" aria-label="Pagine del libro"></div>
+      <details class="read-text" id="read-text" hidden><summary id="read-text-label">Leggi o copia il testo</summary><div id="text-pages"></div></details>
+      <div class="lower" id="lower" hidden><button id="prev-bottom" type="button">← Indietro</button><button id="next-bottom" type="button">Avanti →</button></div>
+    </section>
+  </div>
+  <noscript><p>Per sfogliare qui il libro occorre JavaScript. Puoi comunque scaricare entrambe le edizioni.</p><p lang="en">Enable JavaScript to read the book here, or download either edition below.</p></noscript>
+  <footer class="fallback">
+    <h2 id="download-label">Preferisci il PDF?</h2>
+    <p><a id="download-it" href="https://github.com/agorascuoladidialogosocratico-APS/Agor-aps-site/releases/download/odisseo-manuale-digitale-2026-12-20/Sette-sassolini-nella-scarpa-IT-v29.pdf">Scarica il PDF italiano</a> <span lang="it">· 276 pagine, 94 MiB</span></p>
+    <p lang="en"><a id="download-en" href="https://github.com/agorascuoladidialogosocratico-APS/Agor-aps-site/releases/download/odisseo-manuale-digitale-2026-12-20/Seven-Pebbles-in-Your-Shoe-EN.pdf">Download the English PDF</a> · 276 pages, 42 MiB</p>
+  </footer>
+</main>
+</body>
+</html>
