@@ -349,6 +349,36 @@
         "Con Gioele Pio Fragale e Doukas Kapantais.",
         "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
       ]
+    },
+    {
+      "number": 9,
+      "slug": "ritorno-a-itaca",
+      "status": "pubblicata",
+      "title": "Ritorno a Itaca",
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "durationSeconds": 204,
+      "summary": "Che cosa si porta a casa da un viaggio filosofico?",
+      "detail": "Nell’ultima puntata, Gioele Pio Fragale torna con la memoria alla Scuola di Belle Arti di Atene e all’incontro con Ioannis Melanitis. Da quel ricordo riemerge una domanda: vedere più immagini significa comprendere di più?",
+      "description": "Il finale di Odisseo Philosophorum torna ad Atene, al ricordo dell’incontro con Ioannis Melanitis e alla differenza tra vedere e comprendere.",
+      "cover": "/assets/odisseo/odisseo-philosophorum-cover.jpg",
+      "coverAlt": "Copertina originale di Odisseo Philosophorum, ultima puntata Ritorno a Itaca.",
+      "coverWidth": 1400,
+      "coverHeight": 1400,
+      "mobileVideo": "Spotify",
+      "spotifyVideoId": "6RVkSwCbG9AMs1xIMSnuIY",
+      "video": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/episode/6RVkSwCbG9AMs1xIMSnuIY"
+        }
+      ],
+      "audio": [],
+      "transcript": null,
+      "transcriptStatus": "non_disponibile",
+      "credits": [
+        "Voce di Gioele Pio Fragale.",
+        "Realizzazione: Agorà – Scuola di Dialogo Socratico e Cittadinanza Attiva APS."
+      ]
     }
   ]
 }
