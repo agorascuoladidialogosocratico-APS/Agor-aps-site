@@ -44,3 +44,8 @@
 html.a11y-high-contrast .od-hero,html.a11y-high-contrast .od-layout>.info-section{background:#fff;color:#1b1009}
 
 .info-breadcrumbs.od-breadcrumbs [aria-current="page"]{color:#f6dfa9}
+
+.od-hero .od-listen{margin-block-start:1.15rem}
+.od-hero .od-listen p{font-weight:750;margin:0 0 .45rem}
+.od-hero .od-listen ul{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:0}
+.od-hero .od-listen li{min-width:0;margin:0}
