@@ -8,3 +8,6 @@ node_modules/
 # PDF.js distributor assets are copied from the pinned npm package during build.
 /progetti/odisseo-philosophorum/sette-sassolini/leggi/vendor/
 /progetti/odisseo-philosophorum/sette-sassolini/leggi/pagine/
+
+# Ambiente di prova PELAGOS: risorse copiate dalla build
+/prova-pelagos/pubblico/

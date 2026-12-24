@@ -1,4 +1,5 @@
 import {handleRegistry} from './registry.js';
+import {handlePelagos} from './pelagos.js';
 import {handleMembersArea} from './members-area.js';
 import {handleTeacherArea} from './teacher-area.js';
 import {handleCandidateGuide} from './candidate-guide.js';
@@ -92,6 +93,7 @@ export default {
  async fetch(request,env){
    const pathname=new URL(request.url).pathname;
    if(pathname==='/tessere'||pathname==='/tessere/'||pathname==='/segreteria/registro-soci'||pathname==='/segreteria/registro-soci/'||pathname.startsWith('/api/tessere/'))return handleRegistry(request,env);
+   if(pathname==='/pelagos'||pathname.startsWith('/pelagos/')||pathname.startsWith('/api/pelagos/')||pathname==='/segreteria/pelagos'||pathname.startsWith('/segreteria/pelagos/'))return handlePelagos(request,env);
    if(pathname==='/soci'||pathname.startsWith('/soci/'))return handleMembersArea(request,env);
    if(pathname==='/guida-candidature'||pathname.startsWith('/guida-candidature/'))return handleCandidateGuide(request,env);
    if(pathname==='/area-docenti/cornaredo'||pathname.startsWith('/area-docenti/cornaredo/'))return handleTeacherArea(request,env);

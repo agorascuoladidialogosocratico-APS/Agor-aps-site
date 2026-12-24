@@ -10,6 +10,10 @@
       "/api/*",
       "/tessere",
       "/tessere/*",
+      "/pelagos",
+      "/pelagos/*",
+      "/segreteria/pelagos",
+      "/segreteria/pelagos/*",
       "/segreteria/registro-soci",
       "/segreteria/registro-soci/*",
       "/area-docenti/*",
@@ -36,6 +40,7 @@
     ]
   },
   "vars": {
+    "PELAGOS_ENABLED": "false",
     "CHAT_MODE": "free-dashboard",
     "CHAT_ENABLED": "false",
     "CHAT_EMAIL_NOTIFICATIONS": "true",
