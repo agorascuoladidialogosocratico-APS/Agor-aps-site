@@ -28,6 +28,9 @@ button,.tasto{font:inherit;font-weight:700;min-height:48px;padding:11px 24px;bor
 </div></fieldset>
 <label class="et campo-nome" for="nome">Nome e cognome (dati di prova)</label>
 <input id="nome" name="nominativo" type="text" value="Persona di Prova" maxlength="160" readonly>
+<label class="et campo-nome" for="cf-demo">Codice fiscale (dato di prova)</label>
+<input id="cf-demo" name="codice-fiscale-demo" type="text" value="CF DIMOSTRATIVO" readonly aria-describedby="cf-nota">
+<p class="nota" id="cf-nota">È un esempio già compilato. Non inserire un codice fiscale reale.</p>
 <div id="disegno"><h2>Firma nel riquadro</h2><p id="come" class="nota">Usa un dito, una penna o il mouse. Fai solo un segno di prova.</p>
 <div id="foglio"><canvas aria-label="Riquadro per la firma" aria-describedby="come"></canvas></div>
 <div class="riga"><button type="button" class="sec" id="cancella">Cancella il segno</button><span id="stato" class="nota" role="status">Riquadro vuoto.</span></div></div>
@@ -37,8 +40,8 @@ button,.tasto{font:inherit;font-weight:700;min-height:48px;padding:11px 24px;bor
 </fieldset></section></form>
 <details id="ricevuta-email" class="carta" hidden>
 <summary>Prova anche la conferma email (facoltativa)</summary>
-<p>Nessun messaggio sarà spedito. Il codice fiscale è mostrato solo come esempio, non serve per confermare l’email.</p>
-<dl><dt>Codice fiscale (esempio)</dt><dd>CF DIMOSTRATIVO</dd><dt>Email (esempio)</dt><dd>partecipante@example.invalid</dd></dl>
+<p>Nessun messaggio sarà spedito. La conferma via email è separata dalla firma.</p>
+<dl><dt>Email (esempio)</dt><dd>partecipante@example.invalid</dd></dl>
 <form id="conferma-email" method="post" action="#" autocomplete="off" aria-label="Conferma email simulata">
 <label class="et" for="demo-otp">Codice di prova: 284615</label>
 <input id="demo-otp" name="codice-prova" type="text" inputmode="numeric" maxlength="6" required pattern="[0-9]{6}" aria-describedby="demo-mail-esito">
