@@ -1,31 +1,76 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "scope": "SEO, GEO, contenuti, distribuzione editoriale Agorà; non digitalizzazione generale",
   "last_verified": {
-    "sitemap_urls": 82,
-    "source": "GitHub main sitemap.xml + GSC via OpenSEO 18/12/2026, 82/82 URL ispezionati; XML pubblico non verificato",
+    "sitemap_urls": 85,
+    "source": "GitHub main sitemap.xml + Google Search Console via OpenSEO, 85/85 URL ispezionati il 26/12/2026; XML pubblico non verificato",
     "services_public": 5,
     "services_google_indexed": 1,
     "editorial_pilot": "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/",
     "editorial_pilot_status": "GSC rilevato non indicizzato al 18/12; HTML pubblico e copertina PR108 non confermati in questo ciclo",
     "backlinks_acquired_confirmed": 0,
-    "google_indexed": 39,
-    "google_discovered_not_indexed": 26,
-    "google_unknown": 17,
+    "google_indexed": 45,
+    "google_discovered_not_indexed": 25,
+    "google_unknown": 15,
     "gsc_final": {
-      "start": "2026-12-09",
-      "end": "2026-12-15",
-      "clicks": 6,
+      "start": "2026-12-16",
+      "end": "2026-12-22",
+      "clicks": 4,
       "impressions": 77,
-      "ctr": 0.07792207792207792,
-      "previous_start": "2026-12-02",
-      "previous_end": "2026-12-08",
-      "previous_clicks": 9,
-      "previous_impressions": 35,
-      "previous_ctr": 0.2571428571428571
+      "ctr": 0.05194805194805195,
+      "average_position": 6.59,
+      "previous_start": "2026-12-09",
+      "previous_end": "2026-12-15",
+      "previous_clicks": 6,
+      "previous_impressions": 77,
+      "previous_ctr": 0.07792207792207792,
+      "previous_average_position": 5.52
     },
-    "sitemap_source_current_urls": 82
+    "sitemap_source_current_urls": 85,
+    "gsc_pages_28d": {
+      "start": "2026-11-26",
+      "end": "2026-12-22",
+      "homepage": {
+        "clicks": 19,
+        "impressions": 97,
+        "position": 3.2
+      },
+      "about": {
+        "clicks": 2,
+        "impressions": 86,
+        "position": 4.4
+      },
+      "dialogue": {
+        "clicks": 0,
+        "impressions": 30,
+        "position": 13
+      },
+      "critical_thinking_practice": {
+        "clicks": 0,
+        "impressions": 40,
+        "position": 10
+      },
+      "services_hub": {
+        "clicks": 1,
+        "impressions": 3,
+        "position": 7
+      },
+      "magazine": {
+        "clicks": 0,
+        "impressions": 13,
+        "position": 6.7
+      }
+    },
+    "gsc_generative_ai": {
+      "start": "2026-11-26",
+      "end": "2026-12-22",
+      "clicks": 7,
+      "impressions": 112,
+      "meaning": "GSC generative AI feature scope, not external LLM citation tracking"
+    },
+    "ga4_key_event_rows": 0,
+    "ga4_qualified_contacts": null
   },
   "series": {
     "path": "seo/plato/episodes.json",
@@ -73,57 +118,42 @@
   "next_actions": [
     {
       "priority": 0,
-      "task": "Acquisire report AI generativa da interfaccia Search Console e osservazioni manuali su Google AI Mode/Overviews; niente attivazione a pagamento.",
+      "task": "Riconciliare PR #77 e #112 sulla pagina Palestra. Mantenere entrambe aperte finché il diff non è consolidato e i test no-JS/mobile/stampa non sono superati.",
       "status": "open"
     },
     {
       "priority": 0,
-      "task": "Richiedere manualmente scansione Google delle 12 priorità; 1/5 servizi indicizzati al 18/12.",
+      "task": "Preparare protezione del modulo /api/contact con Turnstile server-side e rate limiting Cloudflare. Richiedere approvazione specifica prima di aggiungere sitekey/secret o modificare configurazioni Cloudflare.",
+      "status": "approval_required"
+    },
+    {
+      "priority": 0,
+      "task": "Richiedere manualmente scansione GSC per AGORÀ LIBERA, AGOGHÉ MEGARA, profilo istituzionale e pilota didattico; verificare poi con inspect_urls.",
       "status": "open"
     },
     {
       "priority": 0,
-      "task": "Verificare indicizzazione Google e richieste pertinenti delle pagine servizi dopo PR #64; non reinviare URL invariati.",
-      "status": "open"
-    },
-    {
-      "priority": 0,
-      "task": "PR #62: deploy riscontrato in aggregato e IndexNow inviato; verificare ancore esatte appena accessibili",
-      "status": "aggregate_verified_exact_pending"
-    },
-    {
-      "priority": 0,
-      "task": "Richiedere manualmente scansione Google delle 11 priorità; verificare XML sitemap live e campo sito EYP",
+      "task": "Verificare sitemap XML pubblica e crawl completo live; l'attuale censimento 85/85 riguarda l'indice Google, non un crawl HTML.",
       "status": "open"
     },
     {
       "priority": 1,
-      "task": "Verificare fonti primarie e secondarie e riferimento Stephanus del primo episodio",
-      "status": "completed"
+      "task": "Rafforzare /dialogo-socratico/ e /formazione/palestra-pensiero-critico/ con prove e collegamenti contestuali; misurare a finestre mature.",
+      "status": "open"
+    },
+    {
+      "priority": 1,
+      "task": "Rivedere misurazione GA4 e informativa privacy prima di attivare enhanced measurement o nuovi eventi; non interpretare 0 righe key events come zero contatti.",
+      "status": "open"
+    },
+    {
+      "priority": 1,
+      "task": "Verificare backlink effettivi da European Youth Portal, Spazi Esclusi e partner, senza outreach automatico.",
+      "status": "open"
     },
     {
       "priority": 2,
-      "task": "Revisionare prototipo PL-01 V2; verificare trascrizione e sottotitoli, approvare e trasferire solo asset finale",
-      "status": "qa_pending"
-    },
-    {
-      "priority": 3,
-      "task": "Trasferire dossier PL-01 al CMS dopo verifica della coda e limite giornaliero; confermare build e URL pubblico",
-      "status": "completed"
-    },
-    {
-      "priority": 4,
-      "task": "Controllare indicizzazione 5 servizi e articolo pilota; verificare fonti e opportunità backlink",
-      "status": "open"
-    },
-    {
-      "priority": 5,
-      "task": "Raccogliere metriche reali a 7/28 giorni e decidere temi/format successivi",
-      "status": "open"
-    },
-    {
-      "priority": 0,
-      "task": "Verificare sitemap live e richiedere scansione manuale GSC delle 10 priorità; report 2026-12-06",
+      "task": "Eseguire baseline gratuita delle 38 domande GEO solo tramite osservazioni dirette registrate; tracker OpenSEO non configurato e nessuna risposta esterna misurata.",
       "status": "open"
     }
   ],
@@ -958,5 +988,165 @@
       "CWV reali, osservazioni IA indipendenti"
     ],
     "credits_purchased": 0
+  },
+  "cycle_2026_12_26": {
+    "date": "2026-12-26",
+    "head_checked": "c13091741f9c90791cd4cc34c96749cca6d03af6",
+    "report": "seo/reports/2026-12-26.md",
+    "sitemap_source_urls": 85,
+    "gsc_index_census": {
+      "requested": 85,
+      "returned": 85,
+      "api_errors": 0,
+      "indexed": 45,
+      "discovered_not_indexed": 25,
+      "unknown_to_google": 15,
+      "google_canonical_mismatch_on_indexed": 0
+    },
+    "gsc_final": {
+      "current_start": "2026-12-16",
+      "current_end": "2026-12-22",
+      "clicks": 4,
+      "impressions": 77,
+      "ctr": 0.05194805194805195,
+      "average_position": 6.59,
+      "previous_start": "2026-12-09",
+      "previous_end": "2026-12-15",
+      "previous_clicks": 6,
+      "previous_impressions": 77,
+      "previous_ctr": 0.07792207792207792,
+      "previous_average_position": 5.52
+    },
+    "gsc_near_positions": [
+      {
+        "query": "agorà catania",
+        "page": "/",
+        "position": 20,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "query": "gioele pio fragale",
+        "page": "/servizi/",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0
+      }
+    ],
+    "gsc_top_pages_28d": {
+      "homepage": {
+        "clicks": 19,
+        "impressions": 97,
+        "position": 3.2
+      },
+      "about": {
+        "clicks": 2,
+        "impressions": 86,
+        "position": 4.4
+      },
+      "projects": {
+        "clicks": 2,
+        "impressions": 17,
+        "position": 4.9
+      },
+      "dialogue": {
+        "clicks": 0,
+        "impressions": 30,
+        "position": 13
+      },
+      "critical_thinking_practice": {
+        "clicks": 0,
+        "impressions": 40,
+        "position": 10
+      },
+      "services_hub": {
+        "clicks": 1,
+        "impressions": 3,
+        "position": 7
+      },
+      "magazine": {
+        "clicks": 0,
+        "impressions": 13,
+        "position": 6.7
+      }
+    },
+    "gsc_generative_ai": {
+      "start": "2026-11-26",
+      "end": "2026-12-22",
+      "clicks": 7,
+      "impressions": 112,
+      "meaning": "Google AI features, not external assistant citations"
+    },
+    "index_priority_status": {
+      "indexed": [
+        "/",
+        "/formazione/",
+        "/formazione/generatore-domande-socratiche/",
+        "/formazione/palestra-pensiero-critico/",
+        "/servizi/",
+        "/dialogo-socratico/"
+      ],
+      "discovered_not_indexed": [
+        "/progetti/agora-libera/",
+        "/progetti/agoghe-megara/",
+        "/servizi/consulenza-filosofica/"
+      ],
+      "unknown": [
+        "/chi-siamo/gioele-pio-fragale/",
+        "/magazine/laboratorio-dialogo-socratico-scuola-45-minuti/"
+      ]
+    },
+    "ga4": {
+      "key_event_rows": 0,
+      "measurement_health_issues": [
+        "enhanced_measurement_disabled",
+        "site_search_measurement_disabled"
+      ],
+      "key_events_configured": [
+        "purchase",
+        "close_convert_lead",
+        "qualify_lead"
+      ],
+      "qualified_contacts": null
+    },
+    "antispam": {
+      "window": "2026-11-18..2026-12-22",
+      "form_generated_spam_price_messages": 8,
+      "observed_languages": [
+        "Spanish",
+        "Catalan",
+        "Icelandic",
+        "Armenian",
+        "Malay",
+        "Greek"
+      ],
+      "additional_abusive_form_message": 1,
+      "source": "Gmail subjects and bodies generated by Worker /api/contact; sample body read-only confirmed form submission",
+      "honeypot": "website field exists and is checked, but automated submissions passed with empty value",
+      "server_rate_limit": false,
+      "turnstile": false,
+      "infra_changes": false
+    },
+    "geo": {
+      "prompt_count": 38,
+      "tracker_configured": false,
+      "external_ai_runs": 0,
+      "credits_spent": 0
+    },
+    "pr77": {
+      "state": "open",
+      "mergeable": false
+    },
+    "pr112": {
+      "state": "open_draft",
+      "mergeable": false
+    },
+    "keyword_map_updated": false,
+    "reason_keyword_map": "No stable query evidence; the two position 8–20 results each have one impression only.",
+    "full_live_crawl": false,
+    "public_sitemap_xml_verified": false,
+    "live_browser_qa": false,
+    "lighthouse_new_run": false,
+    "credits_spent": 0
   }
 }
