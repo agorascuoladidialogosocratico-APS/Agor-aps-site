@@ -1,21 +1,10 @@
 {
-  "generated_at": "2026-12-26T14:32:47+01:00",
+  "generated_at": "2026-12-27T14:46:08+01:00",
   "status": "checked",
   "scope": "Segnalazioni RSS automatiche da verificare; non dimostrano bandi aperti",
   "sources_checked": 7,
   "sources_total": 7,
   "alerts": [
-    {
-      "id": "e507cd57ca78a706",
-      "title": "Chirurgia vascolare Vittoria: al via al Guzzardi con l'ASP - Quotidiano di Ragusa",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXR4TTRXTXc1aVNZQ2FaMjd2WkVYdWdhdXNmQW5GRzJjOG9fTVF3U2haZkRRTUM5ZmZLZERud000bUc1ckJndnczNzlfaUVnMTBJNHJRbGhCU2NsNV9ZRVZFTUphVHRpUXhSLXBUeU1uQ1RFRXQzTExUb2RhYWJfeHdHMElEMnhPTVFBTkloaE9iWHlieEswRXg2X3RxLS1JOEw2bFRWM3FPOWd2YklObg?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2026-09-28",
-      "verified": false,
-      "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
     {
       "id": "8a8b00098cc13407",
       "title": "Prevenzione, chirurgia mininvasiva e sanità d'iniziativa: la sfida alle patologie vascolari e croniche - AgrigentoNotizie",
@@ -24,7 +13,7 @@
       "date": "2026-09-26",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -35,7 +24,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -46,7 +35,7 @@
       "date": "2026-03-03",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -57,7 +46,7 @@
       "date": "2025-10-20",
       "verified": false,
       "first_seen": "2026-11-16T10:14:22+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -68,7 +57,7 @@
       "date": "2025-10-20",
       "verified": false,
       "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -79,7 +68,7 @@
       "date": "2025-10-14",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -90,7 +79,7 @@
       "date": "2025-08-16",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -101,7 +90,7 @@
       "date": "2025-08-08",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
       "new": false
     },
     {
@@ -110,6 +99,182 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjVhVDlqXzRjcHVpejFoMl9GV0xZWEtiRGRUTTR2czJhWHNBMGxrRlBBMjVzZUFNSWxudk9rTE1DaGhkMjhHb3d5RXJ4em9CZlkzWlNySW41dTJJeDZCREExYzFLdlVzTlFKT1RlTHBlNWx0Q0tnZ2plN1p3eFMwT2R5S2tDdw?oc=5",
       "source": "Ricerca RSS 6",
       "date": "2025-07-31",
+      "verified": false,
+      "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "3f23f7bf694e7009",
+      "title": "Ospedale Papardo, UIL, \"riduzioni posti letto chirurgie vascolari e plastica e soppressione ricoveri ocnologia sono punto di non ritorno\" - Voce di Popolo",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeTVDNjlzNHZsbjZUblZrS3pKaHBuc3A4MTNYcllyRFNYSHpZTzBnVUZLV3ZtenlrcTdNc2NfRzB4NnJjWmswdHJldFBESERLdWhHaVEySDdGM0N6RW9lRGR0MENCaGx3Skh5elZwUmlLQ0kwcUpOOHRmYlo1SnRZNEZwV2dNLVZwNVh0MENFZXI4aHc2cDdqVk9PT2xwTWUxVG85Um8zRzBXQklScUtRdWFZRWpEaS16UEFVZ3JGdy1KN21VWV8tRzJrX3ZHQ2twVlMwN1VoLWg2Nkh3SFVnVzBPYklMbVI4dTlheDRIU0FpZWNBV1YzajhmcHg3ekdnZW5j?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2024-10-18",
+      "verified": false,
+      "first_seen": "2026-12-26T14:32:47+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "ecae380d8d6a34b1",
+      "title": "Chirurgia vascolare, il nuovo primario è Stefano Aldo Ferrari: cercheremo di potenziare l’attività in tutti i presidi ospedalieri - Il Giorno",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1VHQ3VZcnluRzdFd0xLcGVoMXZ3Z3RXdHpRaFI3UV9tZk9taGtBb0p0UGFQQUFDblBzZkViT0FrempJQkx1MEhvTEdXV3NCcjk5Rjh2M3ZQSUhSd0NSc0U3MU56TkJrVXVMYzIzeG5SdWdXU1cyZTRsTFBjT2RpX1E1VEt2c2ZEWTZwTkJYRV9BYnV0UFZqME5FNW5sQk0?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2024-09-21",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "0dc24a7e645eec42",
+      "title": "Chirurgia vascolare con tecniche mininvasive, l'approfondimento con Giuseppe D'Arrigo - CLICCA E GUARDA IL VIDEO - Sicilia Medica",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTGhURGN6VndlRmFzbXdkNGxoaS1jVmotRm9BUUFEeUFFYm5CdkFpYU9GYTl2VUFya29iZVhNWDNmOTMwVzFXUV9YeHV2eTltUzVCQ1hMU2F2STZvdGpoSU5EWDd0aDZrSXBpeUlxRVlocGtGUVdIUndITFphMFdkNGtiMXNQWkVrUkNOanBIQ2hrbFZMVXlqUnczNWgzRlM1QzJsRk1BUnNCdi1Zb1F5WEF6ZG9KZWZnOUtWcUF2RGtORXJHb0RFaG1ZQThobEhHZmpOY3hwYkdQYTlHNmNMcXJJcw?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2022-11-13",
+      "verified": false,
+      "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "6d37fb525ea80beb",
+      "title": "Patti: Salvatore Barbera alla guida del reparto di Chirurgia Vascolare dell’ospedale - GLPress",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemljeU1aU2c2M1pxTWNPdUdZdHFXaVRfbXluazA0LXl6c1lTdVQ1MDFkVExIaHd4Q2pMOFdEYkk3S2t3TG51elp6QWx5V2Myb2xGVHhFSjlrYzJFYm1rNHowUDJFVjZKZjZqOHlVYk50c3ZrNXdLMnRqUUxPTWxHdXRHZHVWNmFidHBnYThFejRZYUxYbk1pY1lieTRnRU5Lb0ktRXNCWFNSZw?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2022-07-19",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "2dbd7c8967c268d9",
+      "title": "Dalla Sicilia al 'Di Venere' per un delicato intervento di chirurgia vascolare: operazione eseguita con successo - BariToday",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjdvVWhlV0dtazRtZVN3N3hENERmVkc0OE9qOVdiTTk0cUd2SDhycTBJUDAzeFhYYlpZbVkydlVYWE1mMVV5RW9xMkk0TlZsMDFLTDJCdEFXNU5tSHBoUGpYZFRXWkVnZmhmYXV4NkplOHlJVUROdG5veVFKVTBtckY4TE95ZFI5c2R3?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2021-06-18",
+      "verified": false,
+      "first_seen": "2026-12-15T03:23:03+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "daf41f6fb6bb191a",
+      "title": "Sanità, Li Destri nuovo direttore di chirurgia vascolare dell’ospedale di Vittoria e Comiso - Giornale di Sicilia",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZ0ZwUklFTGptZ1c3bkxXTm55YWstQjRNNlBRaTB0aHBNN3JzRkNBa0VHdVlLSDR4Z0RhYnVDZk1SR2dMMEpwX1FMOUF2dW9JVjZJMUx6X3JSZDBBM2U0b0tQeWRMdTIyOEo4SndKTjh1VGNaWm0tQmNWek53bmw1OGp6SXY5eHQ1SWVlQUFhaVo3aUYycFdXMVpPb0FzNU5UcUhaaV9SQm8xZnJydE1tN1lORTZJZlJiTHRpbTk1MUVQQzlhWERXMm94SGc4U25YZGhGYkQySEtHZHFUdU9YWThVVTRNSEd1bmpxcmVpaERRckM4WElLUm55TGVucGJDWEV1aVhDb1o?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2021-02-19",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "a55c8339e62b3769",
+      "title": "Ospedale di Vittoria, nuovo direttore della Chirurgia vascolare - in sanitas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzFOR2huNUkzUFZ3NWpNNU41WHJuYk9uRzNUdzEyRG13eldMVFJrTnh1MHZhcjFXVXpuZzJXMXozZU0tUE1TZUw3WjZoc0dVTkdDdXNLOWNkM0JaZTJTOUxZNVY0Uk9vUEN6T3dXMWJsdzRhY1JrOTJfYzJpS0hnakg2MjBvZzluN0RYZEU1eVo4T0VJT1lNRnlzcEk0YVpVb3VVTmppbzEzM2gtZDluR3JyUDk1dkFrSWxmQk9UQQ?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2021-02-18",
+      "verified": false,
+      "first_seen": "2026-11-19T08:47:15+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "c0ba179a0566c22f",
+      "title": "Giuseppe D’Arrigo è il nuovo direttore dell’UOC di Chirurgia Vascolare del Garibaldi di Catania - Costruire Salute",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRlFpNUV1YXFmWkc2aXZwZjRIX2Z2dFc1QmVSSFJaTy0yUF9vOVI5bEQ5OGZLMFlic1h4QlVnQ1AzT3FnTkZxOTQ2YmlSSUlKUjZ5MUNocFFxRGx1allWR2dBemVnS2NGLUtOQU5MNXg5ZGV4dEtZdGd1NzRQbDh1MlMya3BybzdMd2J2d0JyQ21PVmxoNlNobi12WFlFWUdjaG83c2lqVUdYdTgyaTY4c0lXWTBtclRjMm01VWRvT3VyTDBzQWJ0SmtyRnNaVWNEUFB5c3lRZ2Nkb2ZENUJsbVlqSHhYYy10d1c4?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2020-03-03",
+      "verified": false,
+      "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "873dcb5df39130af",
+      "title": "Sanità: D'Arrigo direttore Uoc Chirurgia vascolare Garibaldi - ANSA",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaFNSTXNTcWFxbko2OHo4bmNzSXhkTVFjdlZEb0xDWXBtUktQclJGZHpLTHQtLXNLN2RmT2Y5bFBpUHBpcTg0c09OTHRSdkd6Z3NjTDJpQ0tMcWtZdVFhLTMxajhmMXN6WXQtU192NEdKVXpDVUVYX3ZxeXpQUVAtRWpsMlV2cFFOVzlUWFUwWVFWRHA3T1FkQjl4VVBVQTdkeTViNUtCb1Zlbk8wWFZCdE1fMVpaRXczT2VYV2QzdzhYSjR5M2FweUpyUlBGcXM0TGVIT29yQjBmVGZhQm9XT004OEJTY1RVYXRSTGNRNVlKcHUz0gH6AUFVX3lxTFBCN3p6TnlpWFFyUlBGRFpQM2stanhUM3ctcXpPWjFPV3MzLTktYi1IZUE4c1Zwd0s0SHpnWkRKaGhmMm03SG16bVhoT2ZJbVJQeUFFRm9lUGdBTDhRWWZqVU5TaHhBNmdiUmpSR2RSWFpqUjF6eGVqeWxqYldHSHpxVUhiczlZYWxpVnZaV2ZMMTRHRmNqLU0yUktucEZQR09QYUh5dkI4MWRtTDNhMzZWWVVZQVZnRzNyejBiaWFTT3B5YmlpN3NIdUtocDRSRk9NZGFzcGU4anRscmlQUS1SenRTSFlmYmRlV2U1UHFPRWhMWXVudGNNT2c?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2020-03-03",
+      "verified": false,
+      "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "9ed406bb8a8ddf44",
+      "title": "La chirurgia vascolare all’Ospedale del Mare - TuttoSanità",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92RUxkY25WQ2w2cTJ6a3IyX3VPNnNZa3RHbEtlX3hWMHV2MXVBcTBTV19DUTZHTm9xYTJQbzVJTW1FbGhDb1Y4eWRiRmtJUl9fc3dtNnR2MkJIam5mOUREWTZ0U3UxdWtiSEQzVmlvR2ZEQ0hIV2pmMlE0eGU?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2019-12-12",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "71529af27ab958c0",
+      "title": "Chirurgia vascolare e Ortopedia al top al Sant'Elia di Caltanissetta: ricostruito il braccio a una ventenne - Seguonews",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd29pdmw0Qm1TMFJaZWxSNjZWaXhxdWhGY09TS1VJZ2tDVEFkbnlDR0llQV82bWxibzhUUVp2eGtXU3ZOX1NzZDhDQkdLNVF1aUotZTZ5SVpzaHNiSTV6S01MbXBfT0M2a0Z1NnV4Ym9vOVlJdDNQZEhKclZDalViWmZzLWZZRF9xVHlYX3pYYWREQXFkcTFHQ2IxaWRibWtRRzh3ZzhNbTBWYmNwbVBXaDlhS2NTLUFxeFpQLQ?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2019-12-10",
+      "verified": false,
+      "first_seen": "2026-11-15T23:16:12+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "cdd66772b8a17379",
+      "title": "Punti di forza e criticità dell’Ospedale del Mare. Congresso con un focus sulla Chirurgia vascolare - insalutenews.it",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODhQaG5MSUlkbXRuZlpNNU1Ndi1hbXZsU2hlQy1PdWZoNW5odG8zUS1QVGJtb3ZKRGhxS1dMMDE5ckJCWFduU1NfOVNCQjAzN0hSbjJLQlZ4dFNGWUIwSkJEYlBWSWxnNy1YcmE3Q3RNZm5La0pGbmtRbEdjd2JabjJoS0g3SDZ1cmVRNVVWd2RoN0dHYkhQUG5hQXJtaDdsSXN2d1lhLXRZNEJLX2UtbGQtY2dLdWFiZmNlUWpTSzVDV2FqVXV6TWNrYzV6WWtMZEE?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2019-12-02",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "f7f90f68abdc0f32",
+      "title": "Buona sanità al Policlinico, intervento complesso dell'equipe di Chirurgia vascolare: salvato un licatese - BlogSicilia",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaFhLaDZ6RWxSYldPT18xMXNKdVF5RlctU1EydG5WMWxFazNabXVvNWpVY1kxS0JmZ2lTdG45UDJLclg3RnA4SW5mUTVwQ1phYlg2QnhjSHZjaENUazJhcGw0Z05wLUVfOFlzMEtFOGprLU9pcTczZkZid1ZTUTlSOXFqTFM5c0JKVHByTDBsWXk4OVJqTjVHWlBmaVBFU1ZkYXJFMVdRUzBuTFNLZU1WSFd3d3NBbzF1TWxlX3NDeVo4bWFnNzZiUnpua0RibnlDMnZjUDhlN2dRQXF5V3c?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2019-03-30",
+      "verified": false,
+      "first_seen": "2026-11-25T08:53:49+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "129f3d0d46e1ed17",
+      "title": "\"San Giovanni di Dio\", una sala operatoria per Chirurgia vascolare - AgrigentoNotizie",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONE9OajJZQlRjbnRWSzNrWjV5WThfTnE1LS1WQ0xMWFBzSThzR2pwQ0pCXzB4QWdGRGg0cUJqUk50bWJYbkFMa3oxbFV6RHU3eWNibmtXY1kyUGMtdkdiZDFZelBPTkI0VUdENXNDeHZadkJfR3E2V1BoaURJaWFiSHYzNWZFc2EwanV3RzJ3YXFaT3NEU2Z5RUFtUUF2c0RVY0hHcWV5NWFuTFh0Mm9aRmZJUQ?oc=5",
+      "source": "Ricerca RSS 1",
+      "date": "2018-12-10",
+      "verified": false,
+      "first_seen": "2026-11-24T08:51:13+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "c2dfde0edeec448c",
+      "title": "Chirurgia vascolare al S.Antonio Abate, convenzione tra l'Asp di Trapani e il Civico di Palermo - BlogSicilia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpIX19qRHRCSWZreDNuUDdMZVByTnZOV0tTbE1uWmtHM1VDVzRGY2NBWVB4WFBCRXk2LTJYVkhpTEJ4OHltODlXYmNaNUN6aEpsSE1SY2lpTXRoMUpHa0t1LTlmZ0dwWEJoTDBVWmEtY0YtNktjMm14eHNiMTdJR1lDaEFhZEFEaHllcGVnVHRLNzllczBCQl95dldjVjFsVU8wbktRelp3b0RuNHZhZGsyR1R0RmJOeVhOVURCZGh4Q3UwNEtpdExLRm8wVzR1QUE?oc=5",
+      "source": "Ricerca RSS 2",
+      "date": "2017-10-13",
+      "verified": false,
+      "first_seen": "2026-11-19T08:47:15+01:00",
+      "last_seen": "2026-12-27T14:46:08+01:00",
+      "new": false
+    },
+    {
+      "id": "e507cd57ca78a706",
+      "title": "Chirurgia vascolare Vittoria: al via al Guzzardi con l'ASP - Quotidiano di Ragusa",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXR4TTRXTXc1aVNZQ2FaMjd2WkVYdWdhdXNmQW5GRzJjOG9fTVF3U2haZkRRTUM5ZmZLZERud000bUc1ckJndnczNzlfaUVnMTBJNHJRbGhCU2NsNV9ZRVZFTUphVHRpUXhSLXBUeU1uQ1RFRXQzTExUb2RhYWJfeHdHMElEMnhPTVFBTkloaE9iWHlieEswRXg2X3RxLS1JOEw2bFRWM3FPOWd2YklObg?oc=5",
+      "source": "Ricerca RSS 6",
+      "date": "2026-09-28",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
       "last_seen": "2026-12-26T14:32:47+01:00",
@@ -127,28 +292,6 @@
       "new": false
     },
     {
-      "id": "3f23f7bf694e7009",
-      "title": "Ospedale Papardo, UIL, \"riduzioni posti letto chirurgie vascolari e plastica e soppressione ricoveri ocnologia sono punto di non ritorno\" - Voce di Popolo",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeTVDNjlzNHZsbjZUblZrS3pKaHBuc3A4MTNYcllyRFNYSHpZTzBnVUZLV3ZtenlrcTdNc2NfRzB4NnJjWmswdHJldFBESERLdWhHaVEySDdGM0N6RW9lRGR0MENCaGx3Skh5elZwUmlLQ0kwcUpOOHRmYlo1SnRZNEZwV2dNLVZwNVh0MENFZXI4aHc2cDdqVk9PT2xwTWUxVG85Um8zRzBXQklScUtRdWFZRWpEaS16UEFVZ3JGdy1KN21VWV8tRzJrX3ZHQ2twVlMwN1VoLWg2Nkh3SFVnVzBPYklMbVI4dTlheDRIU0FpZWNBV1YzajhmcHg3ekdnZW5j?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2024-10-18",
-      "verified": false,
-      "first_seen": "2026-12-26T14:32:47+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": true
-    },
-    {
-      "id": "ecae380d8d6a34b1",
-      "title": "Chirurgia vascolare, il nuovo primario è Stefano Aldo Ferrari: cercheremo di potenziare l’attività in tutti i presidi ospedalieri - Il Giorno",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1VHQ3VZcnluRzdFd0xLcGVoMXZ3Z3RXdHpRaFI3UV9tZk9taGtBb0p0UGFQQUFDblBzZkViT0FrempJQkx1MEhvTEdXV3NCcjk5Rjh2M3ZQSUhSd0NSc0U3MU56TkJrVXVMYzIzeG5SdWdXU1cyZTRsTFBjT2RpX1E1VEt2c2ZEWTZwTkJYRV9BYnV0UFZqME5FNW5sQk0?oc=5",
-      "source": "Ricerca RSS 2",
-      "date": "2024-09-21",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
       "id": "94dd51d49228979b",
       "title": "Ospedale Garibaldi di Catania, concorso per dirigente medico di chirurgia vascolare: il bando - Giornale di Sicilia",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQLXNRY0xzbDNRdUd6aVdqSzcwNUtJZU11Vi01S1Q2NTBEbVFhbFZaV0RlV0NSTzI4MHVLVWFVNUxlRkNvMTBPYzU0Z09FdWNOdTl6NmhoQ2FWekc3TE0wUGFhVm5qR2Z1UkFtSV9lVDVXUmdmay1JTjBSNkZFXzFUWnhmUDZsWXlwN0VZbUE2eUNuVE9JTGZ3MGNMRnVLRXZIaUhJNUhJUHkzOW9jaW9Xd0d1aVFsdmRfUXg5dUZFc2xXV1dUQ09vbk1BMUdSem1GYmZjWHVCUHUxNHhaN0txRnEwazZRZ2FjNEFYRjRQM2M2eDFfUl9jX1hVLXRISmloZ1VvOURjQU5ieFR4MGc?oc=5",
@@ -156,138 +299,6 @@
       "date": "2024-06-04",
       "verified": false,
       "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "0dc24a7e645eec42",
-      "title": "Chirurgia vascolare con tecniche mininvasive, l'approfondimento con Giuseppe D'Arrigo - CLICCA E GUARDA IL VIDEO - Sicilia Medica",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTGhURGN6VndlRmFzbXdkNGxoaS1jVmotRm9BUUFEeUFFYm5CdkFpYU9GYTl2VUFya29iZVhNWDNmOTMwVzFXUV9YeHV2eTltUzVCQ1hMU2F2STZvdGpoSU5EWDd0aDZrSXBpeUlxRVlocGtGUVdIUndITFphMFdkNGtiMXNQWkVrUkNOanBIQ2hrbFZMVXlqUnczNWgzRlM1QzJsRk1BUnNCdi1Zb1F5WEF6ZG9KZWZnOUtWcUF2RGtORXJHb0RFaG1ZQThobEhHZmpOY3hwYkdQYTlHNmNMcXJJcw?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2022-11-13",
-      "verified": false,
-      "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "6d37fb525ea80beb",
-      "title": "Patti: Salvatore Barbera alla guida del reparto di Chirurgia Vascolare dell’ospedale - GLPress",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemljeU1aU2c2M1pxTWNPdUdZdHFXaVRfbXluazA0LXl6c1lTdVQ1MDFkVExIaHd4Q2pMOFdEYkk3S2t3TG51elp6QWx5V2Myb2xGVHhFSjlrYzJFYm1rNHowUDJFVjZKZjZqOHlVYk50c3ZrNXdLMnRqUUxPTWxHdXRHZHVWNmFidHBnYThFejRZYUxYbk1pY1lieTRnRU5Lb0ktRXNCWFNSZw?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2022-07-19",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "daf41f6fb6bb191a",
-      "title": "Sanità, Li Destri nuovo direttore di chirurgia vascolare dell’ospedale di Vittoria e Comiso - Giornale di Sicilia",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZ0ZwUklFTGptZ1c3bkxXTm55YWstQjRNNlBRaTB0aHBNN3JzRkNBa0VHdVlLSDR4Z0RhYnVDZk1SR2dMMEpwX1FMOUF2dW9JVjZJMUx6X3JSZDBBM2U0b0tQeWRMdTIyOEo4SndKTjh1VGNaWm0tQmNWek53bmw1OGp6SXY5eHQ1SWVlQUFhaVo3aUYycFdXMVpPb0FzNU5UcUhaaV9SQm8xZnJydE1tN1lORTZJZlJiTHRpbTk1MUVQQzlhWERXMm94SGc4U25YZGhGYkQySEtHZHFUdU9YWThVVTRNSEd1bmpxcmVpaERRckM4WElLUm55TGVucGJDWEV1aVhDb1o?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2021-02-19",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "a55c8339e62b3769",
-      "title": "Ospedale di Vittoria, nuovo direttore della Chirurgia vascolare - in sanitas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzFOR2huNUkzUFZ3NWpNNU41WHJuYk9uRzNUdzEyRG13eldMVFJrTnh1MHZhcjFXVXpuZzJXMXozZU0tUE1TZUw3WjZoc0dVTkdDdXNLOWNkM0JaZTJTOUxZNVY0Uk9vUEN6T3dXMWJsdzRhY1JrOTJfYzJpS0hnakg2MjBvZzluN0RYZEU1eVo4T0VJT1lNRnlzcEk0YVpVb3VVTmppbzEzM2gtZDluR3JyUDk1dkFrSWxmQk9UQQ?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2021-02-18",
-      "verified": false,
-      "first_seen": "2026-11-19T08:47:15+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "c0ba179a0566c22f",
-      "title": "Giuseppe D’Arrigo è il nuovo direttore dell’UOC di Chirurgia Vascolare del Garibaldi di Catania - Costruire Salute",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRlFpNUV1YXFmWkc2aXZwZjRIX2Z2dFc1QmVSSFJaTy0yUF9vOVI5bEQ5OGZLMFlic1h4QlVnQ1AzT3FnTkZxOTQ2YmlSSUlKUjZ5MUNocFFxRGx1allWR2dBemVnS2NGLUtOQU5MNXg5ZGV4dEtZdGd1NzRQbDh1MlMya3BybzdMd2J2d0JyQ21PVmxoNlNobi12WFlFWUdjaG83c2lqVUdYdTgyaTY4c0lXWTBtclRjMm01VWRvT3VyTDBzQWJ0SmtyRnNaVWNEUFB5c3lRZ2Nkb2ZENUJsbVlqSHhYYy10d1c4?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2020-03-03",
-      "verified": false,
-      "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "873dcb5df39130af",
-      "title": "Sanità: D'Arrigo direttore Uoc Chirurgia vascolare Garibaldi - ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaFNSTXNTcWFxbko2OHo4bmNzSXhkTVFjdlZEb0xDWXBtUktQclJGZHpLTHQtLXNLN2RmT2Y5bFBpUHBpcTg0c09OTHRSdkd6Z3NjTDJpQ0tMcWtZdVFhLTMxajhmMXN6WXQtU192NEdKVXpDVUVYX3ZxeXpQUVAtRWpsMlV2cFFOVzlUWFUwWVFWRHA3T1FkQjl4VVBVQTdkeTViNUtCb1Zlbk8wWFZCdE1fMVpaRXczT2VYV2QzdzhYSjR5M2FweUpyUlBGcXM0TGVIT29yQjBmVGZhQm9XT004OEJTY1RVYXRSTGNRNVlKcHUz0gH6AUFVX3lxTFBCN3p6TnlpWFFyUlBGRFpQM2stanhUM3ctcXpPWjFPV3MzLTktYi1IZUE4c1Zwd0s0SHpnWkRKaGhmMm03SG16bVhoT2ZJbVJQeUFFRm9lUGdBTDhRWWZqVU5TaHhBNmdiUmpSR2RSWFpqUjF6eGVqeWxqYldHSHpxVUhiczlZYWxpVnZaV2ZMMTRHRmNqLU0yUktucEZQR09QYUh5dkI4MWRtTDNhMzZWWVVZQVZnRzNyejBiaWFTT3B5YmlpN3NIdUtocDRSRk9NZGFzcGU4anRscmlQUS1SenRTSFlmYmRlV2U1UHFPRWhMWXVudGNNT2c?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2020-03-03",
-      "verified": false,
-      "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "9ed406bb8a8ddf44",
-      "title": "La chirurgia vascolare all’Ospedale del Mare - TuttoSanità",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92RUxkY25WQ2w2cTJ6a3IyX3VPNnNZa3RHbEtlX3hWMHV2MXVBcTBTV19DUTZHTm9xYTJQbzVJTW1FbGhDb1Y4eWRiRmtJUl9fc3dtNnR2MkJIam5mOUREWTZ0U3UxdWtiSEQzVmlvR2ZEQ0hIV2pmMlE0eGU?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2019-12-12",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "71529af27ab958c0",
-      "title": "Chirurgia vascolare e Ortopedia al top al Sant'Elia di Caltanissetta: ricostruito il braccio a una ventenne - Seguonews",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd29pdmw0Qm1TMFJaZWxSNjZWaXhxdWhGY09TS1VJZ2tDVEFkbnlDR0llQV82bWxibzhUUVp2eGtXU3ZOX1NzZDhDQkdLNVF1aUotZTZ5SVpzaHNiSTV6S01MbXBfT0M2a0Z1NnV4Ym9vOVlJdDNQZEhKclZDalViWmZzLWZZRF9xVHlYX3pYYWREQXFkcTFHQ2IxaWRibWtRRzh3ZzhNbTBWYmNwbVBXaDlhS2NTLUFxeFpQLQ?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2019-12-10",
-      "verified": false,
-      "first_seen": "2026-11-15T23:16:12+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "cdd66772b8a17379",
-      "title": "Punti di forza e criticità dell’Ospedale del Mare. Congresso con un focus sulla Chirurgia vascolare - insalutenews.it",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODhQaG5MSUlkbXRuZlpNNU1Ndi1hbXZsU2hlQy1PdWZoNW5odG8zUS1QVGJtb3ZKRGhxS1dMMDE5ckJCWFduU1NfOVNCQjAzN0hSbjJLQlZ4dFNGWUIwSkJEYlBWSWxnNy1YcmE3Q3RNZm5La0pGbmtRbEdjd2JabjJoS0g3SDZ1cmVRNVVWd2RoN0dHYkhQUG5hQXJtaDdsSXN2d1lhLXRZNEJLX2UtbGQtY2dLdWFiZmNlUWpTSzVDV2FqVXV6TWNrYzV6WWtMZEE?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2019-12-02",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "f7f90f68abdc0f32",
-      "title": "Buona sanità al Policlinico, intervento complesso dell'equipe di Chirurgia vascolare: salvato un licatese - BlogSicilia",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaFhLaDZ6RWxSYldPT18xMXNKdVF5RlctU1EydG5WMWxFazNabXVvNWpVY1kxS0JmZ2lTdG45UDJLclg3RnA4SW5mUTVwQ1phYlg2QnhjSHZjaENUazJhcGw0Z05wLUVfOFlzMEtFOGprLU9pcTczZkZid1ZTUTlSOXFqTFM5c0JKVHByTDBsWXk4OVJqTjVHWlBmaVBFU1ZkYXJFMVdRUzBuTFNLZU1WSFd3d3NBbzF1TWxlX3NDeVo4bWFnNzZiUnpua0RibnlDMnZjUDhlN2dRQXF5V3c?oc=5",
-      "source": "Ricerca RSS 6",
-      "date": "2019-03-30",
-      "verified": false,
-      "first_seen": "2026-11-25T08:53:49+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "129f3d0d46e1ed17",
-      "title": "\"San Giovanni di Dio\", una sala operatoria per Chirurgia vascolare - AgrigentoNotizie",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONE9OajJZQlRjbnRWSzNrWjV5WThfTnE1LS1WQ0xMWFBzSThzR2pwQ0pCXzB4QWdGRGg0cUJqUk50bWJYbkFMa3oxbFV6RHU3eWNibmtXY1kyUGMtdkdiZDFZelBPTkI0VUdENXNDeHZadkJfR3E2V1BoaURJaWFiSHYzNWZFc2EwanV3RzJ3YXFaT3NEU2Z5RUFtUUF2c0RVY0hHcWV5NWFuTFh0Mm9aRmZJUQ?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2018-12-10",
-      "verified": false,
-      "first_seen": "2026-11-24T08:51:13+01:00",
-      "last_seen": "2026-12-26T14:32:47+01:00",
-      "new": false
-    },
-    {
-      "id": "c2dfde0edeec448c",
-      "title": "Chirurgia vascolare al S.Antonio Abate, convenzione tra l'Asp di Trapani e il Civico di Palermo - BlogSicilia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWpIX19qRHRCSWZreDNuUDdMZVByTnZOV0tTbE1uWmtHM1VDVzRGY2NBWVB4WFBCRXk2LTJYVkhpTEJ4OHltODlXYmNaNUN6aEpsSE1SY2lpTXRoMUpHa0t1LTlmZ0dwWEJoTDBVWmEtY0YtNktjMm14eHNiMTdJR1lDaEFhZEFEaHllcGVnVHRLNzllczBCQl95dldjVjFsVU8wbktRelp3b0RuNHZhZGsyR1R0RmJOeVhOVURCZGh4Q3UwNEtpdExLRm8wVzR1QUE?oc=5",
-      "source": "Ricerca RSS 2",
-      "date": "2017-10-13",
-      "verified": false,
-      "first_seen": "2026-11-19T08:47:15+01:00",
       "last_seen": "2026-12-26T14:32:47+01:00",
       "new": false
     },
@@ -402,17 +413,6 @@
       "new": false
     },
     {
-      "id": "2dbd7c8967c268d9",
-      "title": "Dalla Sicilia al 'Di Venere' per un delicato intervento di chirurgia vascolare: operazione eseguita con successo - BariToday",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjdvVWhlV0dtazRtZVN3N3hENERmVkc0OE9qOVdiTTk0cUd2SDhycTBJUDAzeFhYYlpZbVkydlVYWE1mMVV5RW9xMkk0TlZsMDFLTDJCdEFXNU5tSHBoUGpYZFRXWkVnZmhmYXV4NkplOHlJVUROdG5veVFKVTBtckY4TE95ZFI5c2R3?oc=5",
-      "source": "Ricerca RSS 1",
-      "date": "2021-06-18",
-      "verified": false,
-      "first_seen": "2026-12-15T03:23:03+01:00",
-      "last_seen": "2026-12-17T14:35:28+01:00",
-      "new": false
-    },
-    {
       "id": "0c02822b32bd5e30",
       "title": "Siracusa, l’appello dei pazienti dell’Umberto I: “Un reparto per la Chirurgia vascolare” - Siracusa News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3FVNTZFSFN0b0ZPSm1sX3ItcUJMY2NOLU51Ykh4WFN1d2dKbnBaOUxldjlydTdwUzU4R2hjNXUzdzUzaVRSeDk0MHZWU3hPYzJya1ZUekhnQXpFWGV4c0lhY2E1d0NhNm41RUdaSmZyOFJtVm5Ra2VRX0x1YXpFZTlPekZkOGpEWVB0VU0xRUpETlZEbVlMeGNlRjNfTEVtUlN1azVwR3ZjaVNaSjNCeQ?oc=5",
@@ -512,7 +512,7 @@
       "new": false
     }
   ],
-  "new_items": 1,
+  "new_items": 0,
   "errors": [],
   "registry_snapshot": "2026-11-15",
   "official_gazzetta_rss": "https://www.gazzettaufficiale.it/rss/S4"
